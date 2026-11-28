@@ -47,6 +47,7 @@ EXPRS = {  # brow tilt, brow lift, eye kind, mouth kind, blush, tears
     "shocked": (0.0, 0.05, "big", "o", 0.3, False),
     "angry": (-0.45, -0.02, "narrow", "grit", 0.0, False),
     "evil": (-0.4, -0.02, "narrow", "smirk", 0.0, False),
+    "worried": (0.3, 0.04, "dot", "frown", 0.2, False),
 }
 
 

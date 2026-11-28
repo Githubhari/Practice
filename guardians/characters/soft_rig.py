@@ -24,15 +24,15 @@ def mix(a, b, k):
 
 
 CAST = {
-    "prakash": dict(skin="#e0a57c", hair="#2e1f19", hl="#5a4030", style="curly", collar="#b8402a", trim="#e8b04a"),
-    "amma": dict(skin="#cf9068", hair="#241612", hl="#4a3226", style="bun", collar="#2e7d6b", trim="#e8b04a",
+    "prakash": dict(skin="#f7c6a6", hair="#3b2a24", hl="#6a4e42", style="curly", collar="#b8402a", trim="#e8b04a"),
+    "amma": dict(skin="#f4c09f", hair="#33241f", hl="#5e463b", style="bun", collar="#2e7d6b", trim="#e8b04a",
                  bindi=True, earring="#f2c14e", lashes=True),
-    "agni": dict(skin="#cf9068", hair="#2a1612", hl="#ff7a1a", style="spiky", collar="#ff7a1a", trim="#ffd23f"),
-    "vajra": dict(skin="#e0a57c", hair="#1f2430", hl="#7fd4ff", style="swept", collar="#2a4a8a", trim="#7fd4ff"),
-    "varuna": dict(skin="#cf9068", hair="#1e1a1c", hl="#2ee6c8", style="long", collar="#127a7a", trim="#bafff2",
+    "agni": dict(skin="#f6c3a2", hair="#3a2420", hl="#ff7a1a", style="spiky", collar="#ff7a1a", trim="#ffd23f"),
+    "vajra": dict(skin="#f8c9aa", hair="#2c2a33", hl="#7fd4ff", style="swept", collar="#2a4a8a", trim="#7fd4ff"),
+    "varuna": dict(skin="#f6c4a4", hair="#2e2422", hl="#2ee6c8", style="long", collar="#127a7a", trim="#bafff2",
                    earring="#bafff2", lashes=True),
-    "bhumi": dict(skin="#a8714d", hair="#22180f", hl="#8bd450", style="curly_beard", collar="#4a5a1a", trim="#e8c170"),
-    "andhakaar": dict(skin="#9a7f78", hair="#0e0a10", hl="#ff3347", style="wild_beard", collar="#2a0a14",
+    "bhumi": dict(skin="#f1ba97", hair="#33241d", hl="#8bd450", style="curly_beard", collar="#4a5a1a", trim="#e8c170"),
+    "andhakaar": dict(skin="#dcc1b8", hair="#0e0a10", hl="#ff3347", style="wild_beard", collar="#2a0a14",
                       trim="#ff3347", scar=True, red_eyes=True),
 }
 
@@ -237,7 +237,7 @@ def beard(ctx, spec):
 def draw_head(ctx, x, y, size, who="prakash", expr="happy", t=0.0, look=(0.0, 0.0)):
     spec = CAST[who]
     skin = hexc(spec["skin"])
-    shade = mix(skin, (0.45, 0.2, 0.15), 0.28)
+    shade = mix(skin, (0.85, 0.45, 0.4), 0.35)
     brow_t, brow_l, eye, mouth, blush, tears = EXPRS[expr]
     ctx.save()
     ctx.translate(x, y)
@@ -367,7 +367,7 @@ def draw_head(ctx, x, y, size, who="prakash", expr="happy", t=0.0, look=(0.0, 0.
     # blush
     for bx, by in ((-0.07, 0.22), (0.33, 0.2)):
         g = cairo.RadialGradient(bx, by, 0, bx, by, 0.09)
-        g.add_color_stop_rgba(0, 0.98, 0.5, 0.5, 0.45 * blush)
+        g.add_color_stop_rgba(0, 1.0, 0.55, 0.55, 0.55 * blush)
         g.add_color_stop_rgba(1, 0.98, 0.5, 0.5, 0)
         ctx.set_source(g)
         ctx.arc(bx, by, 0.09, 0, TAU)

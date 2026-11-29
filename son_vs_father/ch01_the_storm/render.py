@@ -1,4 +1,4 @@
-"""SON vs FATHER - Chapter 1: THE STORM  (1080x1920, 53 s, no voice, subtitles only).
+"""THE HIDDEN PRINCE - Chapter 1: THE STORM  (1080x1920, 53 s, no voice, subtitles only).
 
 The Demon King Raktaasur takes Queen Nila from her palace on the night of a storm.
 The REASON is deliberately hidden - only Guru Vishwa knows it (revealed in a later chapter).
@@ -383,13 +383,13 @@ def s_title(ctx, t):
     k = 1 + 0.25 * (1 - ease_out(prog(lt, 0, 0.6)))
     ctx.save()
     zoom(ctx, k, W / 2, 900)
-    text(ctx, "SON", W / 2, 760, 170, (0.95, 0.9, 0.8), a, FONT_BLACK, 10)
-    text(ctx, "vs", W / 2, 880, 90, RED, a, FONT_BLACK, 6, glow_col=RED)
-    text(ctx, "FATHER", W / 2, 1050, 170, (0.95, 0.9, 0.8), a, FONT_BLACK, 10)
+    text(ctx, "THE", W / 2, 760, 80, RED, a, FONT_BLACK, 24, glow_col=RED)
+    text(ctx, "HIDDEN", W / 2, 920, 160, (0.95, 0.9, 0.8), a, FONT_BLACK, 10)
+    text(ctx, "PRINCE", W / 2, 1070, 160, GOLD, a, FONT_BLACK, 10, glow_col=(1.0, 0.6, 0.2))
     ctx.restore()
     b = ease_io(prog(lt, 0.9, 1.5)) * (1 - ease_io(prog(lt, 3.5, 4.0)))
-    text(ctx, "C H A P T E R   1", W / 2, 1200, 38, GOLD, b, FONT, 4)
-    text(ctx, "THE STORM", W / 2, 1290, 72, (1, 1, 1), b, FONT_BLACK, 8, glow_col=(0.6, 0.7, 1.0))
+    text(ctx, "C H A P T E R   1", W / 2, 1210, 38, GOLD, b, FONT, 4)
+    text(ctx, "THE STORM", W / 2, 1300, 72, (1, 1, 1), b, FONT_BLACK, 8, glow_col=(0.6, 0.7, 1.0))
     rain(ctx, t, a=0.25)
 
 
@@ -738,7 +738,7 @@ def s_end(ctx, t):
     ctx.paint()
     glow(ctx, W / 2, 900, 500, RED, 0.18 * ease_out(prog(lt, 0, 0.5)))
     a = ease_out(prog(lt, 0.0, 0.5))
-    text(ctx, "SON vs FATHER", W / 2, 820, 96, (0.95, 0.9, 0.8), a, FONT_BLACK, 6)
+    text(ctx, "THE HIDDEN PRINCE", W / 2, 820, 84, (0.95, 0.9, 0.8), a, FONT_BLACK, 6)
     text(ctx, "CHAPTER 2  ·  SOON", W / 2, 920, 44, GOLD, a, FONT, 4)
     b = ease_out(prog(lt, 0.8, 1.3))
     text(ctx, "Follow to know WHY.", W / 2, 1100, 58, RED, b, FONT_BLACK, 2, glow_col=RED)
@@ -807,11 +807,15 @@ if __name__ == "__main__":
             render(int(float(ts) * FPS)).write_to_png(os.path.join(HERE, "preview", f"p{float(ts):05.1f}.png"))
         sys.exit()
     os.makedirs(FRAMES, exist_ok=True)
+    todo = range(NFRAMES)
+    if len(sys.argv) > 2 and sys.argv[1] == "--only":                 # re-render only some time ranges
+        rngs = [tuple(map(float, r.split("-"))) for r in sys.argv[2].split(",")]
+        todo = [i for i in range(NFRAMES) if any(a <= i / FPS < b for a, b in rngs)]
     with Pool(4) as pool:
-        for k, _ in enumerate(pool.imap_unordered(write_frame, range(NFRAMES), chunksize=8)):
+        for k, _ in enumerate(pool.imap_unordered(write_frame, todo, chunksize=8)):
             if k % 150 == 0:
                 print(k, "/", NFRAMES, flush=True)
-    mp4 = os.path.join(HERE, "son_vs_father_ch01_the_storm.mp4")
+    mp4 = os.path.join(HERE, "the_hidden_prince_ch01_the_storm.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS),
                     "-i", os.path.join(FRAMES, "f%04d.png"), "-i", MUSIC,
                     "-c:v", "libx264", "-preset", "slow", "-crf", "27", "-tune", "grain",

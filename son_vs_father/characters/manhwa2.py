@@ -302,7 +302,13 @@ def draw_fq(ctx, cs, u, mode):
         ctx.fill()
     ctx.set_source_rgb(*deep)
     ctx.set_line_width(0.011)
+    if cs.get("expr") == "scared":
+        ctx.set_source_rgb(*mix(deep, (0, 0, 0), 0.4))
+        ell(ctx, *V.p(0.0, mouth_y + 0.015), 0.055, 0.04)
+        ctx.fill()
     smirk = 0.015 if cs.get("smirk") else (0.0 if not cs["child"] else -0.015)
+    if cs.get("expr") in ("worried", "scared"):
+        smirk = -0.02
     P(ctx, [V.p(-0.07, mouth_y), (*V.p(-0.02, mouth_y + 0.01), *V.p(0.03, mouth_y + 0.01), *V.p(0.08, mouth_y - smirk))], close=False)
     ctx.stroke()
     # ---------- eyes
@@ -323,6 +329,7 @@ def draw_fq(ctx, cs, u, mode):
         ctx.clip()
         ir = hgt * 0.62
         ix = cx + 0.006 * u
+        cy = cy - cs.get("look", 0.0) * hgt * 0.35
         if demon:
             g = cairo.RadialGradient(ix, cy, 0, ix, cy, 0.09)
             g.add_color_stop_rgba(0, 1, 0.1, 0.15, 0.9)
@@ -362,6 +369,11 @@ def draw_fq(ctx, cs, u, mode):
         w = (0.18 if not cs["fem"] else 0.16) * (0.8 if far else 1.0)
         th = 0.03 if not cs["fem"] else 0.018
         tilt = (-0.1 if cs["name"] == "RAKTAASUR" else 0.0) + (-0.15 if demon else 0)
+        if cs.get("expr") in ("worried", "scared"):
+            tilt = 0.28
+            cy -= 0.02
+        elif cs.get("expr") == "cold":
+            tilt = -0.22
         d = 1 if ex > 0 else -1
         ctx.save()
         ctx.translate(cx, cy)
@@ -626,8 +638,8 @@ def draw_side(ctx, cs, mode):
         ctx.fill()
 
 
-def draw_head(ctx, x, y, s, who, view="front", mode="human"):
-    cs = CAST[who]
+def draw_head(ctx, x, y, s, who, view="front", mode="human", expr=None, look=0.0):
+    cs = dict(CAST[who], expr=expr, look=look)
     ctx.save()
     ctx.translate(x, y)
     sc = s * (0.82 if cs["child"] else 1.0)

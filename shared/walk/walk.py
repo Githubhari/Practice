@@ -15,6 +15,7 @@ import cairo
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 import korean_rig as kr  # noqa: E402
+import shade3d  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 DUR = 19.0
@@ -256,6 +257,15 @@ def text(c, s, x, y, size, col, font="Bangers", a=1.0):
     c.show_text(s)
 
 
+LINES = [kr.LINE, kr.INK, (0.08, 0.06, 0.08)]
+
+
+def layer3d(c, draw):
+    surf = shade3d.render3d(W, H, draw, LINES)
+    c.set_source_surface(surf, 0, 0)
+    c.paint()
+
+
 def frame(t):
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
     c = cairo.Context(surf)
@@ -276,7 +286,7 @@ def frame(t):
                 lt = t - t0
                 floor(c, t, BG[who], [v * 0.82 for v in BG[who]])
                 k = 0.84 + 0.05 * lt                                        # creeping closer while walking
-                walker(c, W / 2, 1560 - 1290 * k, k, who, ph)
+                layer3d(c, lambda cc: walker(cc, W / 2, 1560 - 1290 * k, k, who, ph))
                 nm, role = INFO[who]
                 a = ease((lt - 0.25) / 0.35) * (1 - ease((lt - SOLO_LEN + 0.35) / 0.3))
                 c.rectangle(0, 1590, W, 210)
@@ -291,10 +301,13 @@ def frame(t):
         lt = t - T_GROUP
         floor(c, t, (1.0, 0.95, 0.88), (0.88, 0.8, 0.72))
         order = CFG["order"]
-        for i, who in enumerate(order):
-            x = 170 + i * 247
-            kk = 0.46
-            walker(c, x, 1480 - 1290 * kk + (i % 2) * 24, kk, who, ph + i * 0.7)
+
+        def group(cc):
+            for i, who in enumerate(order):
+                x = 170 + i * 247
+                kk = 0.46
+                walker(cc, x, 1480 - 1290 * kk + (i % 2) * 24, kk, who, ph + i * 0.7)
+        layer3d(c, group)
         a = ease((lt - 0.3) / 0.4)
         if CFG["bindu"]:
             bindu(c, W / 2 + 330 - lt * 40, 1530, 42, t)

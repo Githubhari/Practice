@@ -368,6 +368,57 @@ def head(p, cs, expr="neutral", back=True):
     accessories(p, cs)
 
 
+# ---------------------------------------------------------------------- hands with fingers
+def hand(c, wx, wy, sd, skin, lw, line=LINE, s=1.0):
+    """Relaxed hanging hand in body units: palm + four slightly curled fingers + thumb on the inner side.
+    sd = -1 for the character's right hand (screen left), +1 for the other."""
+    c.save()
+    c.translate(wx, wy)
+    c.scale(s, s)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.set_line_join(cairo.LINE_JOIN_ROUND)
+    lw = lw / s
+    fingers = [(-11, 28), (-3.7, 34), (3.7, 32), (11, 25)]            # x across the hand (outer -> inner), length
+    fw = 6.2
+    paths = []
+    for i, (fx, ln) in enumerate(fingers):
+        x0 = fx * -sd
+        curl = -sd * 3                                                  # tips curl gently toward the body
+        paths.append([(x0, 36), (x0 + curl * 0.3, 36 + ln * 0.6), (x0 + curl, 36 + ln)])
+    for col, w in ((line, fw + 2 * lw), (skin, fw)):
+        for pts in paths:
+            c.move_to(*pts[0])
+            c.curve_to(*pts[1], *pts[1], *pts[2])
+            c.set_source_rgb(*col)
+            c.set_line_width(w)
+            c.stroke()
+    palm = [(-15, 2), (15, 2), (16, 30), (12, 42), (-12, 42), (-16, 30)]
+    c.move_to(*palm[0])
+    for pt in palm[1:]:
+        c.line_to(*pt)
+    c.close_path()
+    c.set_source_rgb(*skin)
+    c.fill_preserve()
+    c.set_source_rgb(*line)
+    c.set_line_width(lw)
+    c.stroke()
+    for i in range(1, 3):                                               # knuckle hints
+        x = (-3.5 + (i - 1) * 7) * -sd
+        c.move_to(x, 38)
+        c.line_to(x, 44)
+        c.set_source_rgb(*line)
+        c.set_line_width(lw * 0.6)
+        c.stroke()
+    tx = 15 * sd                                                        # thumb on the inner side
+    for col, w in ((line, 9.5 + 2 * lw), (skin, 9.5)):
+        c.move_to(tx, 10)
+        c.curve_to(tx + sd * 6, 22, tx + sd * 6, 30, tx + sd * 2, 40)
+        c.set_source_rgb(*col)
+        c.set_line_width(w)
+        c.stroke()
+    c.restore()
+
+
 # ---------------------------------------------------------------------- bust (ink style)
 def bust(c, x, y, k, who, style="ink"):
     cs = PEOPLE[who]
@@ -454,5 +505,9 @@ def full(c, x, y, k, who):
     sleeve = {"coat": c1, "king": c1, "gown": c1, "robe": c1}[out]
     for sd in (-1, 1):
         p.shape([(sd * (sw - 6), 196), (sd * (sw + 22), 230), (sd * (sw + 26), 680), (sd * (sw + 2), 684), (sd * (sw - 10), 300)], sleeve)
-        p.shape([(sd * (sw + 2), 680), (sd * (sw + 26), 680), (sd * (sw + 24), 740), (sd * (sw + 14), 760), (sd * (sw + 2), 744)], skin, 2.2)
+        c.save()
+        c.translate(p.x, p.y)
+        c.scale(p.k, p.k)
+        hand(c, sd * (sw + 14), 672, -sd, skin, 2.2 / max(0.3, p.k) * 0.5, s=1.75)
+        c.restore()
     head(ph, cs, back=False)

@@ -109,10 +109,10 @@ def walker(c, x, y, k, who, ph):
     build = cs.get("build", 1.0)
     sw = (92 if fem else 112) * build
     lift = [max(0.0, math.sin(ph)), max(0.0, math.sin(ph + math.pi))]          # [left, right] foot lift 0..1
-    bob = -16 * abs(math.cos(ph)) + 8
-    sway = 9 * math.sin(ph)
+    bob = 5 * math.cos(2 * ph)                     # smooth: one gentle rise per step, no sharp kinks
+    sway = 3.5 * math.sin(ph)
     lw = 2.4 / k
-    hx, hy = x + sway * k * 0.6, y + bob * k
+    hx, hy = x + sway * k, y + bob * k             # head locked to the body (no separate wobble)
     ph_ = kr.Pen(c, hx, hy, k * 1.14, "color")
     kr.hair_back(ph_, cs)
     c.save()
@@ -215,9 +215,8 @@ def walker(c, x, y, k, who, ph):
         el = (sd * (sw + 20 - 4 * s), 450 - 12 * abs(s))
         wr = (sd * (sw + 16 - 16 * s), 680 - 46 * max(0.0, s) + 10 * max(0.0, -s))
         limb(c, [sh, el, wr], 56, 44, c1, lw)
-        hs_ = 1.0 + 0.1 * s
         wx, wy = wr
-        poly(c, [(wx - 14 * hs_, wy - 4), (wx + 14 * hs_, wy - 4), (wx + 12 * hs_, wy + 52 * hs_), (wx - 10 * hs_, wy + 58 * hs_)], skin, lw)
+        kr.hand(c, wx, wy - 10, -sd, skin, lw, s=1.75 + 0.12 * s)
     c.restore()
     kr.head(ph_, cs, back=False)
 

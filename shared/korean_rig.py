@@ -79,7 +79,21 @@ PEOPLE = {
     "guru": dict(name="Guru Vishwa", role="The one who knows", hair="elder", skin="#e2b494", hair_col="#e9e6e0", hair_hi="#ffffff",
                  iris="#2a2220", fem=False, brow="elder", mouth="soft", outfit="robe", c1="#f1ece2", c2="#d9822b", c3="#7a4a2a",
                  old=True),
+    # ---------------- GUARDIANS OF THE LAST LIGHT
+    "agni": dict(name="Agni", role="Lord of fire", hair="upswept", skin="#e9b892", hair_col="#1d1412", hair_hi="#ff7a1a",
+                 iris="#7a3612", fem=False, brow="sharp", mouth="smirk", outfit="bomber", c1="#e8601c", c2="#1c1a20", c3="#ffd23f"),
+    "vajra": dict(name="Vajra", role="The lightning", hair="perm", skin="#f0c6a6", hair_col="#241c1c", hair_hi="#7fd4ff",
+                  iris="#2a3a52", fem=False, brow="straight", mouth="soft", outfit="hoodie", c1="#2f6fd0", c2="#e9f2ff", c3="#ffe14a"),
+    "varuna": dict(name="Varuna", role="Master of storms", hair="c_curl", skin="#f5d0b5", hair_col="#16222a", hair_hi="#2ee6c8",
+                   iris="#1f5a5a", fem=True, brow="soft", mouth="lips", outfit="trench", c1="#11706f", c2="#e8f7f4", c3="#0b3d40"),
+    "bhumi": dict(name="Bhumi", role="The unbreakable", hair="crop", skin="#d9a27c", hair_col="#1a1410", hair_hi="#8bd450",
+                  iris="#3a2a1a", fem=False, brow="straight", mouth="soft", outfit="utility", c1="#4f6b2a", c2="#e8dcc0", c3="#6b4a2a",
+                  beard=True, build=1.22),
 }
+
+# walker / full-body outfit table: top colour key, outer layer colour key, outer length (None = no outer layer)
+OUTFIT = {"coat": ("c2", "c1", 980), "king": ("c3", "c1", 1090), "bomber": ("c2", "c1", 640), "hoodie": ("c1", None, None),
+          "trench": ("c2", "c1", 1060), "utility": ("c2", "c1", 660)}
 
 
 # ---------------------------------------------------------------------- face
@@ -193,7 +207,7 @@ def hair_cols(p, cs):
         base = INK if cs["hair"] != "elder" else (1, 1, 1)
         return base, (1, 1, 1) if cs["hair"] != "elder" else (0.82, 0.82, 0.84), (0.3, 0.3, 0.32)
     base = hexc(cs["hair_col"])
-    return base, hexc(cs["hair_hi"]), mix(base, (0, 0, 0), 0.4)
+    return base, mix(base, hexc(cs["hair_hi"]), 0.5), mix(base, (0, 0, 0), 0.4)
 
 
 def shine(p, pts, col):
@@ -208,6 +222,9 @@ def hair_back(p, cs):
                  (78, 150, 80, 40, 62, -60)], base)
     elif st == "curtain":                                                   # nape-length layers behind
         p.shape([(-66, -50), (-76, 30, -74, 90, -66, 130), (-30, 150, 30, 150, 66, 130), (74, 90, 76, 30, 66, -50)], base)
+    elif st == "c_curl":                                                    # long waves ending in an inward C-curl
+        p.shape([(-62, -60), (-82, 40, -76, 140, -84, 200), (-90, 236, -56, 250, -40, 226), (-20, 236, 20, 236, 40, 226),
+                 (56, 250, 90, 236, 84, 200), (76, 140, 82, 40, 62, -60)], base)
     elif st == "elder":                                                     # long white hair down the back
         p.shape([(-62, -40), (-74, 50, -66, 150, -36, 230), (-10, 244, 10, 244, 36, 230), (66, 150, 74, 50, 62, -40)], base)
         for k in range(-3, 4):
@@ -258,6 +275,51 @@ def hair_front(p, cs):
         shine(p, [(8, -118), (20, -116, 34, -110, 46, -96), (44, -90), (34, -104, 22, -110, 10, -112)], hi)
         for sd in (-1, 1):
             p.stroke([(sd * 58, 0), (sd * 66, 80, sd * 66, 150, sd * 76, 220)], 1.4, hi if p.style == "ink" else mix(base, (1, 1, 1), 0.2))
+    elif st == "upswept":
+        # textured hair swept UP and back off the forehead (k-pop "up" style), fiery tips, two loose strands
+        up = [(-60, -40), (-70, -100, -50, -150, -10, -168), (30, -182, 70, -160, 66, -110), (64, -80, 64, -60, 60, -40),
+              (44, -64, 20, -74, 0, -76), (-20, -74, -44, -66, -60, -40)]
+        p.shape(up, base, 2.6)
+        for a, b in (((-36, -84), (-24, -156)), ((-8, -80), (12, -170)), ((22, -78), (48, -156))):
+            p.stroke([a, (a[0] + 4, a[1] - 40, b[0] - 10, b[1] + 30, *b)], 1.6, hi if p.style == "ink" else mix(base, (0, 0, 0), 0.4))
+        shine(p, [(-20, -164), (10, -180, 40, -176, 58, -150), (52, -144), (34, -164, 8, -168, -16, -156)], hi)
+        p.shape([(-6, -76), (-14, -50, -8, -36, -18, -20), (-14, -20), (-2, -38, -6, -54, 2, -76)], base, 1.4)      # loose strands
+        p.shape([(10, -76), (14, -54, 8, -44, 14, -30), (18, -31), (14, -46, 20, -56, 16, -76)], base, 1.4)
+    elif st == "perm":
+        # Korean shadow-perm: soft fluffy curls falling over the forehead
+        p.shape([(-62, -30), (-70, -100, -30, -130, 0, -128), (30, -130, 70, -100, 62, -30), (40, -60, -40, -60, -62, -30)], base, 2.6)
+        for k, x0 in enumerate((-50, -30, -10, 10, 30, 50)):
+            cy = -46 + (k % 2) * 6
+            c = p.c
+            c.arc(*p.P(x0, cy), 15 * p.k, 0, TAU)
+            c.set_source_rgb(*base)
+            c.fill_preserve()
+            c.set_source_rgb(*p.line)
+            c.set_line_width(1.6 * max(0.55, p.k))
+            c.stroke()
+            p.stroke([(x0 - 6, cy + 2), (x0, cy + 8, x0 + 6, cy + 4, x0 + 4, cy - 4)], 1.2, hi if p.style == "ink" else mix(base, (1, 1, 1), 0.25))
+        for sd in (-1, 1):
+            for k in range(2):
+                c.arc(*p.P(sd * (60 + k * 4), -10 + k * 26), 13 * p.k, 0, TAU)
+                c.set_source_rgb(*base)
+                c.fill_preserve()
+                c.set_source_rgb(*p.line)
+                c.stroke()
+        shine(p, [(-40, -100), (-20, -116, 20, -116, 40, -100), (36, -94), (18, -108, -18, -108, -36, -94)], hi)
+    elif st == "c_curl":
+        cap = [(-62, -30), (-68, -100, -30, -128, 0, -126), (30, -128, 68, -100, 62, -30)]
+        p.shape(cap + [(54, -60, 40, -76, 20, -80), (-30, -80, -54, -60, -62, -30)], base, 2.6)
+        # deep side part, fringe sweeping across the forehead
+        p.shape([(26, -124), (-10, -118, -50, -90, -60, -40), (-62, 10), (-46, -30, -30, -60, -6, -64), (14, -70, 22, -96, 26, -124)], base, 2.2)
+        for sd in (-1, 1):
+            p.shape([(sd * 56, -50), (sd * 64, 40, sd * 58, 120, sd * 74, 176), (sd * 80, 200, sd * 60, 214, sd * 50, 196),
+                     (sd * 46, 120, sd * 50, 30, sd * 48, -40)], base, 2.2)
+        shine(p, [(-44, -92), (-26, -112, -6, -118, 14, -118), (12, -110), (-6, -110, -24, -104, -40, -86)], hi)
+    elif st == "crop":
+        # short textured crop with a straight fringe
+        p.shape([(-62, -30), (-68, -96, -34, -122, 0, -122), (34, -122, 68, -96, 62, -30), (56, -56), (40, -68), (30, -60), (16, -70),
+                 (2, -62), (-12, -70), (-26, -60), (-40, -68), (-56, -56)], base, 2.6)
+        shine(p, [(-40, -100), (-16, -112, 16, -112, 40, -100), (36, -94), (16, -104, -16, -104, -36, -94)], hi)
     elif st == "elder":
         p.shape([(-60, -40), (-64, -100, -30, -124, 0, -124), (30, -124, 64, -100, 60, -40), (40, -66, 0, -72, -40, -66)], base, 2.4)
         p.shape([(-16, -126), (-20, -158, 20, -158, 16, -126)], base, 2.2)                 # topknot
@@ -296,6 +358,12 @@ def head(p, cs, expr="neutral", back=True):
     nose_mouth(p, cs)
     if cs["hair"] == "elder":
         beard_elder(p, cs)
+    if cs.get("beard"):
+        base, hi, dark = hair_cols(p, cs)
+        p.shape([(-58, 20), (-56, 60, -36, 96, -12, 108), (0, 112), (12, 108, 36, 96, 56, 60), (58, 20), (46, 50, 30, 76, 14, 80),
+                 (6, 72), (-6, 72), (-14, 80), (-30, 76, -46, 50, -58, 20)], base, 2.0)
+        p.shape([(-26, 58), (-10, 52), (0, 55), (10, 52), (26, 58), (12, 62), (0, 60), (-12, 62)], base, 1.6)
+        p.stroke([(-10, 68), (0, 70), (10, 68)], 2.0, mix(hexc(cs["skin"]), (0.6, 0.3, 0.3), 0.5) if p.style == "color" else (1, 1, 1))
     hair_front(p, cs)
     accessories(p, cs)
 
@@ -308,7 +376,7 @@ def bust(c, x, y, k, who, style="ink"):
     sw = 118 if not cs["fem"] else 100
     hair_back(p, cs)
     out = cs["outfit"]
-    col = {"coat": dark, "king": dark, "gown": dark, "robe": light}[out]
+    col = {"coat": dark, "king": dark, "gown": dark, "robe": light, "bomber": dark, "hoodie": mid, "trench": mid, "utility": dark}[out]
     p.shape([(-sw, 330), (-sw, 230, -sw + 20, 196, -36, 176), (-22, 168), (22, 168), (36, 176, sw - 20, 196, sw, 230), (sw, 330)], col)
     if out == "coat":
         p.shape([(-22, 168), (0, 230), (22, 168)], (1, 1, 1), 2.0)                     # white shirt V

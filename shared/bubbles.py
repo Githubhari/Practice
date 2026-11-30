@@ -31,11 +31,11 @@ def _reveal(lines, words):
     return out
 
 
-def bubble(ctx, x, y, lines, kind="talk", tail=None, p=1.0, words=1.0, size=46, a=1.0):
+def bubble(ctx, x, y, lines, kind="talk", tail=None, p=1.0, words=1.0, size=46, a=1.0, font=None, shout_font=None):
     if p <= 0 or a <= 0:
         return
     shout = kind == "shout"
-    font = FONT_BLACK if shout else FONT
+    font = (shout_font or FONT_BLACK) if shout else (font or FONT)
     tw, th = _measure(ctx, lines, size, font)
     rx, ry = tw / 2 + size * 0.9, th / 2 + size * 0.7
     # pop-in with a little overshoot

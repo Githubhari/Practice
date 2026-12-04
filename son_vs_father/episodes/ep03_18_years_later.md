@@ -1,7 +1,7 @@
 # THE HIDDEN PRINCE — Episode 3: "18 Years Later"  (2 short parts)
 
-Two Shorts of about 48 seconds each (6 scenes x 8 s). Vertical 9:16. Voices from Gemini, NO music.
-- **Part 1, "The Forge":** one continuous morning at the forge, ending on the crow.
+Two Shorts of about 55 and 48 seconds. Vertical 9:16. Voices from Gemini, NO music.
+- **Part 1, "The Forge":** opens with Arjun GROWING UP at the same forge (newborn to 18 in about 16 seconds), then one continuous morning at the forge, ending on the crow.
 - **Part 2, "The Thread":** the same day's evening at home, ending on Raktaasur.
 
 Each part happens in ONE place and ONE time of day, and every scene starts exactly where the last one ended.
@@ -15,7 +15,7 @@ Nobody appears from nowhere: characters are already in the shot or walk in on ca
 3. Keep extending: Scene 3 extends Scene 2, and so on to Scene 6.
 4. If "Extend" isn't available, use **"Frames to video"**: take a screenshot of the last frame of the previous clip and use it as the first frame of the next. (Or send Mitra the clip and he will give you the exact last-frame image.)
 5. Always attach the character sheets of everyone in the shot.
-6. Save the clips as p1_01.mp4 ... p1_06.mp4 and p2_01.mp4 ... p2_06.mp4.
+6. Make the 4 growing-up shots (G1-G4) separately: they are NOT extended, they use the fixed camera. Save the clips as g1.mp4 ... g4.mp4, p1_01.mp4 ... p1_05.mp4 and p2_01.mp4 ... p2_06.mp4.
 
 ## Characters (paste exactly, every time)
 - **ARJUN (18):** adult young Indian man, age 18, slim athletic build, Korean comma hairstyle (black hair swept to one side with a curl at the tip), dark brown eyes, a thin red sacred thread tied around his neck, cream cotton kurta with rolled sleeves, brown trousers, worn leather blacksmith apron.
@@ -37,7 +37,45 @@ Nobody appears from nowhere: characters are already in the shot or walk in on ca
 
 ---
 
-# PART 1 — "The Forge"  (one sunny morning, open-air village forge beside the family hut; a dead tree stands at the forge edge)
+# PART 1 — "The Forge"
+
+## Growing up: time passing at the same forge  (4 shots, about 4 s each in the edit)
+Rule for these 4 shots: **identical camera position and framing every time.** The forge, the anvil, the dead tree and the hut door stay in exactly the same place; only the ages, the season and the light change. Mitra joins them with soft time-dissolves, so Arjun seems to grow up in one place. The red thread is visible on him in every shot.
+
+Add this line to all 4 prompts:
+> Fixed wide camera, exactly the same framing in every shot: the open-air blacksmith forge in the centre, the anvil in front, the family's mud hut door on the left, a tree on the right. Camera does not move.
+
+**G1 — Newborn (the year he arrived, rainy season)**
+PROMPT:
+[Style line] [Fixed-camera line]
+Light rain, grey morning. Young Shankar (village blacksmith, age 32, short black hair, thick black moustache, brown leather vest) hammers iron at the anvil. In the hut doorway on the left, young Lakshmi (age 27, black hair in a bun, red bindi, green cotton saree) sits holding a newborn baby wrapped in white cloth, a thin red thread on the baby's neck; a small girl of 3 in a little yellow frock (Chinni) stands beside her holding her saree. Calm, gentle mood.
+Audio: soft rain, a slow hammer clang. No dialogue. No background music.
+[Avoid line]
+
+**G2 — Toddler (age 2, harvest season)**
+PROMPT:
+[Style line] [Fixed-camera line]
+Golden harvest afternoon, warm sunlight, the tree full of leaves. Shankar (age 34, short black hair, moustache, leather vest) hammers at the anvil. A small boy of 2 with messy black hair and a thin red thread on his neck toddles toward the forge, and his sister Chinni (age 5, little yellow frock, two small braids) holds his hand and pulls him back, laughing. Lakshmi (age 29, green saree) watches from the doorway, smiling.
+Audio: children's laughter, a hammer clang, birds. No dialogue. No background music.
+[Avoid line]
+
+**G3 — Boy (age 9, Diwali night)**
+PROMPT:
+[Style line] [Fixed-camera line]
+Diwali evening, rows of small clay oil lamps glowing along the forge and the hut doorway. A boy of 9 with messy black hair, a cream kurta and a thin red thread on his neck tries with both hands to lift Shankar's big hammer at the anvil. Shankar (age 41, a little grey at the temples, leather vest) laughs and helps him lift it. Chinni (age 12, yellow and green skirt and blouse, one long braid) and Lakshmi (age 36, green saree) clap in the doorway.
+Audio: festival bells, children laughing, one small hammer clang. No dialogue. No background music.
+[Avoid line]
+
+**G4 — Teenager (age 14, spring) → into the present**
+PROMPT:
+[Style line] [Fixed-camera line]
+Bright spring morning, flowers on the tree. A teenage boy of 14 with black comma-style hair, a cream kurta with rolled sleeves, a small leather apron and a thin red thread on his neck now hammers iron at the anvil on his own, strong and focused, sparks flying. Shankar (age 46, greying moustache) stands beside him with his arms crossed, nodding proudly. At the end the camera starts moving slowly in toward the anvil.
+Audio: strong rhythmic hammer clangs, birds. No dialogue. No background music.
+[Avoid line]
+
+Then P1 Scene 1 starts with the hammer close-up, now with Arjun at 18 (Mitra adds "18 YEARS LATER..." over the cut).
+
+## The present: one sunny morning at the same forge (the tree is now dead and bare)
 
 ## P1 Scene 1 — Sparks (the hook)  (8 s)
 What happens: Opens on a hammer slamming into glowing iron, sparks exploding. The camera pulls back to show Arjun and Shankar hammering together in rhythm.
@@ -83,25 +121,14 @@ At the same forge, the sound of horse hooves. Arjun, Shankar and Chinni turn tow
 Audio: horse hooves, Vikram's calm male voice, Shankar's deep voice, furnace. No background music.
 [Avoid line]
 
-## P1 Scene 5 — Redder than the fire  (8 s)
-What happens: Vikram rides on. Arjun grins at Chinni and teases her. She chases him around the anvil while Shankar laughs and shakes his head.
-Voice — Arjun: "Akka... your face is redder than the fire!"  Chinni: "Wait till I catch you!"
-
-PROMPT:
-[Style line] [Continuity line]
-ARJUN: [paste]. SHANKAR: [paste]. CHINNI: [paste].
-Vikram rides slowly away down the lane and out of frame. Arjun turns to Chinni with a big teasing grin: "Akka... your face is redder than the fire!" She laughs, embarrassed: "Wait till I catch you!" and chases him around the anvil. Shankar stands by the furnace, laughing and shaking his head. Sunny, happy, playful. Camera: wide shot of the whole forge, still.
-Audio: laughter, running footsteps, their playful voices, the furnace. No background music.
-[Avoid line]
-
-## P1 Scene 6 — The watcher (ending hook)  (8 s)
-What happens: Arjun runs out of the forge laughing and stops next to the dead tree to catch his breath. On a branch right above him a black crow sits completely still, staring. Close-up: its eye slowly glows blood red.
+## P1 Scene 5 — The watcher (ending hook)  (8 s)
+What happens: Vikram rides on. Arjun teases Chinni ("Akka, your face is redder than the fire!") and runs out of the forge laughing as she chases him and stops next to the dead tree to catch his breath. On a branch right above him a black crow sits completely still, staring. Close-up: its eye slowly glows blood red.
 Voice: none.
 
 PROMPT:
 [Style line] [Continuity line]
 ARJUN: [paste].
-Arjun runs out from the forge, laughing, and stops beside the dead tree at the edge of the forge to catch his breath, looking back toward Chinni off-screen. On a bare branch right above him sits a large glossy black crow, completely still, staring down at him. The camera slowly moves up to the crow; the background sounds fade. Extreme close-up of the crow's eye: it slowly glows a deep blood red. Camera: slow tilt up from Arjun to the crow, ending on its eye.
+Vikram rides away out of frame. Arjun grins at Chinni: "Akka... your face is redder than the fire!" and runs out from the forge laughing as she playfully chases him; he stops beside the dead tree at the edge of the forge to catch his breath, looking back toward Chinni off-screen. On a bare branch right above him sits a large glossy black crow, completely still, staring down at him. The camera slowly moves up to the crow; the background sounds fade. Extreme close-up of the crow's eye: it slowly glows a deep blood red. Camera: slow tilt up from Arjun to the crow, ending on its eye.
 Audio: laughter fading away, the birds suddenly silent, one low crow caw, a deep ominous hum. No dialogue. No background music.
 [Avoid line]
 

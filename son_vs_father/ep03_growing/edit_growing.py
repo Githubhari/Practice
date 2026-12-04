@@ -20,10 +20,10 @@ CAPTIONS = [  # (start, end, text)  - story narration in the episode voice
     (15.0, 19.4, "always holding his Akka's hand."),
     (20.4, 24.6, "Every Diwali, Amma checked the thread."),
     (25.0, 29.4, "Every year... it was still there."),
-    (30.4, 34.6, "Eighteen years of love..."),
+    (30.4, 34.6, "Fourteen years of love..."),
     (35.0, 39.4, "...hiding one secret."),
 ]
-YEARS = [(0.3, 9.7, "YEAR 1"), (10.3, 19.7, "YEAR 3"), (20.3, 29.7, "YEAR 6"), (30.3, 39.7, "YEAR 14")]
+YEARS = [(0.3, 9.7, "NEWBORN"), (10.3, 19.7, "AGE 3"), (20.3, 29.7, "AGE 6"), (30.3, 39.7, "AGE 14")]
 
 
 def ts(t):

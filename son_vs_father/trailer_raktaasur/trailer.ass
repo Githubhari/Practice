@@ -7,18 +7,20 @@ PlayResY: 1920
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Aura,Bangers,108,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,3,0,1,7,4,2,60,60,420,1
 Style: Gold,Bangers,108,&H004AC9FF,&H004AC9FF,&H00000000,&HAA000000,0,0,0,0,100,100,3,0,1,7,4,2,60,60,420,1
+Style: Jp,IPAGothic,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,24,0,1,4,3,5,40,40,0,1
 Style: Name,Bangers,190,&H003030FF,&H003030FF,&H00000000,&HAA000000,0,0,0,0,100,100,10,0,1,9,6,5,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.40,0:00:02.50,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HE NEVER SHOUTS.
-Dialogue: 0,0:00:02.60,0:00:04.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HE NEVER HURRIES.
-Dialogue: 0,0:00:05.30,0:00:07.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}ARMIES KNEEL...
-Dialogue: 0,0:00:08.00,0:00:10.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}...BEFORE THEY EVEN SEE HIM.
-Dialogue: 0,0:00:11.30,0:00:13.20,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}FOR 18 YEARS...
-Dialogue: 0,0:00:13.30,0:00:15.40,Gold,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HE HAS WAITED\NFOR ONE PRINCE.
-Dialogue: 0,0:00:15.70,0:00:18.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}EVEN HIS SOLDIERS\NTREMBLE.
-Dialogue: 0,0:00:19.00,0:00:21.50,Name,,0,0,0,,{\fad(60,250)\fscx150\fscy150\t(0,220,\fscx100\fscy100)\blur1}RAKTAASUR
-Dialogue: 0,0:00:21.80,0:00:24.60,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}THIS TIME...\NIT'S DIFFERENT.
-Dialogue: 0,0:00:24.80,0:00:27.20,Gold,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}IN 3 DAYS...\NYOU'LL KNOW WHY.
+Dialogue: 0,0:00:00.40,0:00:02.60,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}I AM NOT THE NIGHT.
+Dialogue: 0,0:00:02.70,0:00:04.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}THE NIGHT KNEELS TO ME.
+Dialogue: 0,0:00:05.30,0:00:07.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}KINGS BOW.
+Dialogue: 0,0:00:08.00,0:00:10.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}GODS FALL SILENT.
+Dialogue: 0,0:00:11.30,0:00:13.30,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}EIGHTEEN YEARS...
+Dialogue: 0,0:00:13.40,0:00:15.40,Gold,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}RAKTAASUR WAITS FOR NO ONE.\N...EXCEPT ONE.
+Dialogue: 0,0:00:15.70,0:00:18.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}FEAR IS NOT MY WEAPON.\NIT IS MY KINGDOM.
+Dialogue: 0,0:00:19.00,0:00:21.60,Name,,0,0,0,,{\fad(60,250)\fscx150\fscy150\t(0,220,\fscx100\fscy100)\blur1}RAKTAASUR
+Dialogue: 0,0:00:19.25,0:00:21.60,Jp,,0,0,0,,{\fad(300,250)\pos(540,1080)}紅月の王
+Dialogue: 0,0:00:21.80,0:00:24.60,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}FATE DOES NOT ASK ME.\NFATE OBEYS.
+Dialogue: 0,0:00:24.80,0:00:27.20,Gold,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}IN 3 DAYS...\NTHE CRIMSON MOON ANSWERS.
 Dialogue: 0,0:00:27.30,0:00:28.80,Name,,0,0,0,,{\fad(60,250)\fscx150\fscy150\t(0,220,\fscx100\fscy100)\blur1}KNEEL.

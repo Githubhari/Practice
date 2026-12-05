@@ -14,18 +14,18 @@ SEGS = [(0.5, 5.5), (10.2, 16.2), (20.0, 24.5), (25.3, 28.8), (30.2, 40.0)]   # 
 CARD = 3.5
 KING_AT = 19.0
 
-LINES = [  # (start, end, text, style) - doomsday trailer lines
-    (0.4, 2.6, "SOME KINGS RULE LANDS.", "Aura"),
-    (2.7, 4.8, "HE RULES FEAR.", "Aura"),
+LINES = [  # (start, end, text, style) - Russo-style trailer lines, building to the final promise
+    (0.4, 2.6, "EVERY KINGDOM HAS A KING.", "Aura"),
+    (2.7, 4.8, "EVERY KING... HAS ONE HE FEARS.", "Aura"),
     (5.3, 7.8, "ARMIES KNEEL...", "Aura"),
-    (8.0, 10.8, "...BEFORE THEY SEE HIS FACE.", "Aura"),
-    (11.3, 13.3, "FOR 18 YEARS HE WAITED.", "Aura"),
+    (8.0, 10.8, "...WITHOUT BEING ASKED.", "Aura"),
+    (11.3, 13.3, "EIGHTEEN YEARS HE WAITED.", "Aura"),
     (13.4, 15.4, "FOR ONE PRINCE.", "Gold"),
-    (15.7, 18.8, "EVEN HIS SOLDIERS\\NFEAR HIS SILENCE.", "Aura"),
+    (15.7, 18.8, "HIS SCARS REMEMBER WARS\\NTHE WORLD HAS FORGOTTEN.", "Aura"),
     (19.0, 21.6, "RAKTAASUR", "Name"),
     (21.8, 24.6, "HE DOES NOT FORGIVE.\\NHE DOES NOT FORGET.", "Aura"),
-    (24.8, 27.2, "IN 3 DAYS...\\NTHE WAITING ENDS.", "Gold"),
-    (27.3, 28.8, "KNEEL.", "Name"),
+    (24.8, 26.6, "IN 3 DAYS...", "Gold"),
+    (26.7, 28.8, "THE WORLD WILL KNEEL\\NBEFORE HIM.", "Big"),
 ]
 
 
@@ -44,6 +44,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Aura,Bangers,108,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,3,0,1,7,4,2,60,60,420,1
 Style: Gold,Bangers,108,&H004AC9FF,&H004AC9FF,&H00000000,&HAA000000,0,0,0,0,100,100,3,0,1,7,4,2,60,60,420,1
 Style: Jp,IPAGothic,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,24,0,1,4,3,5,40,40,0,1
+Style: Big,Bangers,140,&H003030FF,&H003030FF,&H00000000,&HAA000000,0,0,0,0,100,100,6,0,1,8,5,5,40,40,0,1
 Style: Name,Bangers,190,&H003030FF,&H003030FF,&H00000000,&HAA000000,0,0,0,0,100,100,10,0,1,9,6,5,40,40,0,1
 
 [Events]
@@ -52,7 +53,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = []
     for a, b, t, st in LINES:
         pop = "{\\fad(120,200)\\fscx125\\fscy125\\t(0,180,\\fscx100\\fscy100)}"
-        if st == "Name":
+        if st in ("Name", "Big"):
             pop = "{\\fad(60,250)\\fscx150\\fscy150\\t(0,220,\\fscx100\\fscy100)\\blur1}"
         if st == "Jp":
             pop = "{\\fad(300,250)\\pos(540,1080)}"

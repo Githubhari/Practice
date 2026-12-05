@@ -14,18 +14,17 @@ SEGS = [(0.5, 5.5), (10.2, 16.2), (20.0, 24.5), (25.3, 28.8), (30.2, 40.0)]   # 
 CARD = 3.5
 KING_AT = 19.0
 
-LINES = [  # (start, end, text, style) - god-mode quotes
-    (0.4, 2.6, "I AM NOT THE NIGHT.", "Aura"),
-    (2.7, 4.8, "THE NIGHT KNEELS TO ME.", "Aura"),
-    (5.3, 7.8, "KINGS BOW.", "Aura"),
-    (8.0, 10.8, "GODS FALL SILENT.", "Aura"),
-    (11.3, 13.3, "EIGHTEEN YEARS...", "Aura"),
-    (13.4, 15.4, "RAKTAASUR WAITS FOR NO ONE.\\N...EXCEPT ONE.", "Gold"),
-    (15.7, 18.8, "FEAR IS NOT MY WEAPON.\\NIT IS MY KINGDOM.", "Aura"),
+LINES = [  # (start, end, text, style) - doomsday trailer lines
+    (0.4, 2.6, "SOME KINGS RULE LANDS.", "Aura"),
+    (2.7, 4.8, "HE RULES FEAR.", "Aura"),
+    (5.3, 7.8, "ARMIES KNEEL...", "Aura"),
+    (8.0, 10.8, "...BEFORE THEY SEE HIS FACE.", "Aura"),
+    (11.3, 13.3, "FOR 18 YEARS HE WAITED.", "Aura"),
+    (13.4, 15.4, "FOR ONE PRINCE.", "Gold"),
+    (15.7, 18.8, "EVEN HIS SOLDIERS\\NFEAR HIS SILENCE.", "Aura"),
     (19.0, 21.6, "RAKTAASUR", "Name"),
-    (19.25, 21.6, "紅月の王", "Jp"),
-    (21.8, 24.6, "FATE DOES NOT ASK ME.\\NFATE OBEYS.", "Aura"),
-    (24.8, 27.2, "IN 3 DAYS...\\NTHE CRIMSON MOON ANSWERS.", "Gold"),
+    (21.8, 24.6, "HE DOES NOT FORGIVE.\\NHE DOES NOT FORGET.", "Aura"),
+    (24.8, 27.2, "IN 3 DAYS...\\NTHE WAITING ENDS.", "Gold"),
     (27.3, 28.8, "KNEEL.", "Name"),
 ]
 
@@ -71,12 +70,9 @@ def end_card(path):
     ban = lambda s: ImageFont.truetype(os.path.join(FONTS, "Bangers.ttf"), s)  # noqa: E731
     for txt, f, y, col in (("RAKTAASUR", ban(200), 760, (255, 48, 48)),
                            ("THE HIDDEN PRINCE", ban(84), 960, (255, 201, 74)),
-                           ("IN 3 DAYS  ·  STAY TUNED", ban(70), 1080, (255, 255, 255))):
+                           ("3 DAYS.", ban(110), 1090, (255, 255, 255))):
         w = d.textlength(txt, font=f)
         d.text(((W - w) / 2, y), txt, font=f, fill=col, stroke_width=6, stroke_fill=(0, 0, 0))
-    jp = ImageFont.truetype("/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf", 56)
-    w = d.textlength("紅月の王", font=jp)
-    d.text(((W - w) / 2, 1190), "紅月の王", font=jp, fill=(230, 230, 230))
     img.save(path)
 
 

@@ -10,8 +10,8 @@ Every episode ends on a hook. About 2 minutes each, one episode every 2 days.
 |---|---|---|---|
 | 1 | The Storm | Raktaasur takes Queen Nila. | Guru: "It has begun." |
 | 2 | The Last Lullaby | The light, the escape, Arjun is born, Nila dies. | Raktaasur: "Find them." |
-| 3 | 18 Years Later | Seasons pass. Arjun (18) at the forge with Shankar; Akka Chinni (21) teases him and meets Vikram at the market; Amma feeding him: "Never take this thread off." | A black crow with red eyes watches from a tree. |
-| 4 | The Strength | Arjun lifts the anvil with one hand. At the well he saves an old woman from a bully; his eyes flash gold, the thread glows. The villagers whisper. | The red-eyed crow flies toward a red horizon. |
+| 3 | Two Months | Villain episode: Raktaasur's giant general Kaal (powerful enough to rule the world) fails to find the boy. "I gave you eighteen years. In two months he turns eighteen." The king destroys him with one hand; in his bath, old battle scars glow pink. Far away, Arjun laughs at the forge with Shankar. | "60 DAYS LEFT" over Arjun's laughing face. |
+| 4 | Family Day | (script: ep04_family_day.md) Arjun grows up at the forge, Akka Chinni, Vikram rides up, Amma's thread promise, the red-eyed crow; plus the anvil lift and the bully at the well. | The crow lands on Raktaasur's shoulder: "Show me..." |
 | 5 | Amma's Box | Arjun finds a locked box under Lakshmi's bed: inside is Nila's gold maang tikka. Lakshmi lies: "It was my mother's." | Lakshmi cries alone, holding the tikka. |
 | 6 | The Lullaby | Arjun dreams of a woman humming and wakes up humming the same tune. Lakshmi drops her plate: Nila sang it only once, the night she died. | "Who taught you that song?" |
 | 7 | The Stranger | An old wandering sadhu (Guru Vishwa in disguise) comes to the village, watches Arjun for a long time and gives him a rudraksha bead. | The sadhu, alone: "Not yet, child. Not yet." |
@@ -28,7 +28,7 @@ Every episode ends on a hook. About 2 minutes each, one episode every 2 days.
 | 18+ | Training, then the battle | Guru trains Arjun; Vikram joins him with King Devraj's army; the journey to the demon world; the final battle. | |
 
 Notes:
-- Episodes 3-9 make viewers love the family and the village. Episodes 10-14 bring the danger closer every time. 15-16 is the explosion.
+- Episode 3 shows the villain's power; Episodes 4-9 make viewers love the family and the village. Episodes 10-14 bring the danger closer every time. 15-16 is the explosion.
 - Raktaasur appears briefly in every 2-3 episodes (the crow, the map, the hunters), so the villain never disappears.
 - Recurring props: the red thread, Nila's tikka, the lullaby, lamps, the red moon.
 - New characters to design in Gemini: Chinni (21), Vikram (25), King Devraj, Kavya (potter's daughter), the old sadhu (Guru Vishwa in disguise), demon hunters (human form), the red-eyed crow.

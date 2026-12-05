@@ -32,3 +32,7 @@ Notes:
 - Raktaasur appears briefly in every 2-3 episodes (the crow, the map, the hunters), so the villain never disappears.
 - Recurring props: the red thread, Nila's tikka, the lullaby, lamps, the red moon.
 - New characters to design in Gemini: Chinni (21), Vikram (25), King Devraj, Kavya (potter's daughter), the old sadhu (Guru Vishwa in disguise), demon hunters (human form), the red-eyed crow.
+
+## Script format (Nani's rule)
+Every episode script is written as a screenplay: scene heading, second-by-second action, every dialogue line with the speaker, emotion and delivery, hand and eye movements, camera and sound, then a complete filter-safe Gemini prompt per scene (10-second clips).
+- Special: "Before the Darkness" (special_before_the_darkness.md), Raktaasur's backstory as the kind healer Devansh and the magician Tara; the red thread was his promise to her.

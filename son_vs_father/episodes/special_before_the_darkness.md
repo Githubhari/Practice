@@ -122,7 +122,7 @@ Avoid: red liquid, fire touching people, new characters appearing suddenly, chan
 > **VILLAGER** *(shouting, pointing)*: "Her magic is a curse! Bring her out!"
 **3–6 s:** The door opens. **TARA** steps out, afraid but calm, her hands open in front of her to show she means no harm. The torchlight shines on the red thread on her wrist.
 **6–10 s:** **DEVANSH** runs in from the side and stands in front of her, arms spread wide, protecting her.
-> **DEVANSH** *(desperate, voice breaking)*: "She healed your children! She saved your fields! Please!"
+> **DEVANSH** *(desperate, voice breaking)*: "She healed your families! She saved your fields! Please!"
 **Sound:** crowd shouting, torches crackling, wind.
 
 **How:** New clip, attach Devansh and Tara

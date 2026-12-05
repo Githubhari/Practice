@@ -13,14 +13,12 @@ Style: Name,Bangers,190,&H003030FF,&H003030FF,&H00000000,&HAA000000,0,0,0,0,100,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.40,0:00:02.60,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}EVERY KINGDOM HAS A KING.
-Dialogue: 0,0:00:02.70,0:00:04.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}EVERY KING... HAS ONE HE FEARS.
-Dialogue: 0,0:00:05.30,0:00:07.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}ARMIES KNEEL...
-Dialogue: 0,0:00:08.00,0:00:10.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}...WITHOUT BEING ASKED.
-Dialogue: 0,0:00:11.30,0:00:13.30,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}EIGHTEEN YEARS HE WAITED.
-Dialogue: 0,0:00:13.40,0:00:15.40,Gold,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}FOR ONE PRINCE.
-Dialogue: 0,0:00:15.70,0:00:18.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HIS SCARS REMEMBER WARS\NTHE WORLD HAS FORGOTTEN.
+Dialogue: 0,0:00:00.40,0:00:02.50,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}SOME KINGS RULE LANDS.
+Dialogue: 0,0:00:02.60,0:00:04.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HE RULES FEAR.
+Dialogue: 0,0:00:05.60,0:00:08.00,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}I AM NOT THE DARK.
+Dialogue: 0,0:00:08.20,0:00:10.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}DARK KNEELS IN FRONT OF ME.
+Dialogue: 0,0:00:11.40,0:00:15.30,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HIS SCARS REMEMBER WARS\NTHE WORLD HAS FORGOTTEN.
+Dialogue: 0,0:00:15.70,0:00:18.80,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}EVEN HIS SOLDIERS\NFEAR HIS SILENCE.
 Dialogue: 0,0:00:19.00,0:00:21.60,Name,,0,0,0,,{\fad(60,250)\fscx150\fscy150\t(0,220,\fscx100\fscy100)\blur1}RAKTAASUR
-Dialogue: 0,0:00:21.80,0:00:24.60,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}HE DOES NOT FORGIVE.\NHE DOES NOT FORGET.
-Dialogue: 0,0:00:24.80,0:00:26.60,Gold,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}IN 3 DAYS...
-Dialogue: 0,0:00:26.70,0:00:28.80,Big,,0,0,0,,{\fad(60,250)\fscx150\fscy150\t(0,220,\fscx100\fscy100)\blur1}THE WORLD WILL KNEEL\NBEFORE HIM.
+Dialogue: 0,0:00:21.90,0:00:25.00,Aura,,0,0,0,,{\fad(120,200)\fscx125\fscy125\t(0,180,\fscx100\fscy100)}FATE DOES NOT ASK ME.\NFATE OBEYS.
+Dialogue: 0,0:00:26.00,0:00:28.80,Big,,0,0,0,,{\fad(60,250)\fscx150\fscy150\t(0,220,\fscx100\fscy100)\blur1}WAIT FOR 3 DAYS.

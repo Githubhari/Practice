@@ -14,18 +14,16 @@ SEGS = [(0.5, 5.5), (10.2, 16.2), (20.0, 24.5), (25.3, 28.8), (30.2, 40.0)]   # 
 CARD = 3.5
 KING_AT = 19.0
 
-LINES = [  # (start, end, text, style) - Russo-style trailer lines, building to the final promise
-    (0.4, 2.6, "EVERY KINGDOM HAS A KING.", "Aura"),
-    (2.7, 4.8, "EVERY KING... HAS ONE HE FEARS.", "Aura"),
-    (5.3, 7.8, "ARMIES KNEEL...", "Aura"),
-    (8.0, 10.8, "...WITHOUT BEING ASKED.", "Aura"),
-    (11.3, 13.3, "EIGHTEEN YEARS HE WAITED.", "Aura"),
-    (13.4, 15.4, "FOR ONE PRINCE.", "Gold"),
-    (15.7, 18.8, "HIS SCARS REMEMBER WARS\\NTHE WORLD HAS FORGOTTEN.", "Aura"),
+LINES = [  # (start, end, text, style) - final lines chosen by Nani
+    (0.4, 2.5, "SOME KINGS RULE LANDS.", "Aura"),
+    (2.6, 4.8, "HE RULES FEAR.", "Aura"),
+    (5.6, 8.0, "I AM NOT THE DARK.", "Aura"),
+    (8.2, 10.8, "DARK KNEELS IN FRONT OF ME.", "Aura"),
+    (11.4, 15.3, "HIS SCARS REMEMBER WARS\\NTHE WORLD HAS FORGOTTEN.", "Aura"),
+    (15.7, 18.8, "EVEN HIS SOLDIERS\\NFEAR HIS SILENCE.", "Aura"),
     (19.0, 21.6, "RAKTAASUR", "Name"),
-    (21.8, 24.6, "HE DOES NOT FORGIVE.\\NHE DOES NOT FORGET.", "Aura"),
-    (24.8, 26.6, "IN 3 DAYS...", "Gold"),
-    (26.7, 28.8, "THE WORLD WILL KNEEL\\NBEFORE HIM.", "Big"),
+    (21.9, 25.0, "FATE DOES NOT ASK ME.\\NFATE OBEYS.", "Aura"),
+    (26.0, 28.8, "WAIT FOR 3 DAYS.", "Big"),
 ]
 
 
@@ -71,7 +69,7 @@ def end_card(path):
     ban = lambda s: ImageFont.truetype(os.path.join(FONTS, "Bangers.ttf"), s)  # noqa: E731
     for txt, f, y, col in (("RAKTAASUR", ban(200), 760, (255, 48, 48)),
                            ("THE HIDDEN PRINCE", ban(84), 960, (255, 201, 74)),
-                           ("3 DAYS.", ban(110), 1090, (255, 255, 255))):
+                           ("EPISODE 3  ·  IN 3 DAYS", ban(80), 1090, (255, 255, 255))):
         w = d.textlength(txt, font=f)
         d.text(((W - w) / 2, y), txt, font=f, fill=col, stroke_width=6, stroke_fill=(0, 0, 0))
     img.save(path)

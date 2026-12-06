@@ -1,22 +1,25 @@
-# Channel safety checklist: THE HIDDEN PRINCE
+# Channel safety checklist (imagination stories channel)
 
 ## Channel description (paste in YouTube Studio → Customisation → Basic info)
 ```
-⚔️ THE HIDDEN PRINCE: an original Indian fantasy anime series.
+✨ Welcome to my world of imagination!
 
-A prince hidden in a blacksmith's home. A demon king who waited 18 years. A secret that will turn father against son.
+New stories come alive in my mind every day: brave heroes, dark kings, magical kingdoms, love, family and the battle between good and evil. Here I turn those imaginations into animated stories, so you can see them the way I see them.
 
-New episodes every week · Shorts every day.
+📺 Series:
+⚔️ The Hidden Prince
+🌑 Guardians of the Last Light
+…and many more coming.
 
-🎬 Original story, characters, editing and music by our team.
-🤖 Animation made with AI tools (Google Gemini / Veo), then edited, scored and finished by hand.
-🎵 All background music is composed for this channel.
+🎬 Every story and character is my own. I write, direct, edit and add original music. The animation is made with AI tools to bring my imagination to life.
 
-All characters, kingdoms and gods in this series are fictional. Any resemblance to real people, beliefs or events is coincidental.
-The series contains fantasy battles and dark themes. Recommended for viewers 13+.
+🙏 All characters, kingdoms and gods are fictional. My stories are made only to entertain, never to hurt anyone's feelings, beliefs or culture. If anything ever hurts you, I'm truly sorry. Tell me in the comments and I will correct it.
 
-🔔 Subscribe and turn on notifications so you never miss an episode.
-📩 Business enquiries: [your separate channel email]
+📈 Improving every day to give you better stories.
+
+Fantasy battles · Recommended 13+
+🔔 Subscribe and join my journey!
+📩 Business: [your channel email]
 ```
 
 ## Setup (one time)

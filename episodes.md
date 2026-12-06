@@ -1,0 +1,19 @@
+# The Eraser War — episode log
+
+One 40-second pencil-sketch video per day, uploaded by the creator at 6:30 PM IST.
+Topic is always **The Eraser War**: notebook doodles fighting, and an artist's eraser/pencil interfering.
+Mix of **continuing** episodes (pick up from the last one) and **standalone** episodes (a fresh fight on a new page, possibly new doodles), roughly alternating, never three standalones in a row.
+
+## How an episode is made
+- Engine and Episode 1 script: `eraser-war.html`. Each new episode is a copy at `episodes/epNN.html` with a new script section (title card says `Episode NN · Page <n>`; end card teases the next one).
+- Render: `node tools/render-video.js /abs/path/episodes/epNN.html /abs/path/videos/eraser-war-epNN.mp4` (exactly 40.0 s, 1920×1080, 30 fps; the script pads the timeline to 40 s with the end card).
+
+## Cast
+- **Scratch**: left side, angry eyebrows, the scrappy hero. Learned he can draw his own arms and weapons.
+- **Smudge**: right side, smug, cowardly when losing. Draws shields.
+- **The Artist**: only a giant hand with a pink-and-blue eraser (and sometimes a big yellow pencil). Always gets the last word.
+
+## Episodes
+| # | Type | Page | Story |
+|---|------|------|-------|
+| 1 | continuing (pilot) | 47 | Scratch and Smudge get drawn and fight. The artist erases Scratch's arm; Scratch draws a new arm and a sword, Smudge draws a shield. Scratch cuts the eraser in half; the half lands on Smudge and erases him. Scratch wins, then the artist erases Scratch too. Page turns. |

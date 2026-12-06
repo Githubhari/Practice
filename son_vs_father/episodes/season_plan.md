@@ -35,4 +35,4 @@ Notes:
 
 ## Script format (Nani's rule)
 Every episode script is written as a screenplay: scene heading, second-by-second action, every dialogue line with the speaker, emotion and delivery, hand and eye movements, camera and sound, then a complete filter-safe Gemini prompt per scene (10-second clips).
-- Special: "Before the Darkness" (special_before_the_darkness.md), Raktaasur's backstory as the kind healer Devansh and the magician Tara; the red thread was his promise to her.
+- Special: "RAKTAASUR: ORIGIN" (special_raktaasur_origin.md), 3 parts released right after Episode 3. Devansh, commander of Rudrapura, and Tara, the magician who gave up magic; their twins Ishaan and Diya; King Dhurjaya's lie; the storm god Vajraketu; the cosmic words "a light born from you". It replaces "Before the Darkness".

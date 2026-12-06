@@ -7,6 +7,8 @@ Mix of **continuing** episodes (pick up from the last one) and **standalone** ep
 ## How an episode is made
 - Engine and Episode 1 script: `eraser-war.html`. Each new episode is a copy at `episodes/epNN.html` with a new script section (title card says `Episode NN · Page <n>`; end card teases the next one).
 - Render: `node tools/render-video.js /abs/path/episodes/epNN.html /abs/path/videos/eraser-war-epNN.mp4` (exactly 40.0 s, 1920×1080, 30 fps; the script pads the timeline to 40 s with the end card).
+- Music: the render step also composes original BGM and sound effects with `tools/make-bgm.py` (pure numpy synthesis, no samples, so no copyright issues) and muxes them in at -14 LUFS. The melody is seeded by the episode number, so every episode gets its own tune. Structure: bells over the title card, playful section, tense minor section from the first eraser appearance, triumphant section from the first SHING/YES, bells over the end card.
+- Sound effects follow the engine's cues automatically: red fx text = punch thump, KLANG/TINK/KRAK = metal clang, SHING/SNIKT = blade shimmer, other fx = pop, eraser scrubs = rubbing, pencil drawing = graphite scratch. New props should reuse `fx(...)` and the `kind:'scrub'`/`kind:'pencil'` parts so they get sound.
 
 ## Cast
 - **Scratch**: left side, angry eyebrows, the scrappy hero. Learned he can draw his own arms and weapons.

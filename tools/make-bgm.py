@@ -1,0 +1,270 @@
+#!/usr/bin/env python3
+"""Original background music + sound effects for The Eraser War.
+
+usage: make-bgm.py cues.json out.wav [--seed N]
+
+cues.json (written by render-video.js):
+  {"dur":40, "marks":{"titleEnd":3.2,"endStart":37.1},
+   "events":[{"t":7.9,"type":"fx","txt":"POW!","red":true},
+             {"t":13.3,"type":"eraser"}, {"t":14.4,"type":"scrub","dur":1.6},
+             {"t":3.9,"type":"pencil","dur":2.2}, ...]}
+
+Everything is synthesised here with numpy: no samples, no outside audio.
+Structure: bell intro over the title card -> playful section A ->
+tense minor section B from the first eraser appearance -> triumphant A2 ->
+bell outro over the end card.
+"""
+import json, sys, wave
+import numpy as np
+
+SR = 44100
+args = sys.argv[1:]
+seed = 1
+if '--seed' in args:
+    i = args.index('--seed'); seed = int(args[i + 1]); del args[i:i + 2]
+cues_path, out_path = args
+cues = json.load(open(cues_path))
+DUR = float(cues['dur'])
+T_TITLE = float(cues['marks']['titleEnd'])
+T_END = float(cues['marks']['endStart'])
+EV = cues['events']
+rng = np.random.default_rng(seed)
+
+N = int(DUR * SR) + SR
+mixL = np.zeros(N); mixR = np.zeros(N)
+
+
+def add(sig, t, gain=1.0, pan=0.0):
+    i = int(t * SR)
+    if i >= N or i + len(sig) <= 0:
+        return
+    s = sig[: max(0, N - i)] * gain
+    l = np.cos((pan + 1) * np.pi / 4); r = np.sin((pan + 1) * np.pi / 4)
+    mixL[i:i + len(s)] += s * l * 1.414
+    mixR[i:i + len(s)] += s * r * 1.414
+
+
+def tt(d):
+    return np.arange(int(d * SR)) / SR
+
+
+def lowpass(x, k):
+    k = max(1, int(k))
+    c = np.cumsum(np.concatenate([np.zeros(k), x]))
+    return (c[k:] - c[:-k]) / k
+
+
+def env(t, a=0.005, d=0.3):
+    return np.minimum(1, t / a) * np.exp(-t / d)
+
+
+def hz(m):
+    return 440.0 * 2 ** ((m - 69) / 12)
+
+
+# ---------- instruments ----------
+def pluck(m, d=0.45, bright=1.0):
+    t = tt(d); f = hz(m); s = np.zeros_like(t)
+    for k in range(1, 9):
+        if f * k > 9000: break
+        s += np.sin(2 * np.pi * f * k * t) / k * np.exp(-t * (3 + k * 2.2 / bright))
+    return s * np.minimum(1, t / 0.003) * 0.5
+
+
+def marimba(m, d=0.6):
+    t = tt(d); f = hz(m)
+    s = np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * f * 3.93 * t) * np.exp(-t * 18)
+    return s * env(t, 0.002, 0.22) * 0.6
+
+
+def bell(m, d=1.6):
+    t = tt(d); f = hz(m)
+    s = (np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 3)
+         + 0.2 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 6))
+    return s * env(t, 0.002, 0.55) * 0.45
+
+
+def bass(m, d=0.42):
+    t = tt(d); f = hz(m)
+    s = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) * np.exp(-t * 8)
+    return s * np.minimum(1, t / 0.004) * np.exp(-t * 4.5) * 0.8
+
+
+def pad(ms, d):
+    t = tt(d); s = np.zeros_like(t)
+    for m in ms:
+        for det in (-0.08, 0.08):
+            s += np.sin(2 * np.pi * hz(m + det) * t)
+    a = np.minimum(1, t / 0.35) * np.minimum(1, (d - t) / 0.4)
+    return s * a * 0.06
+
+
+def kick():
+    t = tt(0.32); f = 45 + 95 * np.exp(-t * 28)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 11) * 0.9
+
+
+def snare():
+    t = tt(0.22); n = rng.standard_normal(len(t)); n = n - lowpass(n, 6)
+    return (n * 0.5 + np.sin(2 * np.pi * 190 * t) * 0.4) * np.exp(-t * 22) * 0.55
+
+
+def hat(open_=False):
+    t = tt(0.12 if not open_ else 0.3); n = rng.standard_normal(len(t)); n = n - lowpass(n, 2)
+    return n * np.exp(-t * (60 if not open_ else 14)) * 0.16
+
+
+def swoosh(d=0.9):
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 3)
+    a = (t / d) ** 2 * np.minimum(1, (d - t) / 0.05)
+    return n * a * 0.25
+
+
+# ---------- sound effects ----------
+def sfx_hit():
+    t = tt(0.25); f = 60 + 140 * np.exp(-t * 35)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14)
+    n = lowpass(rng.standard_normal(len(t)), 8) * np.exp(-t * 30) * 2.5
+    return (body + n) * 0.8
+
+
+def sfx_clang():
+    t = tt(0.8); s = np.zeros_like(t)
+    for f, a in ((523, 1), (1307, .7), (2103, .5), (3011, .35), (4180, .2)):
+        s += a * np.sin(2 * np.pi * f * t) * np.exp(-t * (4 + f / 900))
+    return s * np.minimum(1, t / 0.001) * 0.35
+
+
+def sfx_shing():
+    t = tt(0.6); f = 1800 + 2600 * t / 0.6
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 5) * 0.3
+    n = rng.standard_normal(len(t)); n = (n - lowpass(n, 2)) * np.exp(-t * 9) * 0.15
+    return s + n
+
+
+def sfx_pop():
+    t = tt(0.12); f = 1000 * np.exp(-t * 12)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 30) * 0.4
+
+
+def sfx_scrub(d):
+    t = tt(d); n = lowpass(rng.standard_normal(len(t)), 14)
+    rub = np.abs(np.sin(2 * np.pi * 6.0 * t)) ** 1.5
+    a = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.12)
+    return n * rub * a * 1.6
+
+
+def sfx_pencil(d):
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 3)
+    n = lowpass(n, 4)  # take the hiss off the top: a soft graphite scratch, not white noise
+    strokes = np.clip(np.sin(2 * np.pi * 3.3 * t + np.sin(2 * np.pi * .7 * t) * 2), 0, 1) ** 2
+    a = np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.1)
+    return n * strokes * a * 0.12
+
+
+# ---------- composition ----------
+BPM = 124; BEAT = 60 / BPM; BAR = BEAT * 4
+C = {'C': [48, 52, 55], 'Am': [45, 48, 52], 'F': [41, 45, 48], 'G': [43, 47, 50],
+     'Dm': [38, 41, 45], 'E': [40, 44, 47], 'Em': [40, 43, 47]}
+PROG = {'A': ['C', 'Am', 'F', 'G'], 'B': ['Am', 'F', 'Dm', 'E'], 'A2': ['F', 'G', 'Em', 'Am', 'F', 'G', 'C', 'C']}
+SCALE = [0, 2, 4, 7, 9]  # major pentatonic on C
+RHYTHMS = [[0, 1, 2, 3, 4, 6], [0, 2, 3, 4, 6, 7], [0, 1.5, 3, 4, 5, 6], [0, 2, 4, 5, 6], [0, 1, 2, 4, 6, 7]]
+
+
+def make_motif(prog, bars, low=72):
+    """A short melody, a list of (beat offset in eighths, midi, length in eighths) per bar."""
+    out = []; cur = low + 4
+    for b in range(bars):
+        ch = C[prog[b % len(prog)]]
+        r = RHYTHMS[rng.integers(len(RHYTHMS))]
+        notes = []
+        for j, pos in enumerate(r):
+            pool = [low - 12 + o + 12 * k for k in range(3) for o in SCALE]
+            if j == 0:  # land on a chord tone at the start of a bar
+                pool = [m + 24 for m in ch] + [m + 36 for m in ch]
+            pool = [m for m in pool if abs(m - cur) <= 5] or pool
+            cur = int(rng.choice(pool))
+            nxt = r[j + 1] if j + 1 < len(r) else 8
+            notes.append((pos, cur, nxt - pos))
+        out.append(notes)
+    return out
+
+
+sections = []
+eraser_ts = [e['t'] for e in EV if e['type'] == 'eraser']
+tB = eraser_ts[0] if eraser_ts and T_TITLE + 4 < eraser_ts[0] < T_END - 6 else T_TITLE + (T_END - T_TITLE) * 0.38
+triumph = [e['t'] for e in EV if e['type'] == 'fx' and any(w in e['txt'].upper() for w in ('SHING', 'YES', 'WIN'))]
+tA2 = next((x for x in triumph if x > tB + 3), min(tB + 9, T_END - 4))
+sections = [('A', T_TITLE, tB), ('B', tB, tA2), ('A2', tA2, T_END)]
+
+motifs = {k: make_motif(PROG[k], len(PROG[k]), 72 if k != 'B' else 69) for k in PROG}
+
+# intro: bell arpeggio over the title card
+for i, m in enumerate([72, 76, 79, 84, 79, 88]):
+    add(bell(m), 0.25 + i * min(0.42, (T_TITLE - 0.8) / 6), 0.55, 0.3 - i * 0.1)
+add(pad([60, 64, 67], T_TITLE + 0.2), 0, 1.0)
+
+for name, t0, t1 in sections:
+    prog = PROG[name]; mot = motifs[name]
+    add(swoosh(min(0.9, BEAT * 2)), t0 - min(0.9, BEAT * 2), 0.8 if name == 'B' else 0.4)
+    nb = int(np.ceil((t1 - t0) / BAR))
+    for b in range(nb):
+        bt = t0 + b * BAR
+        ch = C[prog[b % len(prog)]]
+        add(pad([m + 12 for m in ch], BAR + 0.05), bt, 1.0 if name != 'B' else 1.3)
+        for e8 in range(8):
+            t = bt + e8 * BEAT / 2
+            if t >= t1: break
+            if name == 'B':  # driving minor pulse
+                add(bass(ch[0] - 12 + (12 if e8 % 2 else 0), BEAT / 2 * 0.9), t, 0.7)
+                if e8 % 2 == 0: add(kick(), t, 0.75)
+                if e8 in (2, 6): add(snare(), t, 0.7)
+                add(hat(), t, 0.9, -0.5 if e8 % 2 else 0.5)
+            else:
+                if e8 in (0, 3, 4, 7): add(bass(ch[0] - 12 if e8 < 4 else ch[2] - 12), t, 0.8)
+                if e8 in (0, 5): add(kick(), t, 0.7)
+                if e8 in (2, 6): add(snare(), t, 0.5)
+                add(hat(e8 == 7), t, 0.6, -0.5 if e8 % 2 else 0.5)
+        for pos, m, ln in mot[b % len(mot)]:
+            t = bt + pos * BEAT / 2
+            if t >= t1 - 0.05: continue
+            if name == 'B':
+                add(pluck(m, 0.35, 0.7), t, 0.55, 0.25)
+            else:
+                add(marimba(m), t, 0.75, 0.2)
+                add(pluck(m - 12, 0.4), t, 0.25, -0.2)
+                if name == 'A2': add(bell(m + 12, 0.9), t, 0.18, 0.4)
+
+# outro: bells over the end card, landing on C
+add(swoosh(0.6), T_END - 0.6, 0.3)
+oi = [84, 79, 76, 72, 76, 79, 84]
+for i, m in enumerate(oi):
+    add(bell(m, 1.8), T_END + 0.1 + i * 0.3, 0.5, -0.3 + i * 0.1)
+add(pad([48, 55, 60, 64], DUR - T_END + 0.5), T_END, 1.6)
+add(bass(36, 1.5), T_END + 0.1, 0.8)
+
+# ---------- sound effects from the cue list ----------
+for e in EV:
+    t = e['t']
+    if e['type'] == 'fx':
+        w = e['txt'].upper()
+        if any(k in w for k in ('KLANG', 'TINK', 'KRAK', 'CLANG')): add(sfx_clang(), t, 0.9, rng.uniform(-.2, .2))
+        elif any(k in w for k in ('SHING', 'SNIKT', 'SWISH')): add(sfx_shing(), t, 0.9)
+        elif e.get('red'): add(sfx_hit(), t, 1.0, rng.uniform(-.3, .3))
+        else: add(sfx_pop(), t, 0.6)
+    elif e['type'] == 'scrub':
+        add(sfx_scrub(e['dur']), t, 0.9)
+    elif e['type'] == 'pencil':
+        add(sfx_pencil(e['dur']), t, 0.9, 0.15)
+
+# ---------- master ----------
+L = mixL[: int(DUR * SR)]; R = mixR[: int(DUR * SR)]
+fade = np.ones(len(L)); nf = int(1.2 * SR); fade[-nf:] = np.linspace(1, 0, nf) ** 1.5
+fade[: int(0.02 * SR)] = np.linspace(0, 1, int(0.02 * SR))
+L *= fade; R *= fade
+pk = max(np.abs(L).max(), np.abs(R).max()) or 1
+L = np.tanh(L / pk * 1.4) / np.tanh(1.4) * 0.89; R = np.tanh(R / pk * 1.4) / np.tanh(1.4) * 0.89
+data = (np.stack([L, R], 1) * 32767).astype('<i2')
+with wave.open(out_path, 'wb') as w:
+    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(data.tobytes())
+print(f'wrote {out_path}: {DUR:.1f}s, sections ' + ', '.join(f'{n}@{a:.1f}s' for n, a, _ in sections))

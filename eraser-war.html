@@ -152,7 +152,8 @@ function drawEraser(x,y,rot,s=1,part,hand){
     ctx.beginPath();ctx.ellipse(x-44,y-2,8,12,0,0,TAU);ctx.fillStyle='rgba(251,248,239,.96)';ctx.fill();stroke(circ(x-44,y-2,9),304,1,{w:1.8});}
 }
 function crumb(x,y,n=1){for(let i=0;i<n;i++){const r=Math.random();crumbs.push({x:x+(Math.random()-.5)*40,y,vx:(Math.random()-.5)*160,vy:-40-r*110,l:1,c:r<.55?'#e88fa6':'#8f8f99'});}}
-function fx(txt,x,y,red=true){fxs.push({txt,x,y,t:0,r:(Math.random()-.5)*.4,red});shk=Math.max(shk,.18);}
+const fxlog=[];
+function fx(txt,x,y,red=true){fxlog.push({t:+clock.toFixed(3),type:'fx',txt,red});fxs.push({txt,x,y,t:0,r:(Math.random()-.5)*.4,red});shk=Math.max(shk,.18);}
 
 /* ---------- timeline ---------- */
 const seq=[];let si=0,st=0;
@@ -160,16 +161,16 @@ function S(dur,c,parts){seq.push({dur,cap:c,parts:parts.map(p=>typeof p==='funct
 const once=fn=>({init:fn,step(){}});
 function pose(F,to){let from;return{init(){from={...F.pose};},step(p){F.pose=lp(from,{...from,...to},eio(p));}};}
 function walk(F,x2){let x0;return{init(){x0=F.pose.x;},step(p){F.pose.x=x0+(x2-x0)*eio(p);const s=Math.sin(p*Math.PI*6);F.pose.lF=[.45*s,.2*s+.1];F.pose.lB=[-.45*s,-.2*s+.1];F.pose.y=-Math.abs(s)*4;}};}
-function drawIn(F){return{step(p){const n=LIMBS.length;let cur=null;LIMBS.forEach((k,i)=>{const v=clamp(p*n-i);F.l[k].d=v;if(v>0&&v<1)cur=[k,v];});bigPen=cur?ptAt(geo(F)[cur[0]],cur[1]):null;}};}
+function drawIn(F){return{kind:'pencil',step(p){const n=LIMBS.length;let cur=null;LIMBS.forEach((k,i)=>{const v=clamp(p*n-i);F.l[k].d=v;if(v>0&&v<1)cur=[k,v];});bigPen=cur?ptAt(geo(F)[cur[0]],cur[1]):null;}};}
 const faceOf=(F,f)=>once(()=>F.face=f);
 const hitFx=(F,t)=>once(()=>{const g=geo(F);fx(t,g.hc[0],g.hc[1]-46);});
-function eraserTo(tf){let from,to;return{init(){to=tf();if(!E.vis){E.vis=true;E.x=to[0]-40;E.y=-90;}from=[E.x,E.y];},step(p){const q=eio(p);E.x=from[0]+(to[0]-from[0])*q;E.y=from[1]+(to[1]-from[1])*q;if(p>=1&&to[1]<0)E.vis=false;}};}
-function scrubLimb(F,k){let c;return{init(){const g=geo(F);c=g[k][1];F.face='shock';},step(p){E.x=c[0]+Math.sin(clock*38)*16;E.y=c[1]-12;F.l[k].e=p;if(p<1&&Math.random()<.5)crumb(E.x,E.y+18);}};}
+function eraserTo(tf){let from,to;return{init(){to=tf();if(!E.vis&&to[1]>0){fxlog.push({t:+clock.toFixed(3),type:'eraser'});}if(!E.vis){E.vis=true;E.x=to[0]-40;E.y=-90;}from=[E.x,E.y];},step(p){const q=eio(p);E.x=from[0]+(to[0]-from[0])*q;E.y=from[1]+(to[1]-from[1])*q;if(p>=1&&to[1]<0)E.vis=false;}};}
+function scrubLimb(F,k){let c;return{kind:'scrub',init(){const g=geo(F);c=g[k][1];F.face='shock';},step(p){E.x=c[0]+Math.sin(clock*38)*16;E.y=c[1]-12;F.l[k].e=p;if(p<1&&Math.random()<.5)crumb(E.x,E.y+18);}};}
 const RANGE={head:[0,.2],aF:[.18,.45],aB:[.22,.5],torso:[.3,.62],lF:[.6,1],lB:[.64,1]};
-function scrubDown(F,obj,extra){let y0,y1;return{init(){const g=geo(F);y0=g.hc[1]-30;y1=G-14;},step(p){const o=obj();if(!o)return;o.y=y0+(y1-y0)*p;o.x=F.pose.x+Math.sin(clock*38)*14;
+function scrubDown(F,obj,extra){let y0,y1;return{kind:'scrub',init(){const g=geo(F);y0=g.hc[1]-30;y1=G-14;},step(p){const o=obj();if(!o)return;o.y=y0+(y1-y0)*p;o.x=F.pose.x+Math.sin(clock*38)*14;
   LIMBS.forEach(k=>{const[a,b]=RANGE[k];F.l[k].e=Math.max(F.l[k].e,clamp((p-a)/(b-a)));});F.sword=Math.min(F.sword,1-clamp(p*2.5));F.shield=Math.min(F.shield,1-clamp(p*2));
   if(p<1&&Math.random()<.6)crumb(o.x,o.y+18);extra&&extra(p);}};}
-function drawWith(F,key){return{init(){if(key==='aF'){F.l.aF.e=0;F.l.aF.u=0;F.l.aF.d=0;F.penFn=g=>ptAt(g.aF,F.l.aF.d);}else if(key==='sword')F.penFn=g=>ptAt(swordPts(g),F.sword);else F.penFn=g=>ptAt(shieldPts(F,g),F.shield);},
+function drawWith(F,key){return{kind:'pencil',init(){if(key==='aF'){F.l.aF.e=0;F.l.aF.u=0;F.l.aF.d=0;F.penFn=g=>ptAt(g.aF,F.l.aF.d);}else if(key==='sword')F.penFn=g=>ptAt(swordPts(g),F.sword);else F.penFn=g=>ptAt(shieldPts(F,g),F.shield);},
   step(p){if(key==='aF')F.l.aF.d=p;else F[key]=p;}};}
 
 S(.7,'Page 47. Somebody was bored in maths class.',[]);
@@ -217,7 +218,7 @@ S(40-TITLE-body,'',[p=>{flip=1;card={a:'Tomorrow: Episode 2',b:'Same notebook. N
 seq.unshift({dur:TITLE,cap:'',parts:[{step(p){card=p<1?{a:'The Eraser War',b:'Episode 1 · Page 47',al:clamp(Math.min(p*4,(1-p)*4))}:null;}}]});}
 
 function reset(){resetF(A);resetF(B);E.vis=false;crumbs=[];fxs=[];halves=[];half=null;flip=0;bigPen=null;card=null;}
-function startScene(s){if(s.cap!=null&&s.cap!==cap){cap=s.cap;capT=0;cv.setAttribute('aria-label','The Eraser War: '+cap);}s.parts.forEach(q=>q.init&&q.init());}
+function startScene(s){if(s.cap!=null&&s.cap!==cap){cap=s.cap;capT=0;cv.setAttribute('aria-label','The Eraser War: '+cap);}s.parts.forEach(q=>{q.init&&q.init();if(q.kind)fxlog.push({t:+clock.toFixed(3),type:q.kind,dur:s.dur});});}
 function restart(){reset();si=0;st=0;cap='';startScene(seq[0]);}
 
 /* ---------- loop ---------- */
@@ -278,7 +279,7 @@ cv.addEventListener('pointerdown',e=>{
     if(hit)fx('HEY!',F.g.hc[0],F.g.hc[1]-50,false);});
 });
 if(REN)paused=true;
-window.__ew={dur:seq.reduce((t,q)=>t+q.dur,0),frame(dt){update(dt);render();}};
+window.__ew={fxlog,marks:{titleEnd:seq[0].dur,endStart:seq.reduce((t,q)=>t+q.dur,0)-seq[seq.length-1].dur},dur:seq.reduce((t,q)=>t+q.dur,0),frame(dt){update(dt);render();}};
 setPlay();restart();
 if(document.fonts)document.fonts.ready.then(()=>{});
 if(!REN)requestAnimationFrame(frame);else{fit();render();}

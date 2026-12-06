@@ -56,13 +56,14 @@ button[aria-pressed=true]{background:var(--pink)}
 const cv=document.getElementById('c'),ctx=cv.getContext('2d');
 const W=1000,H=600,G=478,TAU=Math.PI*2;
 let scale=1;
-function fit(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=Math.max(1,Math.round(r.width*d));cv.height=Math.max(1,Math.round(r.height*d));scale=cv.width/W;}
+function fit(){if(REN){cv.width=1800;cv.height=1080;scale=1.8;return;}const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=Math.max(1,Math.round(r.width*d));cv.height=Math.max(1,Math.round(r.height*d));scale=cv.width/W;}
 const ro=new ResizeObserver(fit);ro.observe(cv);
+const REN=location.search.includes('render');
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 const eio=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2;
 function rnd(a,b,c){const h=Math.sin(a*127.1+b*311.7+c*74.7)*43758.5453;return h-Math.floor(h);}
-let clock=0,boil=0,shk=0,cap='',capT=0,flip=0,bigPen=null;
+let card=null,clock=0,boil=0,shk=0,cap='',capT=0,flip=0,bigPen=null;
 let crumbs=[],fxs=[],clicks=[],halves=[],half=null;
 const E={x:0,y:-100,vis:false,held:true};
 
@@ -211,9 +212,11 @@ S(1.3,'…but the artist always gets the last word.',[once(()=>{E.vis=false;}),e
 S(1.9,null,[scrubDown(A,()=>E)]);
 S(.8,null,[eraserTo(()=>[E.x+80,-120])]);
 S(1.3,'Turn the page.',[p=>{flip=eio(p);}]);
-S(.5,null,[]);
+{const body=seq.reduce((t,q)=>t+q.dur,0),TITLE=3.2;
+S(40-TITLE-body,'',[p=>{flip=1;card={a:'Tomorrow: Episode 2',b:'Same notebook. New page.',al:clamp(p*3)};}]);
+seq.unshift({dur:TITLE,cap:'',parts:[{step(p){card=p<1?{a:'The Eraser War',b:'Episode 1 · Page 47',al:clamp(Math.min(p*4,(1-p)*4))}:null;}}]});}
 
-function reset(){resetF(A);resetF(B);E.vis=false;crumbs=[];fxs=[];halves=[];half=null;flip=0;bigPen=null;}
+function reset(){resetF(A);resetF(B);E.vis=false;crumbs=[];fxs=[];halves=[];half=null;flip=0;bigPen=null;card=null;}
 function startScene(s){if(s.cap!=null&&s.cap!==cap){cap=s.cap;capT=0;cv.setAttribute('aria-label','The Eraser War: '+cap);}s.parts.forEach(q=>q.init&&q.init());}
 function restart(){reset();si=0;st=0;cap='';startScene(seq[0]);}
 
@@ -256,6 +259,8 @@ function render(){
     ctx.font='700 38px Caveat,cursive';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=f.red?'#c8382f':'#2b2b33';ctx.fillText(f.txt,0,2);ctx.restore();ctx.textBaseline='alphabetic';});
   if(flip>0){const x=W*(1-flip);ctx.save();ctx.beginPath();ctx.rect(x,0,W-x+2,H);ctx.clip();paper();ctx.restore();
     const gr=ctx.createLinearGradient(x-40,0,x,0);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.18)');ctx.fillStyle=gr;ctx.fillRect(x-40,0,40,H);}
+  if(card){ctx.globalAlpha=card.al;ctx.textAlign='center';ctx.fillStyle='#26262e';ctx.font='700 104px Caveat,cursive';ctx.fillText(card.a,W/2+20,290);
+    ctx.font='600 40px Caveat,cursive';ctx.fillStyle='#c8382f';ctx.fillText(card.b,W/2+20,352);stroke([[W/2-200,312],[W/2+240,308]],880,clamp(card.al*1.2),{w:2.4,c:'200,56,47'});ctx.globalAlpha=1;}
 }
 let last=performance.now(),paused=RM,speed=1;
 function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!paused)update(dt*speed);render();requestAnimationFrame(frame);}
@@ -272,9 +277,11 @@ cv.addEventListener('pointerdown',e=>{
   [A,B].forEach(F=>{if(!F.g)return;let hit=false;LIMBS.forEach(k=>{const L=F.l[k];if(L.d<.5||eff(L)>.9)return;if(resample(F.g[k],6).some(q=>Math.hypot(q[0]-x,q[1]-y)<28)){L.u=1;L.ut=0;hit=true;}});
     if(hit)fx('HEY!',F.g.hc[0],F.g.hc[1]-50,false);});
 });
+if(REN)paused=true;
+window.__ew={dur:seq.reduce((t,q)=>t+q.dur,0),frame(dt){update(dt);render();}};
 setPlay();restart();
 if(document.fonts)document.fonts.ready.then(()=>{});
-requestAnimationFrame(frame);
+if(!REN)requestAnimationFrame(frame);else{fit();render();}
 }
 </script>
 </body>

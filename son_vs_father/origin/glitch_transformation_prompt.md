@@ -11,15 +11,15 @@ DEVANSH: very handsome Indian warrior commander, age 28, fair skin, warm brown e
 RAKTAASUR: the same man years later as a demon king: long straight black hair loose in a middle part, a thin gold circlet with a red gem, sharp narrow glowing golden eyes, long black coat with gold trim and a high collar over a dark red robe, a dark red aura like smoke.
 TIMELINE:
 0-4 s: Clean, warm, smooth image, no glitches. Medium shot of the throne. Princess Tara stands behind her father, looks down the hall toward Devansh and smiles shyly, eyes shining with love. Devansh looks up at her from below the steps and smiles back gently, his hand on his chest in a respectful bow.
-4-5 s: Quick push-in to a close-up of Devansh's warm smiling face. Suddenly a violent digital glitch hits the image: RGB colour split, horizontal scan-line tearing, frames jumping, the warm colours flashing to crimson and black.
-5-7 s: Through the glitch flashes, his face transforms: the warm brown eyes turn glowing gold, his tied hair falls loose into a middle part, a thin gold circlet with a red gem appears on his forehead, the silver armour turns into a long black coat with gold trim, a dark red aura bursts around him, the golden hall behind him turns into black obsidian under a crimson moon.
-7-8 s: The glitch stops on one clean, perfectly still frame: Raktaasur's cold face staring straight into the camera with glowing golden eyes. Silence.
-No dialogue. Nobody speaks.
-Audio: soft temple bells and a gentle flute in the first half, then harsh digital glitch noise, a deep bass hit and a heartbeat, then total silence on the last frame.
+4-5 s: Hard cut: the same Devansh outside, alone in a storm of grey ash, on his knees. He throws his head back and SCREAMS in rage and grief toward the sky. The moment he screams, a violent digital glitch hits the image: RGB colour split, horizontal scan-line tearing, frames jumping, warm colours flashing to crimson and black.
+5-7 s: Still screaming, he rises off the ground and flies slowly up into the air, arms spread wide. Through the glitch flashes he transforms: his tied hair whips loose into a long middle part, his brown eyes burst into glowing gold, a thin gold circlet with a red gem forms on his forehead, the silver armour cracks and turns into a long black coat with gold trim, a huge dark red aura explodes around him like a storm, red lightning tears the sky open and an enormous crimson moon appears behind him. The ground below cracks in a giant circle.
+7-8 s: The glitch stops on one clean, frozen frame: Raktaasur floating high in the air under the crimson moon, arms spread, the red aura swirling, glowing golden eyes staring straight down into the camera. Doomsday. Silence.
+No dialogue and no words; only his wordless scream of rage from second 4 to 7.
+Audio: soft temple bells and a gentle flute in the first half, then his raw scream mixed with harsh digital glitch noise, thunder, a rising roar of wind and a massive bass hit, then total silence on the last frame.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair before second 4, distorted face, extra fingers, warped hands, on-screen text, subtitles, watermark.
 ```
 
 ## Backup (if Gemini can't do the glitch well)
 Make two clean clips and Mitra adds the glitch in the edit (RGB split, scan-line tearing, frame jumps, sound):
 - Clip 1 (8 s): seconds 0-4 of the prompt above, ending on a close-up of Devansh smiling.
-- Clip 2 (8 s): the close-up of Raktaasur's face in the black obsidian hall under the crimson moon, slowly opening his glowing golden eyes and staring into the camera, a dark red aura drifting.
+- Clip 2 (8 s): seconds 4-8 of the prompt above (the scream, flying up, the transformation), without the glitch words. Or simply: the close-up of Raktaasur's face in the black obsidian hall under the crimson moon, slowly opening his glowing golden eyes and staring into the camera, a dark red aura drifting.

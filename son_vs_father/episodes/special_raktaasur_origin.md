@@ -2,17 +2,18 @@
 
 **Replaces** `special_before_the_darkness.md` (Devansh is now the kingdom's commander, not a healer).
 **Length:** 3 parts, about **2 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.
-**Release:** right after Episode 3, one part every 2 days, then Episode 4. Cut 2 teaser Shorts from each part.
+**Release:** Part 1 on Wed 16 Dec (his name is revealed), Part 2 on Wed 23 Dec, Part 3 on Wed 30 Dec, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).
+**Part 1 is already partly made:** shot 8 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.
 
 ## The story in one breath
-Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** in a golden age. After they were gone, the king's younger brother **DHURJAYA** took the crown. His first decree: *magic is forbidden*. He feared his niece, **PRINCESS TARA**, who had her mother's magic and the true king's blood, so he took her jewels and her place and treated her like a servant in her own palace. She obeyed his law and never used her magic. Every man wanted her and feared her; only **DEVANSH**, the strongest and kindest commander of the army, loved her without fear. They married and had twins, **ISHAAN and DIYA**. Dhurjaya saw the true king's daughter and the commander the army loved, together, and feared for his throne.
+Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. **PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment the old king's heart gave way; his last words were *"keep her smiling"*. The king's younger brother **DHURJAYA** took the crown. Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first decree: *magic is forbidden*. Tara, who had her mother's magic, obeyed and never used it again. Dhurjaya saw the true king's heir and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.
 
 Then gods and demons went to war on the **sacred battleground**, the only place where powers are allowed. The arrogant storm god **VAJRAKETU** broke that law: chasing a small imp, he threw his lightning into the village, right at Tara's door. On the battlefield, a god fell to a demon. The gods won and left without caring about the earth. The king saw his chance: he sent Devansh far away, then told the people *"Tara used magic and struck down a god."* Chained in iron that silenced her magic, Tara was locked inside her home and the house was set on fire. The twins ran in through the back door to find her. Nobody saw them.
 
 In her last moments, Tara hummed her lullaby and poured all her magic into what would remain of her. Devansh came home to glowing silver ash, the red thread and two toy horses. The king took his title. The old flower woman told him the truth. He touched the ash, and Tara's power, multiplied a million times by his grief and rage, became his. He rose as **RAKTAASUR**. He took the magic of the royal magicians, the light of the king's army, the power of Vajraketu and his golden host, and finally the king himself. A red storm covered the kingdom. Then the stars spoke: *"Three lights were taken. Three can return... in the eighteenth year of a light born from you."* He saw a queen with a lamp (NILA) and whispered: *"Forgive me."*
 
 ## Director's secrets (do not reveal on screen)
-1. **He only took the adharmic.** Everyone he destroys was shown being cruel first: the laughing soldiers and ministers (Part 2, shot 8), Vajraketu ("dust under my feet"), the king. The **red storm** (Part 3, shot 12) did not take the villagers: it **carried the innocent families to a hidden valley**. The faint blue shimmer in the mist is Tara's magic protecting them. The old flower woman will appear alive in the finale. The audience must believe he destroyed everyone until the end of the series.
+1. **He only took the adharmic.** Everyone he destroys was shown being cruel first: the laughing soldiers and ministers (Part 2, shot 11), Vajraketu ("dust under my feet"), the king. The **red storm** (Part 3, shot 12) did not take the villagers: it **carried the innocent families to a hidden valley**. The faint blue shimmer in the mist is Tara's magic protecting them. The old flower woman will appear alive in the finale. The audience must believe he destroyed everyone until the end of the series.
 2. **The cosmic event.** The stars' words mean his family can return only when a light born from him turns eighteen, and only through that light. Viewers should guess that he tricked Nila to make that child. **He deceived only one person: Nila.** Maharshi Vishwa knows everything ("the price will break even him") and reveals it in Episode 17.
 3. **Links to the series:** the red thread (Episode 3, shot 21), Tara's lullaby = the music box = the song Arjun hums in Episode 6, the crimson moon rises for the first time on the night Raktaasur is born, and Devansh's eyes turn the same gold as the king's.
 4. **The twins' faces are never shown.** We feel them through sandals, handprints, toy horses and laughter. It is more painful and passes the filter.
@@ -29,6 +30,14 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 **Tara:**
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+```
+**King Suryavardhan:**
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
+```
+**The royal herald:**
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. an older Indian man with a white turban, a neat grey moustache, white and saffron palace clothes, holding a long curved brass horn.
 ```
 **King Dhurjaya:**
 ```
@@ -48,59 +57,316 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 - Every shot is a **new clip**; attach the images listed under **Attach**. Copy the WHOLE grey box.
 - Dialogue shots are close-ups of ONE speaker with ONE line. If lips are off, regenerate only that shot.
 - **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. (Every prompt below was checked automatically.)
-- If Part 1 shot 14 (the twins running to Appa) is blocked, use the backup prompt under it.
-- Save as `o1_01.mp4 … o1_15.mp4`, `o2_01 … o2_16`, `o3_01 … o3_16`.
+- If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.
+- Save as `o1_01.mp4 … o1_24.mp4`, `o2_01 … o2_19`, `o3_01 … o3_16`.
 
 ---
 
 # PART 1: THE COMMANDER AND THE PRINCESS
-*A good king's daughter, a cruel uncle on the throne, and a commander who loves her without fear.*
+*A victory, a smile, a king's last promise, and the days of love before the darkness.*
 
 | # | Shot | Line |
 |---|---|---|
-| 1 | The golden days | — |
-| 2 | The crown changes hands | — |
-| 3 | The first decree | *"From today... magic is forbidden in Rudrapura."* |
-| 4 | The commander | — |
-| 5 | The jealous king | *"The people cheer for him... not for their king."* |
-| 6 | Every eye on her | — |
-| 7 | The promise to the law | — |
-| 8 | He saw everything | *"You stopped yourself. Why?"* |
-| 9 | A promise is stronger | *"Because a promise is stronger than magic."* |
-| 10 | The red thread | *"My promise. I will always come back to you."* |
-| 11 | I will always wait | *"Then I will always wait."* |
-| 12 | The wedding | — |
-| 13 | Two pairs of sandals | — |
-| 14 | Appa is home | — |
-| 15 | The lullaby | — |
-| 16 | Together they could take my throne | *"Her mother's magic... his sword... together they could take my throne."* |
-| 17 | The sky breaks | — |
+| 1 | For Rudrapura! | *"For Rudrapura!"* |
+| 2 | The storm of steel | — |
+| 3 | The giant | — |
+| 4 | Go home | *"Go home. This war is over."* |
+| 5 | Victory | — |
+| 6 | The hero returns | — |
+| 7 | His name | *"Commander Devansh has returned!"* |
+| 8 | Her smile | — |
+| 9 | As I promised | *"As I promised... my Tara's hand is yours."* |
+| 10 | The king falls | — |
+| 11 | Keep her smiling | *"Devansh... keep her smiling. Promise me."* |
+| 12 | I promise | *"I promise."* |
+| 13 | The hand goes still | — |
+| 14 | The crown changes hands | — |
+| 15 | The wedding | — |
+| 16 | The red thread | *"My promise. I will always come back to you."* |
+| 17 | I will always wait | *"Then I will always wait."* |
+| 18 | The swing | — |
+| 19 | The lullaby | — |
+| 20 | The first decree | *"From today... magic is forbidden in Rudrapura."* |
+| 21 | The promise to the law | — |
+| 22 | He saw everything | *"You stopped yourself. Why?"* |
+| 23 | A promise is stronger | *"Because a promise is stronger than magic."* |
+| 24 | Together they could take my throne | *"Her mother's magic... his sword... together they could take my throne."* |
 
-## PART 1 · SHOT 1: The golden days  (`o1_01.mp4`)
-- **Type:** ESTABLISHING, action
-- **Camera:** Slow crane up from the royal balcony over the city.
-- **Action:** Long ago. 0–4 s: The good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, stand on the palace balcony. 4–8 s: The queen lifts her palms: hundreds of glowing blue lanterns float up over Rudrapura. The people below cheer.
-- **Dialogue:** none
-- **Sound:** Cheering, temple bells, a soft magical shimmer.
-- **Music cue:** Warm bansuri and strings: the golden age.
-- **Attach:** King Suryavardhan, Queen Mayavati
+## PART 1 · SHOT 1: For Rudrapura!  (`o1_01.mp4`)
+- **Type:** MEDIUM CLOSE, dialogue
+- **Camera:** Low angle, the horse rearing.
+- **Action:** Dawn on the eastern border. 0–3 s: The army of Rudrapura waits in a line of saffron flags. In front, on a white horse, **DEVANSH** (the first time we see his face; his name is not said yet). 3–8 s: The horse rears; he raises his sword and shouts:
+- **Dialogue:** **DEVANSH** *(a mighty battle cry)*: "For Rudrapura!"
+- **Sound:** Wind, horses, thousands of soldiers roaring back.
+- **Music cue:** Taiko drums + brass: the battle begins.
+- **Attach:** Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
-Queen Mayavati: a radiant Indian queen, about 45, the greatest and kindest witch of her age, long silver-streaked black hair with tiny silver stars, a silver crescent mark on her forehead, deep blue and silver royal saree; soft blue light and glowing petals swirl from her palms.
-Night. The good King Suryavardhan and Queen Mayavati stand side by side on a white marble palace balcony, smiling. The queen lifts both palms and hundreds of glowing blue lanterns float up into the sky over the happy city. People in the streets below cheer and wave. The camera slowly cranes up. Camera: Slow crane up from the royal balcony over the city.
-No dialogue. Nobody speaks.
-Audio: Cheering, temple bells, a soft magical shimmer.
+Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Medium close low-angle shot of Devansh on a rearing white horse at the front of an army with saffron flags, dawn light behind him. He raises his gleaming sword high and shouts a battle cry. Dust and wind. Camera: Low angle, the horse rearing.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Devansh, a mighty battle cry: "For Rudrapura!"
+Audio: Wind, horses, thousands of soldiers roaring back.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 2: The crown changes hands  (`o1_02.mp4`)
+## PART 1 · SHOT 2: The storm of steel  (`o1_02.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Fast tracking shot beside him, then slow motion.
+- **Action:** 0–4 s: The two armies crash together. Devansh leaps from his horse into the masked invaders. 4–8 s: **Slow motion**: he spins through three of them; their swords meet his in bright sparks and fly out of their hands.
+- **Dialogue:** none
+- **Sound:** Clashing steel, shouts, a deep whoosh in the slow motion.
+- **Music cue:** Drums at full speed.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Two armies crash together on a dusty plain. Devansh leaps down from his white horse into a group of invaders in black iron armour with iron face masks. In slow motion he spins gracefully through three of them; their swords clash against his in bright sparks and fly out of their hands into the air. Dust swirls. Camera: fast tracking beside him, then slow motion. Camera: Fast tracking shot beside him, then slow motion.
+No dialogue. Nobody speaks.
+Audio: Clashing steel, shouts, a deep whoosh in the slow motion.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 3: The giant  (`o1_03.mp4`)
+- **Type:** LOW WIDE, action
+- **Camera:** Low angle from the ground.
+- **Action:** 0–3 s: The enemy general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh slides under it on his knees; the axe hits the ground and cracks it. 6–8 s: Devansh strikes the axe handle with his sword: it **shatters in a burst of sparks** and the giant falls back into the dust.
+- **Dialogue:** none
+- **Sound:** A huge metal crash, the ground cracking, a heavy thud.
+- **Music cue:** Braam hit.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Low angle: a giant enemy general in black iron armour and an iron mask swings a huge battle axe down. Devansh slides under it on his knees; the axe slams into the earth and cracks it. Devansh spins and strikes the axe handle with his sword; the axe shatters in a burst of bright sparks and the giant falls backwards into the dust, unharmed but defeated. Camera: Low angle from the ground.
+No dialogue. Nobody speaks.
+Audio: A huge metal crash, the ground cracking, a heavy thud.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 4: Go home  (`o1_04.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Devansh, sword lowered.
+- **Action:** 0–3 s: The giant lies in the dust, his mask fallen. Devansh's sword points at him... then he **lowers it**. Mercy: this is who he is. 3–8 s:
+- **Dialogue:** **DEVANSH** *(calm, kind, strong)*: "Go home. This war is over."
+- **Sound:** Wind, the battle going quiet.
+- **Music cue:** The drums stop; one warm horn note.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Close-up of Devansh standing over a fallen enemy in the dust, breathing hard, dust on his face. He slowly lowers his sword and looks down with calm, kind eyes, then speaks. Camera: Close on Devansh, sword lowered.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Devansh, calm, kind, strong: "Go home. This war is over."
+Audio: Wind, the battle going quiet.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 5: Victory  (`o1_05.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Crane up behind him to the sunrise.
+- **Action:** 0–4 s: Devansh plants the saffron flag of Rudrapura on the hilltop. 4–8 s: The whole army raises its swords and roars. The enemy rides away. The sun rises behind the flag.
+- **Dialogue:** none
+- **Sound:** The army cheering, the flag snapping in the wind.
+- **Music cue:** Heroic theme, full orchestra.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh plants a tall saffron flag on top of a hill. Behind him the whole army raises their swords and cheers; far away the defeated enemy rides off into the distance. The sun rises behind the flag. Camera: cranes up from behind him. Camera: Crane up behind him to the sunrise.
+No dialogue. Nobody speaks.
+Audio: The army cheering, the flag snapping in the wind.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 6: The hero returns  (`o1_06.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Tracking with the horse through the gopuram.
+- **Action:** Rudrapura. 0–8 s: Devansh rides through the giant gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; people cheer, children of the city wave saffron cloth from the rooftops.
+- **Dialogue:** none
+- **Sound:** Cheering, conch shells, temple bells.
+- **Music cue:** The heroic theme turns warm and festive.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh rides a white horse through a towering carved gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; crowds on both sides cheer and wave saffron cloth. Golden afternoon light. Camera: tracking beside the horse. Camera: Tracking with the horse through the gopuram.
+No dialogue. Nobody speaks.
+Audio: Cheering, conch shells, temple bells.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 7: His name  (`o1_07.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Low angle on the herald at the palace steps.
+- **Action:** 0–3 s: On the palace steps, the royal herald lifts his brass horn and blows. 3–8 s: He announces. **This is the name reveal:** Mitra adds the title *"DEVANSH"* in the edit.
+- **Dialogue:** **THE HERALD** *(loud and proud)*: "Commander Devansh has returned!"
+- **Sound:** A long brass horn, the crowd going wild.
+- **Music cue:** Hit + choir on the name.
+- **Attach:** the royal herald
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+The royal herald: an older Indian man with a white turban, a neat grey moustache, white and saffron palace clothes, holding a long curved brass horn.
+Low angle close-up of the royal herald on the palace steps lowering his long brass horn and announcing loudly to the crowd below. Camera: Low angle on the herald at the palace steps.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+The Herald, loud and proud: "Commander Devansh has returned!"
+Audio: A long brass horn, the crowd going wild.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 8: Her smile  (`o1_08.mp4`)
+- **Type:** WIDE + CLOSE-UPS, action (ALREADY MADE: gA.mp4)
+- **Camera:** Throne wide, then her close-up, then his.
+- **Action:** 0–3 s: The golden throne hall. **KING SURYAVARDHAN** on the throne; **TARA** behind him. Devansh kneels, hand on his heart. 3–6 s: Tara looks at him and **smiles shyly**. 6–8 s: He looks up and smiles back. *Nani already made this clip (gA.mp4); generate it again only if you want a new take.*
+- **Dialogue:** none
+- **Sound:** Soft hall echo.
+- **Music cue:** The love theme begins (piano + bansuri).
+- **Attach:** King Suryavardhan, Tara, Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.
+King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+In the golden throne hall, King Suryavardhan sits on the throne, Tara stands behind him. Devansh kneels before the throne with his hand on his heart. Tara looks at Devansh and smiles shyly, lowering her eyes. Devansh looks up at her and smiles back warmly. Camera: Throne wide, then her close-up, then his.
+No dialogue. Nobody speaks.
+Audio: Soft hall echo.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 9: As I promised  (`o1_09.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Slow push-in on the king.
+- **Action:** 0–3 s: The king rises from his throne, laughing warmly; he has seen how they look at each other. 3–8 s: To the whole court:
+- **Dialogue:** **KING SURYAVARDHAN** *(warm, proud, a father's smile)*: "As I promised... my Tara's hand is yours."
+- **Sound:** The court gasps, then applause.
+- **Music cue:** Love theme swells.
+- **Attach:** King Suryavardhan
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.
+King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
+Close-up of King Suryavardhan standing in front of his golden throne, laughing warmly with kind eyes, raising one open hand to the court as he speaks. Camera: Slow push-in on the king.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+King Suryavardhan, warm, proud, a father's smile: "As I promised... my Tara's hand is yours."
+Audio: The court gasps, then applause.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 10: The king falls  (`o1_10.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Handheld, sudden.
+- **Action:** 0–3 s: The applause still ringing... the king's smile freezes. He presses his hand to his heart. 3–6 s: He staggers and falls on the throne steps. 6–8 s: Tara runs to him, crying out; Devansh rushes up the steps.
+- **Dialogue:** none
+- **Sound:** The applause cuts off; a gasp; Tara's cry "Appa!"
+- **Music cue:** SILENCE. Only a high ringing.
+- **Attach:** King Suryavardhan, Tara, Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.
+King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Medium shot in the throne hall: King Suryavardhan's smile suddenly freezes, he presses a hand to his heart, staggers and slowly sinks down onto the throne steps. Tara runs to him with a cry and kneels, holding him; Devansh rushes up the steps behind her. The court stands frozen. Camera: handheld, sudden. Camera: Handheld, sudden.
+No dialogue. Nobody speaks.
+Audio: The applause cuts off; a gasp; Tara's cry Appa!
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 11: Keep her smiling  (`o1_11.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on the king in Tara's arms.
+- **Action:** 0–3 s: The king lies in Tara's arms, breathing slowly, looking past her at Devansh. 3–8 s: Weak, gentle:
+- **Dialogue:** **KING SURYAVARDHAN** *(weak, gentle, smiling)*: "Devansh... keep her smiling. Promise me."
+- **Sound:** Tara's soft sobbing.
+- **Music cue:** One solo cello line.
+- **Attach:** King Suryavardhan
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.
+King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
+Close-up of King Suryavardhan lying in someone's arms on the throne steps, very weak, breathing slowly, with a peaceful gentle smile, looking up at someone off screen as he speaks. Camera: Close on the king in Tara's arms.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+King Suryavardhan, weak, gentle, smiling: "Devansh... keep her smiling. Promise me."
+Audio: Tara's soft sobbing.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 12: I promise  (`o1_12.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Devansh, kneeling.
+- **Action:** 0–3 s: Devansh kneels beside them, tears in his eyes, and takes the king's hand. 3–8 s:
+- **Dialogue:** **DEVANSH** *(a whisper, tears)*: "I promise."
+- **Sound:** Silence.
+- **Music cue:** The cello holds.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Close-up of Devansh kneeling on the throne steps, tears in his eyes, holding an old man's hand in both of his hands as he speaks. Camera: Close on Devansh, kneeling.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Devansh, a whisper, tears: "I promise."
+Audio: Silence.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 13: The hand goes still  (`o1_13.mp4`)
+- **Type:** INSERT, action
+- **Camera:** Close on the hands, then Tara's face.
+- **Action:** 0–4 s: The king's hand slowly slips out of Devansh's hands and rests still; his eyes close peacefully. 4–8 s: Tara presses her forehead to her father's, eyes closed, tears falling. A temple bell rings once, far away. **Nothing is shown or said: the audience understands.**
+- **Dialogue:** none
+- **Sound:** One distant temple bell, then silence.
+- **Music cue:** Silence.
+- **Attach:** Tara, King Suryavardhan
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
+Close shot of an old king's hand slowly slipping out of Devansh's hands and resting still on the white marble step; then the camera rises to Tara pressing her forehead gently against the old king's forehead, his eyes peacefully closed, tears falling down her cheeks. Calm and quiet. Camera: Close on the hands, then Tara's face.
+No dialogue. Nobody speaks.
+Audio: One distant temple bell, then silence.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 14: The crown changes hands  (`o1_14.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Slow push-in on the crown.
-- **Action:** Years later. 0–4 s: The court in mourning white. The good king's simple gold crown rests on a white silk cushion. 4–8 s: **DHURJAYA**, the king's younger brother, lifts it with ringed fingers and places it on his own head. A thin smile. In the back, **TARA** stands alone in white, tears in her eyes.
+- **Action:** Days later. 0–4 s: The court in mourning white. The good king's simple gold crown rests on a white silk cushion. 4–8 s: **DHURJAYA**, the king's younger brother, lifts it with ringed fingers and places it on his own head. A thin smile. In the back, **TARA** stands alone in white, tears in her eyes.
 - **Dialogue:** none
 - **Sound:** Silence, a single temple bell.
 - **Music cue:** One low cello note.
@@ -118,156 +384,31 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 3: The first decree  (`o1_03.mp4`)
-- **Type:** WIDE, dialogue
-- **Camera:** Low angle on the new king at the iron pillar.
-- **Action:** 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:
-- **Dialogue:** **KING DHURJAYA** *(loud, looking straight at Tara)*: "From today... magic is forbidden in Rudrapura."
-- **Sound:** Hammers on iron, the crowd murmuring.
-- **Music cue:** Low drums.
-- **Attach:** King Dhurjaya
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
-Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd. Camera: Low angle on the new king at the iron pillar.
-Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-King Dhurjaya, loud, looking straight at Tara: "From today... magic is forbidden in Rudrapura."
-Audio: Hammers on iron, the crowd murmuring.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 4: The commander  (`o1_04.mp4`)
+## PART 1 · SHOT 15: The wedding  (`o1_15.mp4`)
 - **Type:** WIDE, action
-- **Camera:** Circling camera in the training ground.
-- **Action:** 0–5 s: **DEVANSH** faces five soldiers with wooden staffs. He moves like water: three moves, and all five staffs fly out of their hands. 5–8 s: He laughs, reaches down and **pulls the last soldier up by the hand**. The soldiers cheer and raise their fists.
+- **Camera:** Crane shot rising above the mandap.
+- **Action:** A year later. 0–4 s: Marigold petals rain down as Devansh and Tara **exchange garlands** under the wedding mandap; the people cheer. 4–6 s: Tara lifts her palm: glowing blue petals swirl up into the sky (her mother's magic, still free). 6–8 s: At the back, a royal messenger places **the new king's gift**, a cold gold box, and walks away without a smile.
 - **Dialogue:** none
-- **Sound:** Wood clacking, the crowd shouting "Commander! Commander!"
-- **Music cue:** Taiko drums, heroic.
-- **Attach:** Devansh
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-In a sunny dusty training ground beside the palace, Devansh faces five soldiers holding wooden staffs. He moves fast and graceful like water and in three quick moves all five staffs fly out of their hands. Then he laughs warmly, reaches down and pulls the last soldier up by the hand. The soldiers cheer and raise their fists. The camera circles around him. Camera: Circling camera in the training ground.
-No dialogue. Nobody speaks.
-Audio: Wood clacking, the crowd shouting Commander! Commander!
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 5: The jealous king  (`o1_05.mp4`)
-- **Type:** MEDIUM CLOSE, dialogue
-- **Camera:** Low angle on the palace balcony.
-- **Action:** 0–3 s: On the balcony above, **KING DHURJAYA** watches the cheering. His ringed fingers tighten on the marble railing. 3–8 s: His smile does not reach his eyes.
-- **Dialogue:** **KING DHURJAYA** *(quietly, through his teeth)*: "The people cheer for him... not for their king."
-- **Sound:** The crowd cheering far below.
-- **Music cue:** The strings drop to one low note.
-- **Attach:** King Dhurjaya
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
-Medium close shot of King Dhurjaya on a white marble palace balcony, looking down at a cheering crowd below. His gold-ringed fingers slowly tighten on the marble railing. His thin smile does not reach his cold eyes. Camera: Low angle on the palace balcony.
-Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-King Dhurjaya, quietly, through his teeth: "The people cheer for him... not for their king."
-Audio: The crowd cheering far below.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 6: Every eye on her  (`o1_06.mp4`)
-- **Type:** TRACKING, action
-- **Camera:** Camera walks backwards in front of her.
-- **Action:** 0–8 s: The princess, now treated like a servant by her uncle: no jewels, a plain faded saree. **TARA** walks through the market with a brass water pot on her hip. Every man turns to look at her beauty... and then quickly **looks away in fear**. A merchant drops his scale. Two men step back from her path. She walks on, calm, used to it.
-- **Dialogue:** none
-- **Sound:** The market goes quiet around her; whispers.
-- **Music cue:** A soft bell chime.
-- **Attach:** Tara
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Tracking shot walking backwards in front of Tara, dressed in a plain faded blue cotton saree with no jewellery, as she walks calmly through the busy market carrying a brass water pot on her hip. Every man turns to stare at her beauty, then quickly looks away, afraid. A merchant drops his weighing scale. Two men step back out of her path. She keeps walking, calm and graceful. Camera: Camera walks backwards in front of her.
-No dialogue. Nobody speaks.
-Audio: The market goes quiet around her; whispers.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 7: The promise to the law  (`o1_07.mp4`)
-- **Type:** MEDIUM, action
-- **Camera:** Slow push-in.
-- **Action:** 0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.
-- **Dialogue:** none
-- **Sound:** A soft magical hum that stops suddenly.
-- **Music cue:** Strings, tender.
-- **Attach:** Tara, the old flower woman
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
-The old flower woman sits crying softly over a basket of wilted marigolds. Tara kneels in front of her and lifts her right hand; soft blue light begins to glow in her palm. She glances at the black iron pillar behind her, and slowly closes her fist; the blue light fades away. Instead, she takes the fresh white jasmine flowers from her own hair and gently places them in the old woman's basket. The old woman smiles through her tears. Camera: Slow push-in.
-No dialogue. Nobody speaks.
-Audio: A soft magical hum that stops suddenly.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 8: He saw everything  (`o1_08.mp4`)
-- **Type:** CLOSE-UP, dialogue
-- **Camera:** Close on Devansh, then she turns.
-- **Action:** 0–3 s: Devansh has been watching from the crowd. He walks up beside her, soft, curious. 3–8 s: He speaks.
-- **Dialogue:** **DEVANSH** *(gentle, amazed)*: "You stopped yourself. Why?"
-- **Sound:** Market sounds, softer.
-- **Music cue:** —
+- **Sound:** Drums, nadaswaram, laughter, clapping, a soft magical shimmer.
+- **Music cue:** A festive folk burst.
 - **Attach:** Devansh, Tara
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: a palace temple courtyard decorated for a wedding: a wedding mandap of marigold garlands and banana leaves, a sacred fire bowl, brass lamps, carved stone pillars, crowds of happy people.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket. Camera: Close on Devansh, then she turns.
-Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-Devansh, gentle, amazed: "You stopped yourself. Why?"
-Audio: Market sounds, softer.
+A joyful wedding under a mandap of marigolds in a temple courtyard. Devansh, in a cream silk wedding kurta, and Tara, in a red and gold bridal saree, exchange flower garlands while people cheer and throw petals. Tara lifts one palm and glowing blue petals swirl up into the sky; everyone gasps with delight. The camera rises; at the back, a royal messenger silently places a cold golden box on a table and walks away without smiling. Camera: Crane shot rising above the mandap.
+No dialogue. Nobody speaks.
+Audio: Drums, nadaswaram, laughter, clapping, a soft magical shimmer.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 9: A promise is stronger  (`o1_09.mp4`)
-- **Type:** CLOSE-UP, dialogue
-- **Camera:** Close on Tara.
-- **Action:** 0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.
-- **Dialogue:** **TARA** *(softly, with a small smile)*: "Because a promise is stronger than magic."
-- **Sound:** A breeze, a temple bell.
-- **Music cue:** The love theme begins (piano).
-- **Attach:** Tara
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently. Camera: Close on Tara.
-Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-Tara, softly, with a small smile: "Because a promise is stronger than magic."
-Audio: A breeze, a temple bell.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 10: The red thread  (`o1_10.mp4`)
+## PART 1 · SHOT 16: The red thread  (`o1_16.mp4`)
 - **Type:** CLOSE TWO-SHOT, dialogue
 - **Camera:** Close on their hands, then up to his face.
-- **Action:** Months later. 0–4 s: On the moonlit ghat, Devansh ties a **red thread** around Tara's wrist, slowly, carefully, three knots. 4–8 s: He looks into her eyes.
+- **Action:** Love days. 0–4 s: On the moonlit ghat, Devansh ties a **red thread** around Tara's wrist, slowly, carefully, three knots. 4–8 s: He looks into her eyes.
 - **Dialogue:** **DEVANSH** *(a whisper)*: "My promise. I will always come back to you."
 - **Sound:** Crickets, the river.
 - **Music cue:** Love theme, full.
@@ -286,7 +427,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 11: I will always wait  (`o1_11.mp4`)
+## PART 1 · SHOT 17: I will always wait  (`o1_17.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara.
 - **Action:** 0–3 s: Tara looks at the thread, then at him, tears shining, laughing at the same time. 3–8 s: She speaks.
@@ -307,13 +448,13 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 12: The wedding  (`o1_12.mp4`)
-- **Type:** WIDE, action
-- **Camera:** Crane shot rising above the courtyard.
-- **Action:** 0–5 s: Marigold petals rain down. Devansh and Tara **exchange garlands** while the whole village claps and throws flowers. 5–8 s: The camera rises: at the back of the crowd, a royal messenger places the **king's gift**, a cold gold box, and walks away without a smile.
+## PART 1 · SHOT 18: The swing  (`o1_18.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Slow dolly around the swing.
+- **Action:** 0–8 s: Evening at their small home. On the wooden swing under the neem tree, Tara rests her head on Devansh's shoulder. He tucks a white jasmine flower into her hair; she laughs and pushes him gently; the swing sways. Simple, happy.
 - **Dialogue:** none
-- **Sound:** Drums, nadaswaram, laughter, clapping.
-- **Music cue:** A festive folk burst.
+- **Sound:** The swing creaking, birds, her soft laugh.
+- **Music cue:** Love theme, light and playful.
 - **Attach:** Devansh, Tara
 
 ```
@@ -321,14 +462,168 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-A joyful village wedding in the courtyard. Marigold petals rain down as Devansh, in a cream silk wedding kurta, and Tara, in a red and gold bridal saree, exchange flower garlands. Villagers clap and throw petals. The camera rises above the crowd; at the back, a royal messenger silently places a cold golden box on a table and walks away without smiling. Camera: Crane shot rising above the courtyard.
+Golden evening at the small home. Devansh and Tara sit together on a wooden swing under a neem tree. Tara rests her head on his shoulder. He gently tucks a white jasmine flower into her hair; she laughs and playfully pushes his arm, and the swing sways. Warm, simple, happy. Camera: slow dolly around the swing. Camera: Slow dolly around the swing.
 No dialogue. Nobody speaks.
-Audio: Drums, nadaswaram, laughter, clapping.
+Audio: The swing creaking, birds, her soft laugh.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 13: Two pairs of sandals  (`o1_13.mp4`)
+## PART 1 · SHOT 19: The lullaby  (`o1_19.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Static, lamp-lit.
+- **Action:** Night. 0–8 s: Tara sits by the oil lamp; Devansh sleeps peacefully with his head in her lap. She strokes his hair and **hums a soft tune**. **This tune is the music box and Nila's lullaby.**
+- **Dialogue:** none
+- **Sound:** Tara humming, crickets.
+- **Music cue:** Her humming is the music.
+- **Attach:** Tara, Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Night inside the small home, lit by one oil lamp. Tara sits beside the lamp; Devansh sleeps peacefully with his head resting in her lap. She gently strokes his hair and hums a soft tune with her eyes half closed, smiling. Camera: Static, lamp-lit.
+No dialogue. Nobody speaks.
+Audio: Tara humming, crickets.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 20: The first decree  (`o1_20.mp4`)
+- **Type:** WIDE, dialogue
+- **Camera:** Low angle on the new king at the iron pillar.
+- **Action:** After the wedding. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:
+- **Dialogue:** **KING DHURJAYA** *(loud, looking straight at Tara)*: "From today... magic is forbidden in Rudrapura."
+- **Sound:** Hammers on iron, the crowd murmuring.
+- **Music cue:** Low drums.
+- **Attach:** King Dhurjaya
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
+Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd. Camera: Low angle on the new king at the iron pillar.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+King Dhurjaya, loud, looking straight at Tara: "From today... magic is forbidden in Rudrapura."
+Audio: Hammers on iron, the crowd murmuring.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 21: The promise to the law  (`o1_21.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Slow push-in.
+- **Action:** 0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.
+- **Dialogue:** none
+- **Sound:** A soft magical hum that stops suddenly.
+- **Music cue:** Strings, tender.
+- **Attach:** Tara, the old flower woman
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
+The old flower woman sits crying softly over a basket of wilted marigolds. Tara kneels in front of her and lifts her right hand; soft blue light begins to glow in her palm. She glances at the black iron pillar behind her, and slowly closes her fist; the blue light fades away. Instead, she takes the fresh white jasmine flowers from her own hair and gently places them in the old woman's basket. The old woman smiles through her tears. Camera: Slow push-in.
+No dialogue. Nobody speaks.
+Audio: A soft magical hum that stops suddenly.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 22: He saw everything  (`o1_22.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Devansh, then she turns.
+- **Action:** 0–3 s: Devansh saw it all. He comes beside his wife, soft, amazed. 3–8 s: He speaks.
+- **Dialogue:** **DEVANSH** *(gentle, amazed)*: "You stopped yourself. Why?"
+- **Sound:** Market sounds, softer.
+- **Music cue:** —
+- **Attach:** Devansh, Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket. Camera: Close on Devansh, then she turns.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Devansh, gentle, amazed: "You stopped yourself. Why?"
+Audio: Market sounds, softer.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 23: A promise is stronger  (`o1_23.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Tara.
+- **Action:** 0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.
+- **Dialogue:** **TARA** *(softly, with a small smile)*: "Because a promise is stronger than magic."
+- **Sound:** A breeze, a temple bell.
+- **Music cue:** The love theme begins (piano).
+- **Attach:** Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently. Camera: Close on Tara.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Tara, softly, with a small smile: "Because a promise is stronger than magic."
+Audio: A breeze, a temple bell.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1 · SHOT 24: Together they could take my throne  (`o1_24.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Slow push-in on the king.
+- **Action:** 0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:
+- **Dialogue:** **KING DHURJAYA** *(slow, poisonous)*: "Her mother's magic... his sword... together they could take my throne."
+- **Sound:** Silence, a ring tapping on gold.
+- **Music cue:** A low cello note.
+- **Attach:** King Dhurjaya
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
+King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
+Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen. Camera: Slow push-in on the king.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+King Dhurjaya, slow, poisonous: "Her mother's magic... his sword... together they could take my throne."
+Audio: Silence, a ring tapping on gold.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+---
+
+# PART 2: THE NIGHT OF ASHES
+*A god breaks the law, a king lies, and Devansh comes home too late.*
+
+| # | Shot | Line |
+|---|---|---|
+| 1 | Two pairs of sandals | — |
+| 2 | Appa is home | — |
+| 3 | The sky breaks | — |
+| 4 | Gods against demons | — |
+| 5 | Sent away | *"Only you can guard the eastern border, Commander."* |
+| 6 | Come back before the lamp goes out | *"Come back before the lamp goes out."* |
+| 7 | The god breaks the law | — |
+| 8 | Dust under my feet | *"Humans... dust under my feet."* |
+| 9 | The fallen god | — |
+| 10 | The lie | *"Magic in our village! A god has fallen... SHE did it!"* |
+| 11 | The crowd turns | — |
+| 12 | I broke no promise | *"I broke no promise."* |
+| 13 | The house of flames | — |
+| 14 | The back door | — |
+| 15 | Her last song | — |
+| 16 | Too late | — |
+| 17 | No longer my commander | *"You are no longer my commander."* |
+| 18 | The truth | *"It was not her magic. It was a god's lightning... and the king knew."* |
+| 19 | Her gift | — |
+
+## PART 2 · SHOT 1: Two pairs of sandals  (`o2_01.mp4`)
 - **Type:** INSERT, action
 - **Camera:** Slow tilt across the doorway.
 - **Action:** Years later. 0–4 s: At the door of their home: two big pairs of sandals... and **two small pairs** beside them. Two wooden toy horses on the step. 4–8 s: On the wall, **two big turmeric handprints and two small ones**. Off screen, two happy laughs echo.
@@ -347,7 +642,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 14: Appa is home  (`o1_14.mp4`)
+## PART 2 · SHOT 2: Appa is home  (`o2_02.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** From behind two running figures (faces never shown).
 - **Action:** 0–3 s: Devansh walks in through the gate, still in armour. He drops to one knee and **opens his arms**. 3–8 s: **ISHAAN and DIYA** (his twins, 6) run into his arms. We only see them from behind, out of focus. He lifts both and spins, laughing. Tara watches from the door, smiling.
@@ -381,48 +676,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 15: The lullaby  (`o1_15.mp4`)
-- **Type:** MEDIUM, action
-- **Camera:** Static, lamp-lit.
-- **Action:** Night. 0–8 s: Tara sits by the oil lamp, softly humming. Behind her, three shapes sleep under one blanket: Devansh and the twins. She looks at them and smiles. **This hum is the same tune as the music box and Nila's lullaby.**
-- **Dialogue:** none
-- **Sound:** Tara humming, crickets.
-- **Music cue:** Her humming is the music.
-- **Attach:** Tara
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Night inside the small home, lit by one oil lamp. Tara sits beside the lamp, softly humming a gentle tune with her eyes half closed. Behind her, in soft shadow, three shapes sleep peacefully under one blanket. She looks back at them and smiles. Camera: Static, lamp-lit.
-No dialogue. Nobody speaks.
-Audio: Tara humming, crickets.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 16: Together they could take my throne  (`o1_16.mp4`)
-- **Type:** CLOSE-UP, dialogue
-- **Camera:** Slow push-in on the king.
-- **Action:** 0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:
-- **Dialogue:** **KING DHURJAYA** *(slow, poisonous)*: "Her mother's magic... his sword... together they could take my throne."
-- **Sound:** Silence, a ring tapping on gold.
-- **Music cue:** A low cello note.
-- **Attach:** King Dhurjaya
-
-```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
-King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
-Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen. Camera: Slow push-in on the king.
-Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-King Dhurjaya, slow, poisonous: "Her mother's magic... his sword... together they could take my throne."
-Audio: Silence, a ring tapping on gold.
-No background music.
-Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
-```
-
-## PART 1 · SHOT 17: The sky breaks  (`o1_17.mp4`)
+## PART 2 · SHOT 3: The sky breaks  (`o2_03.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Low angle from the village, looking up.
 - **Action:** 0–4 s: The sky over the far battleground splits: on one side a golden army of glowing gods, on the other a storm of horned shadow demons. 4–8 s: A war horn shakes the earth. Villagers run inside. Tara grips the red thread on her wrist.
@@ -442,31 +696,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
----
-
-# PART 2: THE NIGHT OF ASHES
-*A god breaks the law, a king lies, and Devansh comes home too late.*
-
-| # | Shot | Line |
-|---|---|---|
-| 1 | Gods against demons | — |
-| 2 | Sent away | *"Only you can guard the eastern border, Commander."* |
-| 3 | Come back before the lamp goes out | *"Come back before the lamp goes out."* |
-| 4 | The god breaks the law | — |
-| 5 | Dust under my feet | *"Humans... dust under my feet."* |
-| 6 | The fallen god | — |
-| 7 | The lie | *"Magic in our village! A god has fallen... SHE did it!"* |
-| 8 | The crowd turns | — |
-| 9 | I broke no promise | *"I broke no promise."* |
-| 10 | The house of flames | — |
-| 11 | The back door | — |
-| 12 | Her last song | — |
-| 13 | Too late | — |
-| 14 | No longer my commander | *"You are no longer my commander."* |
-| 15 | The truth | *"It was not her magic. It was a god's lightning... and the king knew."* |
-| 16 | Her gift | — |
-
-## PART 2 · SHOT 1: Gods against demons  (`o2_01.mp4`)
+## PART 2 · SHOT 4: Gods against demons  (`o2_04.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Epic aerial over the battleground.
 - **Action:** 0–8 s: On the sacred battleground, golden light and black smoke crash together. Gods swing glowing weapons; shadow demons dissolve into smoke and come back.
@@ -485,7 +715,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 2: Sent away  (`o2_02.mp4`)
+## PART 2 · SHOT 5: Sent away  (`o2_05.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on the king, Devansh kneeling below.
 - **Action:** 0–3 s: Devansh kneels before the throne. 3–8 s: The king smiles down at him. **He is sending Devansh far away on purpose.**
@@ -507,7 +737,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 3: Come back before the lamp goes out  (`o2_03.mp4`)
+## PART 2 · SHOT 6: Come back before the lamp goes out  (`o2_06.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close two-shot at the door.
 - **Action:** 0–4 s: At the door, Devansh touches the red thread on Tara's wrist. She holds his face. 4–8 s:
@@ -529,7 +759,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 4: The god breaks the law  (`o2_04.mp4`)
+## PART 2 · SHOT 7: The god breaks the law  (`o2_07.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Fast tracking shot down the village street.
 - **Action:** 0–4 s: A small shadow imp flees out of the battleground into the village. **VAJRAKETU** flies after it, laughing. 4–8 s: He hurls his lightning spear. The imp dodges; the lightning **strikes the ground right in front of Tara's home**. Golden sparks crackle over the stones. Villagers scream and hide.
@@ -550,7 +780,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 5: Dust under my feet  (`o2_05.mp4`)
+## PART 2 · SHOT 8: Dust under my feet  (`o2_08.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Low angle on the god.
 - **Action:** 0–3 s: Vajraketu hovers, looks at the frightened humans with disgust. 3–8 s:
@@ -571,7 +801,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 6: The fallen god  (`o2_06.mp4`)
+## PART 2 · SHOT 9: The fallen god  (`o2_09.mp4`)
 - **Type:** WIDE, action
 - **Camera:** From the ground looking up.
 - **Action:** 0–4 s: On the battleground, a giant demon strikes a golden god; the god fades into **golden sparks**. His golden helmet falls and rolls. 4–8 s: The gods win. They rise into the sky and **leave without looking back** at the earth.
@@ -590,7 +820,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 7: The lie  (`o2_07.mp4`)
+## PART 2 · SHOT 10: The lie  (`o2_10.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Low angle on the king on the palace steps.
 - **Action:** 0–3 s: In the square, soldiers drag Tara forward. Her wrists are locked in **dull iron chains that silence her magic**. The king holds up the fallen god's golden helmet. 3–8 s:
@@ -611,7 +841,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 8: The crowd turns  (`o2_08.mp4`)
+## PART 2 · SHOT 11: The crowd turns  (`o2_11.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Slow pan across faces.
 - **Action:** 0–5 s: The same men who once stared at her now raise torches and shout. Some soldiers and ministers **laugh cruelly**: **remember these faces.** 5–8 s: Only the old flower woman shakes her head, crying: no, no.
@@ -631,7 +861,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 9: I broke no promise  (`o2_09.mp4`)
+## PART 2 · SHOT 12: I broke no promise  (`o2_12.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara.
 - **Action:** 0–3 s: Chained, Tara lifts her head. Calm. One tear. 3–8 s: She looks straight at the king.
@@ -652,7 +882,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 10: The house of flames  (`o2_10.mp4`)
+## PART 2 · SHOT 13: The house of flames  (`o2_13.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Static wide shot, from far away.
 - **Action:** Night. 0–4 s: Soldiers lock the door of Tara's home from outside. 4–8 s: Torches touch the thatched roof. Flames climb into the night. The neem tree glows orange. (We never see her inside.)
@@ -671,7 +901,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 11: The back door  (`o2_11.mp4`)
+## PART 2 · SHOT 14: The back door  (`o2_14.mp4`)
 - **Type:** INSERT, action
 - **Camera:** Low, at the back step.
 - **Action:** 0–5 s: At the back of the house, in the smoke: **two small pairs of sandals** are left on the step. The back door swings shut. **Ishaan and Diya ran inside to find Amma.** Nobody saw them. 5–8 s: The two wooden toy horses lie on the ground.
@@ -690,7 +920,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 12: Her last song  (`o2_12.mp4`)
+## PART 2 · SHOT 15: Her last song  (`o2_15.mp4`)
 - **Type:** CLOSE-UP, action
 - **Camera:** Close on Tara's face only.
 - **Action:** 0–8 s: Inside, orange glow and smoke. Tara kneels, holding two small shapes hidden in the folds of her saree (only her face is seen). She **hums the lullaby**, eyes closed, tears falling. Silver-blue light rises from her heart and sinks into the floor: **she is pouring all her magic into what will remain.**
@@ -710,7 +940,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 13: Too late  (`o2_13.mp4`)
+## PART 2 · SHOT 16: Too late  (`o2_16.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Handheld, following him.
 - **Action:** Dawn. 0–3 s: Devansh rides back smiling... then sees the smoke. 3–8 s: He jumps off the horse and runs. He stops at the black frame of his home. On the ground: a mound of **softly glowing silver ash**, the red thread lying on top, two blackened toy horses. He falls to his knees.
@@ -730,7 +960,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 14: No longer my commander  (`o2_14.mp4`)
+## PART 2 · SHOT 17: No longer my commander  (`o2_17.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** The king on horseback, Devansh below.
 - **Action:** 0–3 s: Soldiers rip the blue commander's sash from Devansh's shoulder and throw his badge in the mud. He doesn't even move. 3–8 s: The king, on his horse:
@@ -752,7 +982,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 15: The truth  (`o2_15.mp4`)
+## PART 2 · SHOT 18: The truth  (`o2_18.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on the old woman kneeling beside him.
 - **Action:** 0–3 s: When everyone has gone, the old flower woman kneels beside him and holds his hand. 3–8 s:
@@ -774,7 +1004,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 2 · SHOT 16: Her gift  (`o2_16.mp4`)
+## PART 2 · SHOT 19: Her gift  (`o2_19.mp4`)
 - **Type:** CLOSE-UP, action
 - **Camera:** From his hand up to his eyes.
 - **Action:** 0–3 s: Devansh touches the glowing silver ash. 3–6 s: It **rushes into his hands**. Silver and red light climbs his arms like veins. 6–8 s: His warm brown eyes turn **gold**, then blaze. The ground cracks around him. Tara's love + his rage: her power grows a million times.
@@ -1152,16 +1382,15 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ---
 
 ## Ending of each part (Mitra adds in the edit)
-- **Part 1** ends on the war horn: text *"PART 2: THE NIGHT OF ASHES"*.
+- **Part 1** opens cold on the battle (30 s, cut on the drums), the name *"DEVANSH"* lands on the herald's line, and it ends on Dhurjaya's line, then black and the text *"PART 2: THE NIGHT OF ASHES"*.
 - **Part 2** ends on his golden eyes opening: text *"PART 3: RAKTAASUR"*.
 - **Part 3** ends on the Maharshi's tear, then the crimson moon and the title *"RAKTAASUR"*, then *"THE HIDDEN PRINCE"*.
 
 ## Music (Mitra composes)
-- Part 1: the love theme (piano, bansuri, strings) and the first music box, warm folk for the wedding.
+- Part 1: the battle (taiko, brass, braam), the heroic return, the love theme (piano, bansuri, strings), silence for the king, warm folk for the wedding, Tara's humming, then a cold low drone for Dhurjaya.
 - Part 2: war choir, then the lullaby breaking apart, then SILENCE when he finds the ash, then the birth (choir + braam + taiko).
 - Part 3: the Episode 3 swagger groove and orchestra at full power, silence for "Mercy", the music box for the three names, and the cosmic choir for the stars.
 
 ## Teaser Shorts
-- Part 1: "Every eye on her" + "A promise is stronger than magic" (shots 4–7).
-- Part 2: "I broke no promise" → the ash → golden eyes (shots 9, 13, 16).
+- Part 1: Short A = the 30-second battle + "Commander Devansh has returned!" (shots 1–7). Short B = her smile + "As I promised" + the king falls (shots 8–13).- Part 2: "I broke no promise" → the ash → golden eyes (shots 9, 13, 16).
 - Part 3: "You broke your own law. My family paid." → the spear breaks (shots 6–9).

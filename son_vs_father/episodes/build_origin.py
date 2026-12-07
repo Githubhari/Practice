@@ -30,6 +30,8 @@ C = {
     "GOOD": "King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.",
     "QUEEN": "Queen Mayavati: a radiant Indian queen, about 45, the greatest and kindest witch of her age, long silver-streaked black hair with tiny silver stars, "
              "a silver crescent mark on her forehead, deep blue and silver royal saree; soft blue light and glowing petals swirl from her palms.",
+    "HERALD": "The royal herald: an older Indian man with a white turban, a neat grey moustache, white and saffron palace clothes, "
+              "holding a long curved brass horn.",
     "AMMA": "The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, "
             "a basket of orange marigolds.",
     "GURU": "Maharshi Vishwa: wise old Indian sage, age 75, white hair in a topknot with a wooden hairpin, long white beard, three white "
@@ -42,6 +44,12 @@ P = {
     "CITY": "Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of "
             "mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with "
             "the symbol of an open glowing hand crossed out (magic is forbidden here).",
+    "BORDER": "Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver "
+              "armour under saffron flags facing an invading army in black iron armour with iron face masks.",
+    "COURT": "Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass "
+             "oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.",
+    "MANDAP": "Place: a palace temple courtyard decorated for a wedding: a wedding mandap of marigold garlands and banana leaves, a sacred "
+              "fire bowl, brass lamps, carved stone pillars, crowds of happy people.",
     "GHAT": "Place: the stone steps of a riverside ghat at night under a bright full moon, the moon reflected in the calm river, small "
             "oil lamps on the steps.",
     "HOME": "Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard "
@@ -56,49 +64,79 @@ P = {
 # ---------------------------------------------------------------- shots
 # (title, type, camera, action_md, dialogue (speaker, line, delivery) or None, sound, music, attach, chars, place, prompt_action)
 PARTS = [
- ("PART 1: THE COMMANDER AND THE PRINCESS", "A good king's daughter, a cruel uncle on the throne, and a commander who loves her without fear.", [
-  ("The golden days", "ESTABLISHING, action", "Slow crane up from the royal balcony over the city.",
-   "Long ago. 0–4 s: The good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, stand on the palace balcony. 4–8 s: The queen lifts her palms: hundreds of glowing blue lanterns float up over Rudrapura. The people below cheer.",
-   None, "Cheering, temple bells, a soft magical shimmer.", "Warm bansuri and strings: the golden age.", "King Suryavardhan, Queen Mayavati", ["GOOD", "QUEEN"], "CITY",
-   "Night. The good King Suryavardhan and Queen Mayavati stand side by side on a white marble palace balcony, smiling. The queen lifts both palms and hundreds of glowing blue lanterns float up into the sky over the happy city. People in the streets below cheer and wave. The camera slowly cranes up."),
+ ("PART 1: THE COMMANDER AND THE PRINCESS", "A victory, a smile, a king's last promise, and the days of love before the darkness.", [
+  # ---- 30-second battle (5 shots, Mitra cuts ~6 s of each)
+  ("For Rudrapura!", "MEDIUM CLOSE, dialogue", "Low angle, the horse rearing.",
+   "Dawn on the eastern border. 0–3 s: The army of Rudrapura waits in a line of saffron flags. In front, on a white horse, **DEVANSH** (the first time we see his face; his name is not said yet). 3–8 s: The horse rears; he raises his sword and shouts:",
+   ("DEVANSH", "For Rudrapura!", "a mighty battle cry"),
+   "Wind, horses, thousands of soldiers roaring back.", "Taiko drums + brass: the battle begins.", "Devansh", ["DEV"], "BORDER",
+   "Medium close low-angle shot of Devansh on a rearing white horse at the front of an army with saffron flags, dawn light behind him. He raises his gleaming sword high and shouts a battle cry. Dust and wind."),
+  ("The storm of steel", "WIDE, action", "Fast tracking shot beside him, then slow motion.",
+   "0–4 s: The two armies crash together. Devansh leaps from his horse into the masked invaders. 4–8 s: **Slow motion**: he spins through three of them; their swords meet his in bright sparks and fly out of their hands.",
+   None, "Clashing steel, shouts, a deep whoosh in the slow motion.", "Drums at full speed.", "Devansh", ["DEV"], "BORDER",
+   "Two armies crash together on a dusty plain. Devansh leaps down from his white horse into a group of invaders in black iron armour with iron face masks. In slow motion he spins gracefully through three of them; their swords clash against his in bright sparks and fly out of their hands into the air. Dust swirls. Camera: fast tracking beside him, then slow motion."),
+  ("The giant", "LOW WIDE, action", "Low angle from the ground.",
+   "0–3 s: The enemy general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh slides under it on his knees; the axe hits the ground and cracks it. 6–8 s: Devansh strikes the axe handle with his sword: it **shatters in a burst of sparks** and the giant falls back into the dust.",
+   None, "A huge metal crash, the ground cracking, a heavy thud.", "Braam hit.", "Devansh", ["DEV"], "BORDER",
+   "Low angle: a giant enemy general in black iron armour and an iron mask swings a huge battle axe down. Devansh slides under it on his knees; the axe slams into the earth and cracks it. Devansh spins and strikes the axe handle with his sword; the axe shatters in a burst of bright sparks and the giant falls backwards into the dust, unharmed but defeated."),
+  ("Go home", "CLOSE-UP, dialogue", "Close on Devansh, sword lowered.",
+   "0–3 s: The giant lies in the dust, his mask fallen. Devansh's sword points at him... then he **lowers it**. Mercy: this is who he is. 3–8 s:",
+   ("DEVANSH", "Go home. This war is over.", "calm, kind, strong"),
+   "Wind, the battle going quiet.", "The drums stop; one warm horn note.", "Devansh", ["DEV"], "BORDER",
+   "Close-up of Devansh standing over a fallen enemy in the dust, breathing hard, dust on his face. He slowly lowers his sword and looks down with calm, kind eyes, then speaks."),
+  ("Victory", "WIDE, action", "Crane up behind him to the sunrise.",
+   "0–4 s: Devansh plants the saffron flag of Rudrapura on the hilltop. 4–8 s: The whole army raises its swords and roars. The enemy rides away. The sun rises behind the flag.",
+   None, "The army cheering, the flag snapping in the wind.", "Heroic theme, full orchestra.", "Devansh", ["DEV"], "BORDER",
+   "Devansh plants a tall saffron flag on top of a hill. Behind him the whole army raises their swords and cheers; far away the defeated enemy rides off into the distance. The sun rises behind the flag. Camera: cranes up from behind him."),
+  # ---- the return
+  ("The hero returns", "WIDE, action", "Tracking with the horse through the gopuram.",
+   "Rudrapura. 0–8 s: Devansh rides through the giant gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; people cheer, children of the city wave saffron cloth from the rooftops.",
+   None, "Cheering, conch shells, temple bells.", "The heroic theme turns warm and festive.", "Devansh", ["DEV"], "CITY",
+   "Devansh rides a white horse through a towering carved gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; crowds on both sides cheer and wave saffron cloth. Golden afternoon light. Camera: tracking beside the horse."),
+  ("His name", "CLOSE-UP, dialogue", "Low angle on the herald at the palace steps.",
+   "0–3 s: On the palace steps, the royal herald lifts his brass horn and blows. 3–8 s: He announces. **This is the name reveal:** Mitra adds the title *\"DEVANSH\"* in the edit.",
+   ("THE HERALD", "Commander Devansh has returned!", "loud and proud"),
+   "A long brass horn, the crowd going wild.", "Hit + choir on the name.", "the royal herald", ["HERALD"], "CITY",
+   "Low angle close-up of the royal herald on the palace steps lowering his long brass horn and announcing loudly to the crowd below."),
+  ("Her smile", "WIDE + CLOSE-UPS, action (ALREADY MADE: gA.mp4)", "Throne wide, then her close-up, then his.",
+   "0–3 s: The golden throne hall. **KING SURYAVARDHAN** on the throne; **TARA** behind him. Devansh kneels, hand on his heart. 3–6 s: Tara looks at him and **smiles shyly**. 6–8 s: He looks up and smiles back. *Nani already made this clip (gA.mp4); generate it again only if you want a new take.*",
+   None, "Soft hall echo.", "The love theme begins (piano + bansuri).", "King Suryavardhan, Tara, Devansh", ["GOOD", "TARA", "DEV"], "COURT",
+   "In the golden throne hall, King Suryavardhan sits on the throne, Tara stands behind him. Devansh kneels before the throne with his hand on his heart. Tara looks at Devansh and smiles shyly, lowering her eyes. Devansh looks up at her and smiles back warmly."),
+  # ---- the promise and the sudden end
+  ("As I promised", "CLOSE-UP, dialogue", "Slow push-in on the king.",
+   "0–3 s: The king rises from his throne, laughing warmly; he has seen how they look at each other. 3–8 s: To the whole court:",
+   ("KING SURYAVARDHAN", "As I promised... my Tara's hand is yours.", "warm, proud, a father's smile"),
+   "The court gasps, then applause.", "Love theme swells.", "King Suryavardhan", ["GOOD"], "COURT",
+   "Close-up of King Suryavardhan standing in front of his golden throne, laughing warmly with kind eyes, raising one open hand to the court as he speaks."),
+  ("The king falls", "MEDIUM, action", "Handheld, sudden.",
+   "0–3 s: The applause still ringing... the king's smile freezes. He presses his hand to his heart. 3–6 s: He staggers and falls on the throne steps. 6–8 s: Tara runs to him, crying out; Devansh rushes up the steps.",
+   None, "The applause cuts off; a gasp; Tara's cry \"Appa!\"", "SILENCE. Only a high ringing.", "King Suryavardhan, Tara, Devansh", ["GOOD", "TARA", "DEV"], "COURT",
+   "Medium shot in the throne hall: King Suryavardhan's smile suddenly freezes, he presses a hand to his heart, staggers and slowly sinks down onto the throne steps. Tara runs to him with a cry and kneels, holding him; Devansh rushes up the steps behind her. The court stands frozen. Camera: handheld, sudden."),
+  ("Keep her smiling", "CLOSE-UP, dialogue", "Close on the king in Tara's arms.",
+   "0–3 s: The king lies in Tara's arms, breathing slowly, looking past her at Devansh. 3–8 s: Weak, gentle:",
+   ("KING SURYAVARDHAN", "Devansh... keep her smiling. Promise me.", "weak, gentle, smiling"),
+   "Tara's soft sobbing.", "One solo cello line.", "King Suryavardhan", ["GOOD"], "COURT",
+   "Close-up of King Suryavardhan lying in someone's arms on the throne steps, very weak, breathing slowly, with a peaceful gentle smile, looking up at someone off screen as he speaks."),
+  ("I promise", "CLOSE-UP, dialogue", "Close on Devansh, kneeling.",
+   "0–3 s: Devansh kneels beside them, tears in his eyes, and takes the king's hand. 3–8 s:",
+   ("DEVANSH", "I promise.", "a whisper, tears"),
+   "Silence.", "The cello holds.", "Devansh", ["DEV"], "COURT",
+   "Close-up of Devansh kneeling on the throne steps, tears in his eyes, holding an old man's hand in both of his hands as he speaks."),
+  ("The hand goes still", "INSERT, action", "Close on the hands, then Tara's face.",
+   "0–4 s: The king's hand slowly slips out of Devansh's hands and rests still; his eyes close peacefully. 4–8 s: Tara presses her forehead to her father's, eyes closed, tears falling. A temple bell rings once, far away. **Nothing is shown or said: the audience understands.**",
+   None, "One distant temple bell, then silence.", "Silence.", "Tara, King Suryavardhan", ["TARA", "GOOD"], "COURT",
+   "Close shot of an old king's hand slowly slipping out of Devansh's hands and resting still on the white marble step; then the camera rises to Tara pressing her forehead gently against the old king's forehead, his eyes peacefully closed, tears falling down her cheeks. Calm and quiet."),
   ("The crown changes hands", "MEDIUM, action", "Slow push-in on the crown.",
-   "Years later. 0–4 s: The court in mourning white. The good king's simple gold crown rests on a white silk cushion. 4–8 s: **DHURJAYA**, the king's younger brother, lifts it with ringed fingers and places it on his own head. A thin smile. In the back, **TARA** stands alone in white, tears in her eyes.",
+   "Days later. 0–4 s: The court in mourning white. The good king's simple gold crown rests on a white silk cushion. 4–8 s: **DHURJAYA**, the king's younger brother, lifts it with ringed fingers and places it on his own head. A thin smile. In the back, **TARA** stands alone in white, tears in her eyes.",
    None, "Silence, a single temple bell.", "One low cello note.", "King Dhurjaya, Tara", ["KING", "TARA"], "HALL",
    "The white marble throne hall, everyone dressed in plain mourning white, heads bowed. A simple gold crown rests on a white silk cushion. Dhurjaya, in white robes with many gold rings, slowly lifts the crown and places it on his own head, a thin cold smile on his face. In the background Tara stands alone in a white saree, tears in her eyes."),
-  ("The first decree", "WIDE, dialogue", "Low angle on the new king at the iron pillar.",
-   "0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:",
-   ("KING DHURJAYA", "From today... magic is forbidden in Rudrapura.", "loud, looking straight at Tara"),
-   "Hammers on iron, the crowd murmuring.", "Low drums.", "King Dhurjaya", ["KING"], "CITY",
-   "Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd."),
-  ("The commander", "WIDE, action", "Circling camera in the training ground.",
-   "0–5 s: **DEVANSH** faces five soldiers with wooden staffs. He moves like water: three moves, and all five staffs fly out of their hands. 5–8 s: He laughs, reaches down and **pulls the last soldier up by the hand**. The soldiers cheer and raise their fists.",
-   None, "Wood clacking, the crowd shouting \"Commander! Commander!\"", "Taiko drums, heroic.", "Devansh", ["DEV"], "CITY",
-   "In a sunny dusty training ground beside the palace, Devansh faces five soldiers holding wooden staffs. He moves fast and graceful like water and in three quick moves all five staffs fly out of their hands. Then he laughs warmly, reaches down and pulls the last soldier up by the hand. The soldiers cheer and raise their fists. The camera circles around him."),
-  ("The jealous king", "MEDIUM CLOSE, dialogue", "Low angle on the palace balcony.",
-   "0–3 s: On the balcony above, **KING DHURJAYA** watches the cheering. His ringed fingers tighten on the marble railing. 3–8 s: His smile does not reach his eyes.",
-   ("KING DHURJAYA", "The people cheer for him... not for their king.", "quietly, through his teeth"),
-   "The crowd cheering far below.", "The strings drop to one low note.", "King Dhurjaya", ["KING"], "CITY",
-   "Medium close shot of King Dhurjaya on a white marble palace balcony, looking down at a cheering crowd below. His gold-ringed fingers slowly tighten on the marble railing. His thin smile does not reach his cold eyes."),
-  ("Every eye on her", "TRACKING, action", "Camera walks backwards in front of her.",
-   "0–8 s: The princess, now treated like a servant by her uncle: no jewels, a plain faded saree. **TARA** walks through the market with a brass water pot on her hip. Every man turns to look at her beauty... and then quickly **looks away in fear**. A merchant drops his scale. Two men step back from her path. She walks on, calm, used to it.",
-   None, "The market goes quiet around her; whispers.", "A soft bell chime.", "Tara", ["TARA"], "CITY",
-   "Tracking shot walking backwards in front of Tara, dressed in a plain faded blue cotton saree with no jewellery, as she walks calmly through the busy market carrying a brass water pot on her hip. Every man turns to stare at her beauty, then quickly looks away, afraid. A merchant drops his weighing scale. Two men step back out of her path. She keeps walking, calm and graceful."),
-  ("The promise to the law", "MEDIUM, action", "Slow push-in.",
-   "0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.",
-   None, "A soft magical hum that stops suddenly.", "Strings, tender.", "Tara, the old flower woman", ["TARA", "AMMA"], "CITY",
-   "The old flower woman sits crying softly over a basket of wilted marigolds. Tara kneels in front of her and lifts her right hand; soft blue light begins to glow in her palm. She glances at the black iron pillar behind her, and slowly closes her fist; the blue light fades away. Instead, she takes the fresh white jasmine flowers from her own hair and gently places them in the old woman's basket. The old woman smiles through her tears."),
-  ("He saw everything", "CLOSE-UP, dialogue", "Close on Devansh, then she turns.",
-   "0–3 s: Devansh has been watching from the crowd. He walks up beside her, soft, curious. 3–8 s: He speaks.",
-   ("DEVANSH", "You stopped yourself. Why?", "gentle, amazed"),
-   "Market sounds, softer.", "—", "Devansh, Tara", ["DEV", "TARA"], "CITY",
-   "Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket."),
-  ("A promise is stronger", "CLOSE-UP, dialogue", "Close on Tara.",
-   "0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.",
-   ("TARA", "Because a promise is stronger than magic.", "softly, with a small smile"),
-   "A breeze, a temple bell.", "The love theme begins (piano).", "Tara", ["TARA"], "CITY",
-   "Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently."),
+  # ---- the wedding and the love days
+  ("The wedding", "WIDE, action", "Crane shot rising above the mandap.",
+   "A year later. 0–4 s: Marigold petals rain down as Devansh and Tara **exchange garlands** under the wedding mandap; the people cheer. 4–6 s: Tara lifts her palm: glowing blue petals swirl up into the sky (her mother's magic, still free). 6–8 s: At the back, a royal messenger places **the new king's gift**, a cold gold box, and walks away without a smile.",
+   None, "Drums, nadaswaram, laughter, clapping, a soft magical shimmer.", "A festive folk burst.", "Devansh, Tara", ["DEV", "TARA"], "MANDAP",
+   "A joyful wedding under a mandap of marigolds in a temple courtyard. Devansh, in a cream silk wedding kurta, and Tara, in a red and gold bridal saree, exchange flower garlands while people cheer and throw petals. Tara lifts one palm and glowing blue petals swirl up into the sky; everyone gasps with delight. The camera rises; at the back, a royal messenger silently places a cold golden box on a table and walks away without smiling."),
   ("The red thread", "CLOSE TWO-SHOT, dialogue", "Close on their hands, then up to his face.",
-   "Months later. 0–4 s: On the moonlit ghat, Devansh ties a **red thread** around Tara's wrist, slowly, carefully, three knots. 4–8 s: He looks into her eyes.",
+   "Love days. 0–4 s: On the moonlit ghat, Devansh ties a **red thread** around Tara's wrist, slowly, carefully, three knots. 4–8 s: He looks into her eyes.",
    ("DEVANSH", "My promise. I will always come back to you.", "a whisper"),
    "Crickets, the river.", "Love theme, full.", "Devansh, Tara", ["DEV", "TARA"], "GHAT",
    "Close-up of Devansh's hands tying a thin red thread around Tara's wrist with three careful knots, then the camera rises to his face as he looks into her eyes, the moon and the oil lamps glowing behind them."),
@@ -107,10 +145,41 @@ PARTS = [
    ("TARA", "Then I will always wait.", "laughing through tears"),
    "River, crickets.", "—", "Tara", ["TARA"], "GHAT",
    "Close-up of Tara on the moonlit ghat, looking at the red thread on her wrist and then up at Devansh, tears shining in her silver-grey eyes while she laughs softly."),
-  ("The wedding", "WIDE, action", "Crane shot rising above the courtyard.",
-   "0–5 s: Marigold petals rain down. Devansh and Tara **exchange garlands** while the whole village claps and throws flowers. 5–8 s: The camera rises: at the back of the crowd, a royal messenger places the **king's gift**, a cold gold box, and walks away without a smile.",
-   None, "Drums, nadaswaram, laughter, clapping.", "A festive folk burst.", "Devansh, Tara", ["DEV", "TARA"], "HOME",
-   "A joyful village wedding in the courtyard. Marigold petals rain down as Devansh, in a cream silk wedding kurta, and Tara, in a red and gold bridal saree, exchange flower garlands. Villagers clap and throw petals. The camera rises above the crowd; at the back, a royal messenger silently places a cold golden box on a table and walks away without smiling."),
+  ("The swing", "MEDIUM, action", "Slow dolly around the swing.",
+   "0–8 s: Evening at their small home. On the wooden swing under the neem tree, Tara rests her head on Devansh's shoulder. He tucks a white jasmine flower into her hair; she laughs and pushes him gently; the swing sways. Simple, happy.",
+   None, "The swing creaking, birds, her soft laugh.", "Love theme, light and playful.", "Devansh, Tara", ["DEV", "TARA"], "HOME",
+   "Golden evening at the small home. Devansh and Tara sit together on a wooden swing under a neem tree. Tara rests her head on his shoulder. He gently tucks a white jasmine flower into her hair; she laughs and playfully pushes his arm, and the swing sways. Warm, simple, happy. Camera: slow dolly around the swing."),
+  ("The lullaby", "MEDIUM, action", "Static, lamp-lit.",
+   "Night. 0–8 s: Tara sits by the oil lamp; Devansh sleeps peacefully with his head in her lap. She strokes his hair and **hums a soft tune**. **This tune is the music box and Nila's lullaby.**",
+   None, "Tara humming, crickets.", "Her humming is the music.", "Tara, Devansh", ["TARA", "DEV"], "HOME",
+   "Night inside the small home, lit by one oil lamp. Tara sits beside the lamp; Devansh sleeps peacefully with his head resting in her lap. She gently strokes his hair and hums a soft tune with her eyes half closed, smiling."),
+  # ---- the shadow (ending hook into Part 2)
+  ("The first decree", "WIDE, dialogue", "Low angle on the new king at the iron pillar.",
+   "After the wedding. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:",
+   ("KING DHURJAYA", "From today... magic is forbidden in Rudrapura.", "loud, looking straight at Tara"),
+   "Hammers on iron, the crowd murmuring.", "Low drums.", "King Dhurjaya", ["KING"], "CITY",
+   "Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd."),
+  ("The promise to the law", "MEDIUM, action", "Slow push-in.",
+   "0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.",
+   None, "A soft magical hum that stops suddenly.", "Strings, tender.", "Tara, the old flower woman", ["TARA", "AMMA"], "CITY",
+   "The old flower woman sits crying softly over a basket of wilted marigolds. Tara kneels in front of her and lifts her right hand; soft blue light begins to glow in her palm. She glances at the black iron pillar behind her, and slowly closes her fist; the blue light fades away. Instead, she takes the fresh white jasmine flowers from her own hair and gently places them in the old woman's basket. The old woman smiles through her tears."),
+  ("He saw everything", "CLOSE-UP, dialogue", "Close on Devansh, then she turns.",
+   "0–3 s: Devansh saw it all. He comes beside his wife, soft, amazed. 3–8 s: He speaks.",
+   ("DEVANSH", "You stopped yourself. Why?", "gentle, amazed"),
+   "Market sounds, softer.", "—", "Devansh, Tara", ["DEV", "TARA"], "CITY",
+   "Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket."),
+  ("A promise is stronger", "CLOSE-UP, dialogue", "Close on Tara.",
+   "0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.",
+   ("TARA", "Because a promise is stronger than magic.", "softly, with a small smile"),
+   "A breeze, a temple bell.", "The love theme begins (piano).", "Tara", ["TARA"], "CITY",
+   "Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently."),
+  ("Together they could take my throne", "CLOSE-UP, dialogue", "Slow push-in on the king.",
+   "0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:",
+   ("KING DHURJAYA", "Her mother's magic... his sword... together they could take my throne.", "slow, poisonous"),
+   "Silence, a ring tapping on gold.", "A low cello note.", "King Dhurjaya", ["KING"], "HALL",
+   "Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen."),
+ ]),
+ ("PART 2: THE NIGHT OF ASHES", "A god breaks the law, a king lies, and Devansh comes home too late.", [
   ("Two pairs of sandals", "INSERT, action", "Slow tilt across the doorway.",
    "Years later. 0–4 s: At the door of their home: two big pairs of sandals... and **two small pairs** beside them. Two wooden toy horses on the step. 4–8 s: On the wall, **two big turmeric handprints and two small ones**. Off screen, two happy laughs echo.",
    None, "Laughter echoing, the swing creaking.", "The music box plays the lullaby for the first time.", "none", [], "HOME",
@@ -120,22 +189,11 @@ PARTS = [
    None, "Two happy voices: \"Appa!\"", "Music box + warm strings.", "Devansh, Tara",
    ["DEV", "TARA"], "HOME",
    "Devansh walks in through the courtyard gate in his armour, drops to one knee and opens his arms wide. Two small figures in simple cotton clothes, seen only from behind and out of focus, run into his arms. He lifts them both and spins around laughing. Tara watches from the doorway, smiling with love. Faces of the two small figures are never shown."),
-  ("The lullaby", "MEDIUM, action", "Static, lamp-lit.",
-   "Night. 0–8 s: Tara sits by the oil lamp, softly humming. Behind her, three shapes sleep under one blanket: Devansh and the twins. She looks at them and smiles. **This hum is the same tune as the music box and Nila's lullaby.**",
-   None, "Tara humming, crickets.", "Her humming is the music.", "Tara", ["TARA"], "HOME",
-   "Night inside the small home, lit by one oil lamp. Tara sits beside the lamp, softly humming a gentle tune with her eyes half closed. Behind her, in soft shadow, three shapes sleep peacefully under one blanket. She looks back at them and smiles."),
-  ("Together they could take my throne", "CLOSE-UP, dialogue", "Slow push-in on the king.",
-   "0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:",
-   ("KING DHURJAYA", "Her mother's magic... his sword... together they could take my throne.", "slow, poisonous"),
-   "Silence, a ring tapping on gold.", "A low cello note.", "King Dhurjaya", ["KING"], "HALL",
-   "Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen."),
   ("The sky breaks", "WIDE, action", "Low angle from the village, looking up.",
    "0–4 s: The sky over the far battleground splits: on one side a golden army of glowing gods, on the other a storm of horned shadow demons. 4–8 s: A war horn shakes the earth. Villagers run inside. Tara grips the red thread on her wrist.",
    None, "A giant war horn, thunder.", "Choir + taiko: the war begins.", "Tara", ["TARA"], "HOME",
    "Low angle from the village looking up: the evening sky far away splits open. On the left, a golden army of glowing armoured gods appears in the clouds; on the right, a storm of horned shadow demons pours out of black smoke. Thunder. Villagers run inside their houses. Tara stands at her door and grips the red thread on her wrist, worried."),
- ]),
- ("PART 2: THE NIGHT OF ASHES", "A god breaks the law, a king lies, and Devansh comes home too late.", [
-  ("Gods against demons", "WIDE, action", "Epic aerial over the battleground.",
+   ("Gods against demons", "WIDE, action", "Epic aerial over the battleground.",
    "0–8 s: On the sacred battleground, golden light and black smoke crash together. Gods swing glowing weapons; shadow demons dissolve into smoke and come back.",
    None, "Thunder, roars, clashing metal.", "Full choir and war drums.", "none", [], "FIELD",
    "Epic aerial shot over the sacred battleground: a golden army of glowing gods charges into a storm of horned shadow demons. Golden light and black smoke crash together, glowing weapons flash, shadow creatures scatter into smoke and reform. Huge, cinematic."),
@@ -301,14 +359,16 @@ def main():
     out = ["# THE HIDDEN PRINCE: \"RAKTAASUR: ORIGIN\" (3-part villain backstory)", "",
            "**Replaces** `special_before_the_darkness.md` (Devansh is now the kingdom's commander, not a healer).",
            "**Length:** 3 parts, about **2 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.",
-           "**Release:** right after Episode 3, one part every 2 days, then Episode 4. Cut 2 teaser Shorts from each part.", "",
+           "**Release:** Part 1 on Wed 16 Dec (his name is revealed), Part 2 on Wed 23 Dec, Part 3 on Wed 30 Dec, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).",
+           "**Part 1 is already partly made:** shot 8 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.", "",
            "## The story in one breath",
            "Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** "
-           "in a golden age. After they were gone, the king's younger brother **DHURJAYA** took the crown. His first decree: *magic is forbidden*. "
-           "He feared his niece, **PRINCESS TARA**, who had her mother's magic and the true king's blood, so he took her jewels and her place "
-           "and treated her like a servant in her own palace. She obeyed his law and never used her magic. Every man wanted her and feared her; "
-           "only **DEVANSH**, the strongest and kindest commander of the army, loved her without fear. They married and had twins, "
-           "**ISHAAN and DIYA**. Dhurjaya saw the true king's daughter and the commander the army loved, together, and feared for his throne.",
+           "in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. "
+           "**PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment "
+           "the old king's heart gave way; his last words were *\"keep her smiling\"*. The king's younger brother **DHURJAYA** took the crown. "
+           "Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first "
+           "decree: *magic is forbidden*. Tara, who had her mother's magic, obeyed and never used it again. Dhurjaya saw the true king's heir "
+           "and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.",
            "",
            "Then gods and demons went to war on the **sacred battleground**, the only place where powers are allowed. The arrogant storm god "
            "**VAJRAKETU** broke that law: chasing a small imp, he threw his lightning into the village, right at Tara's door. On the battlefield, "
@@ -324,7 +384,7 @@ def main():
            "He saw a queen with a lamp (NILA) and whispered: *\"Forgive me.\"*",
            "",
            "## Director's secrets (do not reveal on screen)",
-           "1. **He only took the adharmic.** Everyone he destroys was shown being cruel first: the laughing soldiers and ministers (Part 2, shot 8), "
+           "1. **He only took the adharmic.** Everyone he destroys was shown being cruel first: the laughing soldiers and ministers (Part 2, shot 11), "
            "Vajraketu (\"dust under my feet\"), the king. The **red storm** (Part 3, shot 12) did not take the villagers: it **carried the innocent "
            "families to a hidden valley**. The faint blue shimmer in the mist is Tara's magic protecting them. The old flower woman will appear alive "
            "in the finale. The audience must believe he destroyed everyone until the end of the series.",
@@ -337,7 +397,8 @@ def main():
            "",
            "## Character images (make these first in Gemini, attach them to every shot they appear in)",
            ]
-    imgs = [("Devansh (commander)", "DEV"), ("Devansh (changed)", "DEVR"), ("Tara", "TARA"), ("King Dhurjaya", "KING"),
+    imgs = [("Devansh (commander)", "DEV"), ("Devansh (changed)", "DEVR"), ("Tara", "TARA"), ("King Suryavardhan", "GOOD"),
+            ("The royal herald", "HERALD"), ("King Dhurjaya", "KING"),
             ("Vajraketu", "VAJ"), ("The old flower woman", "AMMA")]
     for name, k in imgs:
         out += [f"**{name}:**", "```", "Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, "
@@ -348,8 +409,8 @@ def main():
             "- Dialogue shots are close-ups of ONE speaker with ONE line. If lips are off, regenerate only that shot.",
             "- **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. "
             "(Every prompt below was checked automatically.)",
-            "- If Part 1 shot 14 (the twins running to Appa) is blocked, use the backup prompt under it.",
-            "- Save as `o1_01.mp4 … o1_15.mp4`, `o2_01 … o2_16`, `o3_01 … o3_16`.", ""]
+            "- If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.",
+            "- Save as `o1_01.mp4 … o1_24.mp4`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
     bad = []
     for pi, (ptitle, logline, shots) in enumerate(PARTS, 1):
         out += ["---", "", f"# {ptitle}", f"*{logline}*", "", "| # | Shot | Line |", "|---|---|---|"]
@@ -366,22 +427,24 @@ def main():
             out += [p, "```", ""]
             for w in re.findall(BANNED, p, re.I):
                 bad.append((pi, si, w if isinstance(w, str) else w[0]))
-            if pi == 1 and s[0] == "Appa is home":
+            if pi == 2 and s[0] == "Appa is home":
                 backup = prompt(s[:10] + ("Devansh walks in through the courtyard gate in his armour, drops to one knee and opens his arms wide, "
                                           "laughing. Two painted wooden toy horses roll toward him across the courtyard and the wooden swing "
                                           "sways as if someone just jumped off it. Tara watches from the doorway, smiling with love.",))
                 out += ["**Backup prompt (if the one above is blocked):**", "```", backup, "```", ""]
-                bad += [(1, si, w) for w in re.findall(BANNED, backup, re.I)]
+                bad += [(2, si, w) for w in re.findall(BANNED, backup, re.I)]
     out += ["---", "", "## Ending of each part (Mitra adds in the edit)",
-            "- **Part 1** ends on the war horn: text *\"PART 2: THE NIGHT OF ASHES\"*.",
+            "- **Part 1** opens cold on the battle (30 s, cut on the drums), the name *\"DEVANSH\"* lands on the herald's line, "
+            "and it ends on Dhurjaya's line, then black and the text *\"PART 2: THE NIGHT OF ASHES\"*.",
             "- **Part 2** ends on his golden eyes opening: text *\"PART 3: RAKTAASUR\"*.",
             "- **Part 3** ends on the Maharshi's tear, then the crimson moon and the title *\"RAKTAASUR\"*, then *\"THE HIDDEN PRINCE\"*.",
             "", "## Music (Mitra composes)",
-            "- Part 1: the love theme (piano, bansuri, strings) and the first music box, warm folk for the wedding.",
+            "- Part 1: the battle (taiko, brass, braam), the heroic return, the love theme (piano, bansuri, strings), silence for the king, "
+            "warm folk for the wedding, Tara's humming, then a cold low drone for Dhurjaya.",
             "- Part 2: war choir, then the lullaby breaking apart, then SILENCE when he finds the ash, then the birth (choir + braam + taiko).",
             "- Part 3: the Episode 3 swagger groove and orchestra at full power, silence for \"Mercy\", the music box for the three names, "
             "and the cosmic choir for the stars.",
-            "", "## Teaser Shorts", "- Part 1: \"Every eye on her\" + \"A promise is stronger than magic\" (shots 4–7).",
+            "", "## Teaser Shorts", "- Part 1: Short A = the 30-second battle + \"Commander Devansh has returned!\" (shots 1–7). Short B = her smile + \"As I promised\" + the king falls (shots 8–13)."
             "- Part 2: \"I broke no promise\" → the ash → golden eyes (shots 9, 13, 16).",
             "- Part 3: \"You broke your own law. My family paid.\" → the spear breaks (shots 6–9)."]
     assert not bad, bad

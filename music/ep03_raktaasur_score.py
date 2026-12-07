@@ -31,6 +31,11 @@ DUR = 122.0
 CUE = dict(gates=8, hall=14, king=18, drop=22, clean=24, general=36, kneel=42, line=46, finger=50, rise=54, remain=60,
            chance=66, eighteen=70, light=74, bath_line=78, bow=82, bath=86, scars=92, thread=96, two=99, forge=104,
            end_thread=118)
+if os.environ.get("EP3_CUES"):                        # the editor passes the real cut times of the finished edit
+    import json
+    _d = json.loads(os.environ["EP3_CUES"])
+    DUR = float(_d.pop("DUR", DUR))
+    CUE.update(_d)
 r = random.Random(5)
 BPM = 88
 B = 60 / BPM

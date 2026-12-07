@@ -54,3 +54,28 @@ the hidden prince, raktaasur, demon king, animated story, indian fantasy story, 
 - Playlist: The Hidden Prince
 - End screen: the "Subscribe" element plus the Episode 2 video
 - Pinned comment: "Who do you think Raktaasur was before he became the demon king? 👇 His name will be revealed next Wednesday."
+
+---
+
+# Shorts (30 s, BGM added by Nani)
+In each Short: Studio → the Short → **Related video** → Episode 3. This puts a clickable "watch the full episode" link on the Short and pulls viewers to the main video.
+
+## Short 1 · Wednesday 6:30 PM IST: `short_wed.mp4` (30.3 s)
+Title: **He gave him 18 years… now only 60 DAYS LEFT 😨 #shorts**
+Description:
+```
+The demon king's general failed. Now only 60 days remain… and the hidden prince is still smiling, not knowing anything.
+Full episode on the channel ▶ The Hidden Prince Ep 3: RAKTAASUR
+#shorts #TheHiddenPrince #Raktaasur #AnimatedStory #DemonKing #FantasyStory
+```
+Pinned comment: "Will the prince survive 60 days? 👇"
+
+## Short 2 · Friday 6:30 PM IST: `short_fri.mp4` (28.8 s)
+Title: **The most feared demon king… was once in love 💔 #shorts**
+Description:
+```
+Before he was RAKTAASUR, he was a commander… and he loved a princess. What happened to her?
+His name is revealed next Wednesday. Full story on the channel ▶ The Hidden Prince
+#shorts #TheHiddenPrince #Raktaasur #VillainOrigin #AnimatedStory #LoveStory
+```
+Pinned comment: "What do you think happened to the princess? 👇"

@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TMP = os.path.join(HERE, "_parts")
 ORIGIN = os.path.join(HERE, "..", "origin")
 FONT = os.path.join(HERE, "..", "..", "shared", "fonts", "Bangers.ttf")
-LOVE = os.path.join(HERE, "..", "..", "music", "love_theme_real.mp3")
+LOVE = os.path.join(HERE, "..", "..", "music", "tara_love_postcredit.wav")
 BASE = os.path.join(TMP, "v3_full.mp4")
 OUT = os.path.join(HERE, "the_hidden_prince_ep03_raktaasur.mp4")
 CUT = 175.5                                  # just before the old end card dissolves in
@@ -54,7 +54,7 @@ def main():
          f"[a][b]xfade=transition=fade:duration={X}:offset={QA - X}[ab]",
          "[blk][ab]concat=n=2:v=1:a=0[pc]",
          f"[3:a]atrim=0:{post:.2f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
-         f"afade=t=in:st=0:d=1.5,afade=t=out:st={post - 2.0:.2f}:d=2.0,volume=0.9[pa]",
+         f"afade=t=in:st=0:d=0.3,volume=1.0[pa]",
          "[main][ma][pc][pa]concat=n=2:v=1:a=1[v][au]",
          "[au]alimiter=limit=0.89[aout]"]
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", BASE, "-loop", "1", "-t", f"{QA + 1}", "-i", qa,

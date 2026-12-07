@@ -1,0 +1,56 @@
+# Episode 3 upload pack: RAKTAASUR
+
+Upload: **Wednesday 9 Dec, 6:30 PM IST** (Schedule → Premiere or Scheduled).
+Video: `the_hidden_prince_ep03_raktaasur.mp4` (3:23, vertical). At over 3 minutes it is uploaded as a normal video, not a Short.
+Thumbnail: `thumb_ep03_wide.png` (1280x720, the main thumbnail). `thumb_ep03_vertical.png` is for Instagram, WhatsApp and community posts.
+
+## Title (pick one)
+1. **60 DAYS LEFT… and he doesn't know | The Hidden Prince Ep 3: RAKTAASUR** (recommended)
+2. RAKTAASUR Is Hunting His Own Son | The Hidden Prince Episode 3
+3. The Demon King Gave Him 60 Days | The Hidden Prince Ep 3 | Animated Fantasy Story
+
+## Description
+```
+⏳ 60 DAYS LEFT… and he doesn't know.
+
+Eighteen years after the storm, the demon king RAKTAASUR still rules from his throne under the blood-red moon. His general has searched every kingdom for the hidden prince… and failed.
+
+"Eighteen years I gave you. Two months remain."
+
+Far away, in a small village forge, a smiling young blacksmith laughs with his family, not knowing that the demon king's countdown has already begun.
+
+🩸 Stay till the end: a post-credit scene reveals THE BIRTH OF RAKTAASUR. Before he was a demon king, he was a commander… and he loved a princess.
+👑 His real name will be revealed NEXT WEDNESDAY.
+
+⏱️ Chapters
+0:00 "You had eighteen."
+0:04 The demon kingdom
+0:50 The general returns
+1:50 The king's bath
+2:26 The hidden prince
+2:57 Post-credit: The Birth of Raktaasur
+
+📺 The Hidden Prince
+Ep 1: The Storm
+Ep 2: The Last Lullaby
+Ep 3: Raktaasur ← you are here
+Origin Part 1: The Commander and the Princess (next Wednesday)
+
+🔔 Subscribe and turn on the bell. New episode every Sunday, Shorts on Wednesday and Friday, 6:30 PM IST.
+
+🎬 Story, direction, editing and original music by me. AI-assisted animation · original music.
+🙏 All characters, kingdoms and gods are fictional. Made only to entertain.
+
+#TheHiddenPrince #Raktaasur #AnimatedStory #IndianMythologyFantasy #AnimeStory #FantasyStory #DemonKing
+```
+
+## Tags
+the hidden prince, raktaasur, demon king, animated story, indian fantasy story, anime story, fantasy animation, epic story, hidden prince story, 60 days left, villain origin story, ai animation, imagination stories, mythological fantasy, telugu story animated, hindi story animated
+
+## Settings checklist
+- Made for kids: **No**
+- Altered or synthetic content: **No**. It is clearly 2D anime. Tick Yes if you are unsure; it doesn't reduce reach.
+- Category: Film & Animation
+- Playlist: The Hidden Prince
+- End screen: the "Subscribe" element plus the Episode 2 video
+- Pinned comment: "Who do you think Raktaasur was before he became the demon king? 👇 His name will be revealed next Wednesday."

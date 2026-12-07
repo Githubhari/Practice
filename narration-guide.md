@@ -1,5 +1,15 @@
 # Narration guide: The Eraser War Shorts
 
+## Automatic storytelling voice (default)
+Every episode now gets a voiced, storytelling narration: **`eraser-war-epNN-short-narrated.mp4`** is ready to upload as is.
+
+- Script: `videos/shorts/eraser-war-epNN-short.narration.json` (a list of `{"t": seconds, "text": "..."}` lines).
+- Voice: Kokoro text-to-speech (Apache-2.0, fine for monetized videos), default `bm_george` (British male storyteller). Other voices: `am_michael` (US male), `bm_fable` (British male, lighter), `af_heart` (US female). Hear them in `videos/shorts/voice-samples.mp3`.
+- Setup once per machine: `tools/get-voice-models.sh`. Then: `python3 tools/narrate.py <narration.json> <...-short-voice.mp4> <...-short-narrated.mp4> [--voice bm_george]`.
+- Writing rules: about 50–60 words for a 30 s Short (the voice speaks about 2.7 words a second), one line per story beat, short sentences, a hook first, a twist line slowed with "...", and a last line that runs straight into the first so the loop never ends. Lines never overlap; a long line is sped up at most 1.12x and pushes the next one later, so if the tool prints "late" or "CUT", shorten the text.
+
+## Doing your own narration instead
+
 Each Short comes as three files:
 
 | File | Use it for |

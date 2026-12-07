@@ -15,6 +15,7 @@ Mix of **continuing** episodes (pick up from the last one) and **standalone** ep
 - Hook in the first second: open mid-action with the first caption fully visible (no title card). End by putting both doodles back in exactly the opening pose (for example the artist redraws them) so the last frame flows into the first.
 - Keep the action in the middle; YouTube's buttons cover the right edge and the bottom ~25%.
 - Render: `node tools/render-video.js /abs/path/shorts/epNN.html /abs/path/videos/shorts/eraser-war-epNN-short.mp4`. This writes `-short.mp4` (full mix, -14 LUFS), `-short-voice.mp4` (music lowered for narration), `.beats.txt` (timestamped beats for writing narration in ChatGPT, see narration-guide.md) and `.cues.json`. Loop mode fits the tempo to whole bars and wraps the audio tails, so the music loops seamlessly too.
+- Narration: write `videos/shorts/eraser-war-epNN-short.narration.json` (storytelling voiceover, see narration-guide.md) and run `tools/narrate.py` to make `-short-narrated.mp4`, the file to upload.
 - The horizontal 16:9 version (`eraser-war.html`) is kept for longer compilations.
 
 ## Cast

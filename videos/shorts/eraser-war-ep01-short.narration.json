@@ -1,0 +1,55 @@
+{
+  "episode": 1,
+  "style": "storyteller: warm, a little dramatic, slows down on the twists",
+  "loop_note": "The last line leads into the first: '...on page forty-seven. / Two doodles. One page.'",
+  "lines": [
+    {
+      "t": 0.0,
+      "text": "Two doodles. One page. Instant hatred."
+    },
+    {
+      "t": 3.1,
+      "text": "Then the artist picked a side."
+    },
+    {
+      "t": 6.6,
+      "text": "Smudge laughed."
+    },
+    {
+      "t": 8.0,
+      "text": "Bad idea. What gets erased... can be redrawn."
+    },
+    {
+      "t": 11.4,
+      "text": "Smudge drew a shield."
+    },
+    {
+      "t": 15.3,
+      "text": "The eraser came back..."
+    },
+    {
+      "t": 16.8,
+      "text": "and Scratch cut it in half."
+    },
+    {
+      "t": 18.6,
+      "text": "Half an eraser still erases."
+    },
+    {
+      "t": 20.9,
+      "text": "Scratch won!"
+    },
+    {
+      "t": 22.4,
+      "text": "But the artist always gets the last word."
+    },
+    {
+      "t": 26.1,
+      "text": "So the war never ends..."
+    },
+    {
+      "t": 28.15,
+      "text": "on page forty-seven."
+    }
+  ]
+}

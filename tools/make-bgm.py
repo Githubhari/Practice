@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Original background music + sound effects for The Eraser War.
 
-usage: make-bgm.py cues.json out.wav [--seed N]
+usage: make-bgm.py cues.json out.wav [--seed N] [--music-gain G]
 
 cues.json (written by render-video.js):
   {"dur":40, "marks":{"titleEnd":3.2,"endStart":37.1},
@@ -19,7 +19,9 @@ import numpy as np
 
 SR = 44100
 args = sys.argv[1:]
-seed = 1
+seed = 1; music_gain = 1.0
+if '--music-gain' in args:
+    i = args.index('--music-gain'); music_gain = float(args[i + 1]); del args[i:i + 2]
 if '--seed' in args:
     i = args.index('--seed'); seed = int(args[i + 1]); del args[i:i + 2]
 cues_path, out_path = args
@@ -27,11 +29,18 @@ cues = json.load(open(cues_path))
 DUR = float(cues['dur'])
 T_TITLE = float(cues['marks']['titleEnd'])
 T_END = float(cues['marks']['endStart'])
+LOOP = bool(cues['marks'].get('loop'))
 EV = cues['events']
 rng = np.random.default_rng(seed)
 
-N = int(DUR * SR) + SR
-mixL = np.zeros(N); mixR = np.zeros(N)
+N = int(DUR * SR) + 3 * SR
+bus = {'music': [np.zeros(N), np.zeros(N)], 'sfx': [np.zeros(N), np.zeros(N)]}
+mixL, mixR = bus['music']
+
+
+def use(name):
+    global mixL, mixR
+    mixL, mixR = bus[name]
 
 
 def add(sig, t, gain=1.0, pan=0.0):
@@ -163,7 +172,10 @@ def sfx_pencil(d):
 
 
 # ---------- composition ----------
-BPM = 124; BEAT = 60 / BPM; BAR = BEAT * 4
+BPM = 124
+if LOOP:  # whole bars across the loop, so the beat lines up at the seam
+    BPM = round(DUR / (240 / BPM)) * 240 / DUR
+BEAT = 60 / BPM; BAR = BEAT * 4
 C = {'C': [48, 52, 55], 'Am': [45, 48, 52], 'F': [41, 45, 48], 'G': [43, 47, 50],
      'Dm': [38, 41, 45], 'E': [40, 44, 47], 'Em': [40, 43, 47]}
 PROG = {'A': ['C', 'Am', 'F', 'G'], 'B': ['Am', 'F', 'Dm', 'E'], 'A2': ['F', 'G', 'Em', 'Am', 'F', 'G', 'C', 'C']}
@@ -192,22 +204,25 @@ def make_motif(prog, bars, low=72):
 
 sections = []
 eraser_ts = [e['t'] for e in EV if e['type'] == 'eraser']
-tB = eraser_ts[0] if eraser_ts and T_TITLE + 4 < eraser_ts[0] < T_END - 6 else T_TITLE + (T_END - T_TITLE) * 0.38
+tB = eraser_ts[0] if eraser_ts and T_TITLE + 2.5 < eraser_ts[0] < T_END - 6 else T_TITLE + (T_END - T_TITLE) * 0.38
 triumph = [e['t'] for e in EV if e['type'] == 'fx' and any(w in e['txt'].upper() for w in ('SHING', 'YES', 'WIN'))]
 tA2 = next((x for x in triumph if x > tB + 3), min(tB + 9, T_END - 4))
 sections = [('A', T_TITLE, tB), ('B', tB, tA2), ('A2', tA2, T_END)]
 
 motifs = {k: make_motif(PROG[k], len(PROG[k]), 72 if k != 'B' else 69) for k in PROG}
 
-# intro: bell arpeggio over the title card
-for i, m in enumerate([72, 76, 79, 84, 79, 88]):
-    add(bell(m), 0.25 + i * min(0.42, (T_TITLE - 0.8) / 6), 0.55, 0.3 - i * 0.1)
-add(pad([60, 64, 67], T_TITLE + 0.2), 0, 1.0)
+# intro: bell arpeggio over the title card (none in a loop: it opens mid-fight)
+if T_TITLE > 0.5:
+    for i, m in enumerate([72, 76, 79, 84, 79, 88]):
+        add(bell(m), 0.25 + i * min(0.42, (T_TITLE - 0.8) / 6), 0.55, 0.3 - i * 0.1)
+    add(pad([60, 64, 67], T_TITLE + 0.2), 0, 1.0)
 
 for name, t0, t1 in sections:
     prog = PROG[name]; mot = motifs[name]
-    add(swoosh(min(0.9, BEAT * 2)), t0 - min(0.9, BEAT * 2), 0.8 if name == 'B' else 0.4)
-    nb = int(np.ceil((t1 - t0) / BAR))
+    if t0 > 0.5: add(swoosh(min(0.9, BEAT * 2)), t0 - min(0.9, BEAT * 2), 0.8 if name == 'B' else 0.4)
+    if LOOP:  # snap section starts to the bar grid so the loop stays in time
+        t0 = round(t0 / BAR) * BAR; t1 = DUR if t1 >= T_END else round(t1 / BAR) * BAR
+    nb = int(np.ceil((t1 - t0) / BAR - 1e-6))
     for b in range(nb):
         bt = t0 + b * BAR
         ch = C[prog[b % len(prog)]]
@@ -235,15 +250,17 @@ for name, t0, t1 in sections:
                 add(pluck(m - 12, 0.4), t, 0.25, -0.2)
                 if name == 'A2': add(bell(m + 12, 0.9), t, 0.18, 0.4)
 
-# outro: bells over the end card, landing on C
-add(swoosh(0.6), T_END - 0.6, 0.3)
-oi = [84, 79, 76, 72, 76, 79, 84]
-for i, m in enumerate(oi):
-    add(bell(m, 1.8), T_END + 0.1 + i * 0.3, 0.5, -0.3 + i * 0.1)
-add(pad([48, 55, 60, 64], DUR - T_END + 0.5), T_END, 1.6)
-add(bass(36, 1.5), T_END + 0.1, 0.8)
+# outro: bells over the end card, landing on C (a loop has no end card)
+if not LOOP:
+  add(swoosh(0.6), T_END - 0.6, 0.3)
+  oi = [84, 79, 76, 72, 76, 79, 84]
+  for i, m in enumerate(oi):
+      add(bell(m, 1.8), T_END + 0.1 + i * 0.3, 0.5, -0.3 + i * 0.1)
+  add(pad([48, 55, 60, 64], DUR - T_END + 0.5), T_END, 1.6)
+  add(bass(36, 1.5), T_END + 0.1, 0.8)
 
 # ---------- sound effects from the cue list ----------
+use('sfx')
 for e in EV:
     t = e['t']
     if e['type'] == 'fx':
@@ -258,13 +275,18 @@ for e in EV:
         add(sfx_pencil(e['dur']), t, 0.9, 0.15)
 
 # ---------- master ----------
-L = mixL[: int(DUR * SR)]; R = mixR[: int(DUR * SR)]
-fade = np.ones(len(L)); nf = int(1.2 * SR); fade[-nf:] = np.linspace(1, 0, nf) ** 1.5
-fade[: int(0.02 * SR)] = np.linspace(0, 1, int(0.02 * SR))
-L *= fade; R *= fade
+ND = int(DUR * SR)
+L = bus['music'][0] * music_gain + bus['sfx'][0]; R = bus['music'][1] * music_gain + bus['sfx'][1]
+if LOOP:  # wrap ringing tails past the end back onto the start: a seamless audio loop
+    tail = N - ND; L[:tail] += L[ND:]; R[:tail] += R[ND:]
+L = L[:ND].copy(); R = R[:ND].copy()
+if not LOOP:
+    fade = np.ones(ND); nf = int(1.2 * SR); fade[-nf:] = np.linspace(1, 0, nf) ** 1.5
+    fade[: int(0.02 * SR)] = np.linspace(0, 1, int(0.02 * SR))
+    L *= fade; R *= fade
 pk = max(np.abs(L).max(), np.abs(R).max()) or 1
 L = np.tanh(L / pk * 1.4) / np.tanh(1.4) * 0.89; R = np.tanh(R / pk * 1.4) / np.tanh(1.4) * 0.89
 data = (np.stack([L, R], 1) * 32767).astype('<i2')
 with wave.open(out_path, 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(data.tobytes())
-print(f'wrote {out_path}: {DUR:.1f}s, sections ' + ', '.join(f'{n}@{a:.1f}s' for n, a, _ in sections))
+print(f'wrote {out_path}: {DUR:.1f}s, {BPM:.1f} bpm, loop={LOOP}, music x{music_gain}, sections ' + ', '.join(f'{n}@{a:.1f}s' for n, a, _ in sections))

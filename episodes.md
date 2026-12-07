@@ -10,6 +10,13 @@ Mix of **continuing** episodes (pick up from the last one) and **standalone** ep
 - Music: the render step also composes original BGM and sound effects with `tools/make-bgm.py` (pure numpy synthesis, no samples, so no copyright issues) and muxes them in at -14 LUFS. The melody is seeded by the episode number, so every episode gets its own tune. Structure: bells over the title card, playful section, tense minor section from the first eraser appearance, triumphant section from the first SHING/YES, bells over the end card.
 - Sound effects follow the engine's cues automatically: red fx text = punch thump, KLANG/TINK/KRAK = metal clang, SHING/SNIKT = blade shimmer, other fx = pop, eraser scrubs = rubbing, pencil drawing = graphite scratch. New props should reuse `fx(...)` and the `kind:'scrub'`/`kind:'pencil'` parts so they get sound.
 
+## Shorts (the main daily format)
+- Daily episodes are **vertical 9:16 looping Shorts** (1080×1920, about 28–35 s). Template: `shorts/ep01.html` (`<html data-format="vertical">`, `LOOP=true`, `TAG`, `ONRESET`).
+- Hook in the first second: open mid-action with the first caption fully visible (no title card). End by putting both doodles back in exactly the opening pose (for example the artist redraws them) so the last frame flows into the first.
+- Keep the action in the middle; YouTube's buttons cover the right edge and the bottom ~25%.
+- Render: `node tools/render-video.js /abs/path/shorts/epNN.html /abs/path/videos/shorts/eraser-war-epNN-short.mp4`. This writes `-short.mp4` (full mix, -14 LUFS), `-short-voice.mp4` (music lowered for narration), `.beats.txt` (timestamped beats for writing narration in ChatGPT, see narration-guide.md) and `.cues.json`. Loop mode fits the tempo to whole bars and wraps the audio tails, so the music loops seamlessly too.
+- The horizontal 16:9 version (`eraser-war.html`) is kept for longer compilations.
+
 ## Cast
 - **Scratch**: left side, angry eyebrows, the scrappy hero. Learned he can draw his own arms and weapons.
 - **Smudge**: right side, smug, cowardly when losing. Draws shields.
@@ -18,4 +25,4 @@ Mix of **continuing** episodes (pick up from the last one) and **standalone** ep
 ## Episodes
 | # | Type | Page | Story |
 |---|------|------|-------|
-| 1 | continuing (pilot) | 47 | Scratch and Smudge get drawn and fight. The artist erases Scratch's arm; Scratch draws a new arm and a sword, Smudge draws a shield. Scratch cuts the eraser in half; the half lands on Smudge and erases him. Scratch wins, then the artist erases Scratch too. Page turns. |
+| 1 | continuing (pilot); Short version loops by having the artist redraw both doodles | 47 | Scratch and Smudge get drawn and fight. The artist erases Scratch's arm; Scratch draws a new arm and a sword, Smudge draws a shield. Scratch cuts the eraser in half; the half lands on Smudge and erases him. Scratch wins, then the artist erases Scratch too. Page turns. |

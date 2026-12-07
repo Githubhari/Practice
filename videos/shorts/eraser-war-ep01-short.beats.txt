@@ -1,0 +1,29 @@
+Story beats for eraser-war-ep01-short.mp4 (30.0 s, loops: the last second runs straight back into the first)
+time   | on screen
+0:00.0 | caption: Two doodles. One page. No mercy.
+0:00.3 | sound/word: POW!
+0:01.1 | sound/word: THWAK!
+0:02.1 | sound/word: BIFF!
+0:03.1 | caption: Then the artist picked a side.
+0:03.1 | (the giant eraser comes down)
+0:06.6 | caption: One arm down. Smudge thinks it is over.
+0:06.6 | sound/word: HA HA
+0:08.0 | caption: So Scratch draws a new arm.
+0:09.8 | caption: Plus a sword. Obviously.
+0:11.0 | sound/word: SHING
+0:11.4 | caption: Smudge panics. Shield!
+0:12.8 | caption: Pencil versus pencil.
+0:13.1 | sound/word: KLANG!
+0:14.0 | sound/word: TINK!
+0:14.9 | sound/word: KRAK!
+0:15.5 | caption: The eraser comes back for more.
+0:15.5 | (the giant eraser comes down)
+0:16.6 | caption: Not this time.
+0:17.1 | sound/word: SNIKT!
+0:18.3 | caption: Half an eraser still erases.
+0:20.9 | caption: Scratch wins!
+0:20.9 | sound/word: YES!
+0:22.4 | caption: Wait. Who drew Scratch?
+0:22.4 | (the giant eraser comes down)
+0:26.4 | caption: The artist always redraws them…
+0:29.4 | caption: …and the war starts again.

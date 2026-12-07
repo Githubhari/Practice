@@ -1,0 +1,32 @@
+Story beats for eraser-war-ep01.mp4 (40.0 s)
+time   | on screen
+0:03.2 | caption: Page 47. Somebody was bored in maths class.
+0:03.9 | caption: They drew a doodle named Scratch…
+0:06.1 | caption: …and another named Smudge.
+0:08.3 | caption: They did not get along.
+0:10.9 | caption: Round one.
+0:11.2 | sound/word: POW!
+0:12.0 | sound/word: THWAK!
+0:13.0 | sound/word: BIFF!
+0:13.4 | caption: Then the artist took a side.
+0:13.4 | (the giant eraser comes down)
+0:16.9 | caption: Scratch is now one arm short.
+0:16.9 | sound/word: HA HA
+0:18.2 | caption: Fine. He will draw his own.
+0:20.0 | caption: And while he is at it, a sword.
+0:21.2 | sound/word: SHING
+0:21.6 | caption: Smudge panics and draws a shield.
+0:23.0 | caption: Round two.
+0:23.3 | sound/word: KLANG!
+0:24.2 | sound/word: TINK!
+0:25.1 | sound/word: KRAK!
+0:25.7 | caption: The eraser comes back for more.
+0:25.7 | (the giant eraser comes down)
+0:26.8 | caption: Not this time.
+0:27.3 | sound/word: SNIKT!
+0:28.5 | caption: Half an eraser still erases.
+0:31.1 | caption: Scratch wins page 47.
+0:31.1 | sound/word: YES!
+0:32.6 | caption: …but the artist always gets the last word.
+0:32.6 | (the giant eraser comes down)
+0:36.6 | caption: Turn the page.

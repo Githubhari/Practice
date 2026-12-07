@@ -36,7 +36,7 @@ Ep 2: The Last Lullaby
 Ep 3: Raktaasur ← you are here
 Origin Part 1: The Commander and the Princess (next Wednesday)
 
-🔔 Subscribe and turn on the bell. New episode every Sunday, Shorts on Wednesday and Friday, 6:30 PM IST.
+🔔 Subscribe and turn on the bell. New episode every Wednesday, Shorts on Friday and Sunday, 6:30 PM IST.
 
 🎬 Story, direction, editing and original music by me. AI-assisted animation · original music.
 🙏 All characters, kingdoms and gods are fictional. Made only to entertain.
@@ -60,7 +60,7 @@ the hidden prince, raktaasur, demon king, animated story, indian fantasy story, 
 # Shorts (30 s, BGM added by Nani)
 In each Short: Studio → the Short → **Related video** → Episode 3. This puts a clickable "watch the full episode" link on the Short and pulls viewers to the main video.
 
-## Short 1 · Wednesday 6:30 PM IST: `short_wed.mp4` (29.8 s)
+## Short 1 · Friday 11 Dec, 6:30 PM IST: `short_wed.mp4` (29.8 s)
 Title: **He gave him 18 years… now only 60 DAYS LEFT 😨 #shorts**
 Description:
 ```
@@ -70,7 +70,7 @@ Full episode on the channel ▶ The Hidden Prince Ep 3: RAKTAASUR
 ```
 Pinned comment: "Will the prince survive 60 days? 👇"
 
-## Short 2 · Friday 6:30 PM IST: `short_fri.mp4` (28.8 s)
+## Short 2 · Sunday 13 Dec, 6:30 PM IST: `short_fri.mp4` (28.8 s)
 Title: **The most feared demon king… was once in love 💔 #shorts**
 Description:
 ```

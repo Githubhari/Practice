@@ -37,19 +37,20 @@ Notes:
 Every episode script is written as a screenplay: scene heading, second-by-second action, every dialogue line with the speaker, emotion and delivery, hand and eye movements, camera and sound, then a complete filter-safe Gemini prompt per scene (10-second clips).
 - Special: "RAKTAASUR: ORIGIN" (special_raktaasur_origin.md), 3 parts released right after Episode 3. Devansh, commander of Rudrapura, and Tara, the magician who gave up magic; their twins Ishaan and Diya; King Dhurjaya's lie; the storm god Vajraketu; the cosmic words "a light born from you". It replaces "Before the Darkness".
 
-## Release schedule (Nani's plan, from December 2026)
-Every week: **one video on Sunday**, then **2 Shorts cut from that video on Wednesday and Friday**. All at 6:30 PM IST.
+## Release schedule (Nani's plan, updated 7 Dec 2026)
+Every week: **one video on Wednesday**, then **2 Shorts cut from that video on Friday and Sunday**. All at 6:30 PM IST.
 
 | Date | Upload |
 |---|---|
 | Sun 6 Dec | Trailer: RAKTAASUR (Short) |
-| Wed 9 Dec | Episode 3: RAKTAASUR (this week only: an extra video on Wednesday) |
-| Sun 13 Dec | Origin Part 1: The Commander and the Magician |
-| Wed 16 Dec / Fri 18 Dec | Shorts from Part 1 |
-| Sun 20 Dec | Origin Part 2: The Night of Ashes |
-| Wed 23 Dec / Fri 25 Dec | Shorts from Part 2 |
-| Sun 27 Dec | Origin Part 3: Raktaasur |
-| Wed 30 Dec / Fri 1 Jan | Shorts from Part 3 |
-| Sun 3 Jan | Episode 4: Family Day, then one episode every Sunday |
+| Wed 9 Dec | Episode 3: RAKTAASUR |
+| Fri 11 Dec / Sun 13 Dec | Shorts from Episode 3 (short_wed.mp4 first, then short_fri.mp4) |
+| Wed 16 Dec | Origin Part 1: The Commander and the Princess (his name revealed) |
+| Fri 18 Dec / Sun 20 Dec | Shorts from Part 1 |
+| Wed 23 Dec | Origin Part 2: The Night of Ashes |
+| Fri 25 Dec / Sun 27 Dec | Shorts from Part 2 |
+| Wed 30 Dec | Origin Part 3: Raktaasur |
+| Fri 1 Jan / Sun 3 Jan | Shorts from Part 3 |
+| Wed 6 Jan | Episode 4: Family Day, then one episode every Wednesday |
 
 Clips deadline: send the Gemini shots by **Thursday** each week, so Mitra has Friday and Saturday to edit, score and make the thumbnail and Shorts.

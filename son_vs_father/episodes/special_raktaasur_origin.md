@@ -126,7 +126,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Two armies crash together on a dusty plain. Devansh leaps down from his white horse into a group of invaders in black iron armour with iron face masks. In slow motion he spins gracefully through three of them; their swords clash against his in bright sparks and fly out of their hands into the air. Dust swirls. Camera: fast tracking beside him, then slow motion. Camera: Fast tracking shot beside him, then slow motion.
+Two armies crash together on a dusty plain. Devansh leaps down from his white horse into a group of invaders in black iron armour with iron face masks. In slow motion he spins gracefully through three of them; their swords clash against his in bright sparks and fly out of their hands into the air. Dust swirls. Camera: Fast tracking shot beside him, then slow motion.
 No dialogue. Nobody speaks.
 Audio: Clashing steel, shouts, a deep whoosh in the slow motion.
 No background music.
@@ -187,7 +187,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Devansh plants a tall saffron flag on top of a hill. Behind him the whole army raises their swords and cheers; far away the defeated enemy rides off into the distance. The sun rises behind the flag. Camera: cranes up from behind him. Camera: Crane up behind him to the sunrise.
+Devansh plants a tall saffron flag on top of a hill. Behind him the whole army raises their swords and cheers; far away the defeated enemy rides off into the distance. The sun rises behind the flag. Camera: Crane up behind him to the sunrise.
 No dialogue. Nobody speaks.
 Audio: The army cheering, the flag snapping in the wind.
 No background music.
@@ -207,7 +207,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Devansh rides a white horse through a towering carved gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; crowds on both sides cheer and wave saffron cloth. Golden afternoon light. Camera: tracking beside the horse. Camera: Tracking with the horse through the gopuram.
+Devansh rides a white horse through a towering carved gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; crowds on both sides cheer and wave saffron cloth. Golden afternoon light. Camera: Tracking with the horse through the gopuram.
 No dialogue. Nobody speaks.
 Audio: Cheering, conch shells, temple bells.
 No background music.
@@ -293,7 +293,7 @@ Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tal
 King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Medium shot in the throne hall: King Suryavardhan's smile suddenly freezes, he presses a hand to his heart, staggers and slowly sinks down onto the throne steps. Tara runs to him with a cry and kneels, holding him; Devansh rushes up the steps behind her. The court stands frozen. Camera: handheld, sudden. Camera: Handheld, sudden.
+Medium shot in the throne hall: King Suryavardhan's smile suddenly freezes, he presses a hand to his heart, staggers and slowly sinks down onto the throne steps. Tara runs to him with a cry and kneels, holding him; Devansh rushes up the steps behind her. The court stands frozen. Camera: Handheld, sudden.
 No dialogue. Nobody speaks.
 Audio: The applause cuts off; a gasp; Tara's cry Appa!
 No background music.
@@ -462,7 +462,7 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Golden evening at the small home. Devansh and Tara sit together on a wooden swing under a neem tree. Tara rests her head on his shoulder. He gently tucks a white jasmine flower into her hair; she laughs and playfully pushes his arm, and the swing sways. Warm, simple, happy. Camera: slow dolly around the swing. Camera: Slow dolly around the swing.
+Golden evening at the small home. Devansh and Tara sit together on a wooden swing under a neem tree. Tara rests her head on his shoulder. He gently tucks a white jasmine flower into her hair; she laughs and playfully pushes his arm, and the swing sways. Warm, simple, happy. Camera: Slow dolly around the swing.
 No dialogue. Nobody speaks.
 Audio: The swing creaking, birds, her soft laugh.
 No background music.

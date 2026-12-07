@@ -20,7 +20,7 @@ In her last moments, Tara hummed her lullaby and poured all her magic into what 
 ## Character images (make these first in Gemini, attach them to every shot they appear in)
 **Devansh (commander):**
 ```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 ```
 **Devansh (changed):**
 ```
@@ -28,7 +28,7 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 ```
 **Tara:**
 ```
-Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 ```
 **King Dhurjaya:**
 ```
@@ -87,7 +87,7 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
 Queen Mayavati: a radiant Indian queen, about 45, the greatest and kindest witch of her age, long silver-streaked black hair with tiny silver stars, a silver crescent mark on her forehead, deep blue and silver royal saree; soft blue light and glowing petals swirl from her palms.
 Night. The good King Suryavardhan and Queen Mayavati stand side by side on a white marble palace balcony, smiling. The queen lifts both palms and hundreds of glowing blue lanterns float up into the sky over the happy city. People in the streets below cheer and wave. The camera slowly cranes up. Camera: Slow crane up from the royal balcony over the city.
@@ -108,9 +108,9 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 The white marble throne hall, everyone dressed in plain mourning white, heads bowed. A simple gold crown rests on a white silk cushion. Dhurjaya, in white robes with many gold rings, slowly lifts the crown and places it on his own head, a thin cold smile on his face. In the background Tara stands alone in a white saree, tears in her eyes. Camera: Slow push-in on the crown.
 No dialogue. Nobody speaks.
 Audio: Silence, a single temple bell.
@@ -129,7 +129,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd. Camera: Low angle on the new king at the iron pillar.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -150,8 +150,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 In a sunny dusty training ground beside the palace, Devansh faces five soldiers holding wooden staffs. He moves fast and graceful like water and in three quick moves all five staffs fly out of their hands. Then he laughs warmly, reaches down and pulls the last soldier up by the hand. The soldiers cheer and raise their fists. The camera circles around him. Camera: Circling camera in the training ground.
 No dialogue. Nobody speaks.
 Audio: Wood clacking, the crowd shouting Commander! Commander!
@@ -170,7 +170,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Medium close shot of King Dhurjaya on a white marble palace balcony, looking down at a cheering crowd below. His gold-ringed fingers slowly tighten on the marble railing. His thin smile does not reach his cold eyes. Camera: Low angle on the palace balcony.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -191,8 +191,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Tracking shot walking backwards in front of Tara, dressed in a plain faded blue cotton saree with no jewellery, as she walks calmly through the busy market carrying a brass water pot on her hip. Every man turns to stare at her beauty, then quickly looks away, afraid. A merchant drops his weighing scale. Two men step back out of her path. She keeps walking, calm and graceful. Camera: Camera walks backwards in front of her.
 No dialogue. Nobody speaks.
 Audio: The market goes quiet around her; whispers.
@@ -211,8 +211,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
 The old flower woman sits crying softly over a basket of wilted marigolds. Tara kneels in front of her and lifts her right hand; soft blue light begins to glow in her palm. She glances at the black iron pillar behind her, and slowly closes her fist; the blue light fades away. Instead, she takes the fresh white jasmine flowers from her own hair and gently places them in the old woman's basket. The old woman smiles through her tears. Camera: Slow push-in.
 No dialogue. Nobody speaks.
@@ -232,9 +232,9 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket. Camera: Close on Devansh, then she turns.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Devansh, gentle, amazed: "You stopped yourself. Why?"
@@ -254,8 +254,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently. Camera: Close on Tara.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Tara, softly, with a small smile: "Because a promise is stronger than magic."
@@ -276,8 +276,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the stone steps of a riverside ghat at night under a bright full moon, the moon reflected in the calm river, small oil lamps on the steps.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Close-up of Devansh's hands tying a thin red thread around Tara's wrist with three careful knots, then the camera rises to his face as he looks into her eyes, the moon and the oil lamps glowing behind them. Camera: Close on their hands, then up to his face.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Devansh, a whisper: "My promise. I will always come back to you."
@@ -298,7 +298,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the stone steps of a riverside ghat at night under a bright full moon, the moon reflected in the calm river, small oil lamps on the steps.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Close-up of Tara on the moonlit ghat, looking at the red thread on her wrist and then up at Devansh, tears shining in her silver-grey eyes while she laughs softly. Camera: Close on Tara.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Tara, laughing through tears: "Then I will always wait."
@@ -319,8 +319,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 A joyful village wedding in the courtyard. Marigold petals rain down as Devansh, in a cream silk wedding kurta, and Tara, in a red and gold bridal saree, exchange flower garlands. Villagers clap and throw petals. The camera rises above the crowd; at the back, a royal messenger silently places a cold golden box on a table and walks away without smiling. Camera: Crane shot rising above the courtyard.
 No dialogue. Nobody speaks.
 Audio: Drums, nadaswaram, laughter, clapping.
@@ -359,8 +359,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Devansh walks in through the courtyard gate in his armour, drops to one knee and opens his arms wide. Two small figures in simple cotton clothes, seen only from behind and out of focus, run into his arms. He lifts them both and spins around laughing. Tara watches from the doorway, smiling with love. Faces of the two small figures are never shown. Camera: From behind two running figures (faces never shown).
 No dialogue. Nobody speaks.
 Audio: Two happy voices: Appa!
@@ -372,8 +372,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Devansh walks in through the courtyard gate in his armour, drops to one knee and opens his arms wide, laughing. Two painted wooden toy horses roll toward him across the courtyard and the wooden swing sways as if someone just jumped off it. Tara watches from the doorway, smiling with love. Camera: From behind two running figures (faces never shown).
 No dialogue. Nobody speaks.
 Audio: Two happy voices: Appa!
@@ -393,7 +393,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Night inside the small home, lit by one oil lamp. Tara sits beside the lamp, softly humming a gentle tune with her eyes half closed. Behind her, in soft shadow, three shapes sleep peacefully under one blanket. She looks back at them and smiles. Camera: Static, lamp-lit.
 No dialogue. Nobody speaks.
 Audio: Tara humming, crickets.
@@ -412,7 +412,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen. Camera: Slow push-in on the king.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -434,7 +434,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Low angle from the village looking up: the evening sky far away splits open. On the left, a golden army of glowing armoured gods appears in the clouds; on the right, a storm of horned shadow demons pours out of black smoke. Thunder. Villagers run inside their houses. Tara stands at her door and grips the red thread on her wrist, worried. Camera: Low angle from the village, looking up.
 No dialogue. Nobody speaks.
 Audio: A giant war horn, thunder.
@@ -496,9 +496,9 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Close-up of King Dhurjaya on his golden throne smiling falsely down at Devansh, who kneels below with his head bowed. Camera: Close on the king, Devansh kneeling below.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 King Dhurjaya, warm, false: "Only you can guard the eastern border, Commander."
@@ -519,8 +519,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Close two-shot at the door of the home at dusk: Devansh in armour touches the red thread on Tara's wrist; she holds his face in both hands and looks into his eyes. An oil lamp flickers beside the door. Camera: Close two-shot at the door.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Tara, soft, a little afraid: "Come back before the lamp goes out."
@@ -542,7 +542,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
 Vajraketu: an arrogant storm god, towering and glowing, golden armour with lightning patterns, long white-gold hair floating in the air, eyes crackling with blue-white lightning, a golden lightning spear, a proud cold face.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 A small shadow imp with horns and glowing yellow eyes flees down the village street. Vajraketu flies after it, laughing, and hurls his golden lightning spear. The imp dodges and the lightning strikes the ground right in front of Devansh and Tara's home with a blinding flash; golden sparks crackle over the stones. Villagers hide behind doors. Tara is not hurt; she stares from the doorway in shock. Camera: Fast tracking shot down the village street.
 No dialogue. Nobody speaks.
 Audio: Lightning crack, screams.
@@ -601,7 +601,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Low angle close-up of King Dhurjaya on the palace steps holding up a golden god's helmet, shouting to a crowd, pointing his ringed finger down at someone below. Camera: Low angle on the king on the palace steps.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -622,7 +622,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
 Slow pan across an angry crowd in the main square at dusk, raising torches and shouting. Several soldiers and fat ministers in rich robes laugh cruelly. At the end of the pan, the old flower woman stands still among them, crying and shaking her head. Camera: Slow pan across faces.
 No dialogue. Nobody speaks.
@@ -642,8 +642,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Close-up of Tara standing in the square, wrists locked in dull grey iron chains, hair loose in the wind, torchlight on her face. She lifts her head, calm and dignified, one tear on her cheek, looking up at the king. Camera: Close on Tara.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Tara, quiet, unbroken: "I broke no promise."
@@ -702,7 +702,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Close-up of Tara's face inside a dim smoky room lit by an orange glow from outside the walls. She kneels with her eyes closed, holding two small shapes wrapped in the folds of her blue saree against her chest, only her face visible, humming softly, tears falling. A soft silver-blue light rises from her heart and slowly sinks down into the floor like glowing dust. Camera: Close on Tara's face only.
 No dialogue. Nobody speaks.
 Audio: Her humming. The fire is muffled, far away.
@@ -722,7 +722,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Dawn, grey smoke in the air. Devansh rides toward his home smiling, then sees the smoke and his face falls. He jumps off the horse and runs. He stops at the collapsed black frame of the house. On the ground lies a mound of softly glowing silver ash with a red thread lying on top, beside two blackened wooden toy horses. He falls to his knees, mouth open, no sound. Camera: Handheld, following him.
 No dialogue. Nobody speaks.
 Audio: Hooves, then only a high ringing.
@@ -743,7 +743,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Close-up of King Dhurjaya on a white horse looking down coldly. Below him, soldiers tear the blue sash from the shoulder of Devansh, who kneels motionless in the ash, and throw a silver badge into the mud. Camera: The king on horseback, Devansh below.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 King Dhurjaya, cold, satisfied: "You are no longer my commander."
@@ -765,7 +765,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
 The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Close-up of the old flower woman kneeling in grey ash beside Devansh, holding his hand, whispering urgently with tears in her eyes. Camera: Close on the old woman kneeling beside him.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 The Old Flower Woman, whispering, shaking: "It was not her magic. It was a god's lightning... and the king knew."
@@ -786,7 +786,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard with a tulsi plant, a wooden swing, white rangoli at the door.
-Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Close-up of Devansh's trembling hand touching a mound of softly glowing silver ash. The ash rises and rushes into his hand; glowing silver and red light climbs up his arms like veins. The camera rises to his face: his warm brown eyes slowly turn golden and begin to glow. The ground cracks around him and a dark red aura bursts upward. Camera: From his hand up to his eyes.
 No dialogue. Nobody speaks.
 Audio: A deep rumble, a heartbeat, then a roar of wind.
@@ -849,7 +849,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Wide shot from behind Devansh as he walks calmly up the road toward the white palace. Under each step the green grass turns black. At the palace gates a thousand soldiers in armour raise their spears and shields. He does not slow down. Camera: Behind him, toward the palace.
 No dialogue. Nobody speaks.
@@ -869,7 +869,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Royal magicians in purple robes on the palace walls fire bright beams of orange and blue energy at Devansh. He calmly raises one open palm; the beams bend in the air and flow into his hand like water. He closes his fist and the glow in the magicians' hands goes dark. They step back, terrified. Camera: Slow push-in.
 No dialogue. Nobody speaks.
@@ -889,7 +889,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Overhead shot: thousands of soldiers charge at Devansh from every side. As they reach him, glowing streams of light flow out of them and into his body; they fall to their knees and fade into drifting grey dust that blows away. He keeps walking forward without stopping. Camera: Overhead, then ground level.
 No dialogue. Nobody speaks.
@@ -909,7 +909,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Close-up of King Dhurjaya kneeling at a golden temple altar in his palace, sweating and shaking, his crown on the floor, screaming up at the ceiling with his hands joined. Camera: Close on the king kneeling at a golden altar.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -1014,7 +1014,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Low close-up of King Dhurjaya crawling backwards across the marble throne hall floor, sobbing and begging with his hands raised. In the background, Devansh walks slowly toward him, glowing golden eyes. Camera: Low, on the floor of the throne hall.
@@ -1036,7 +1036,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.
+Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Close-up of Devansh looking down, calm, golden eyes glowing. He slowly opens his hand toward the floor. Then a close shot of the floor: a heavy gold crown falls onto empty maroon robes in a swirl of grey dust and rolls across the white marble. Camera: Close on Devansh, then the crown.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -1057,7 +1057,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
 Aerial shot at dusk: a huge swirling red storm sweeps over the whole kingdom of Rudrapura. In the streets far below, the dark silhouettes of villagers are wrapped in red mist and vanish from sight. Inside the red mist there is a very faint soft blue shimmer. Ominous and silent. Camera: Aerial over the whole kingdom.
 No dialogue. Nobody speaks.
 Audio: Wind like a scream, then nothing.

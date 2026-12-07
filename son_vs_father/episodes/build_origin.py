@@ -14,13 +14,13 @@ BANNED = r"\b(kill\w*|blood\w*|death|dead|die[sd]?|dying|murder\w*|wound\w*|gore
 
 # ---------------------------------------------------------------- characters (descriptions pasted into prompts)
 C = {
-    "DEV": "Devansh: very handsome Indian warrior commander, age 28, the same face as the future demon king but warm and kind, "
+    "DEV": "Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, "
            "warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour "
            "over a white kurta, a deep blue commander's sash across his chest.",
     "DEVR": "Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, "
             "cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his "
             "right wrist, a dark red and silver aura rising around him like smoke.",
-    "TARA": "Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver "
+    "TARA": "Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver "
             "stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, "
             "silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.",
     "KING": "King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, "
@@ -39,14 +39,14 @@ C = {
             "kind sad eyes.",
 }
 P = {
-    "CITY": "Place: the ancient Indian kingdom of Rudrapura long ago: a white stone palace with golden domes on a hill, a busy market of "
+    "CITY": "Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of "
             "mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with "
             "the symbol of an open glowing hand crossed out (magic is forbidden here).",
     "GHAT": "Place: the stone steps of a riverside ghat at night under a bright full moon, the moon reflected in the calm river, small "
             "oil lamps on the steps.",
     "HOME": "Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard "
             "with a tulsi plant, a wooden swing, white rangoli at the door.",
-    "HALL": "Place: King Dhurjaya's white marble throne hall, golden pillars, maroon curtains, a golden throne, sunlight through tall windows.",
+    "HALL": "Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.",
     "FIELD": "Place: the sacred battleground far outside Rudrapura: an endless plain of cracked grey earth between two mountains, "
              "the only place where gods and demons are allowed to use their powers.",
     "SKY": "Place: the night sky above the ruins of Rudrapura, an enormous crimson moon rising for the first time, stars beginning to move.",

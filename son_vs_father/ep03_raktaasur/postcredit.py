@@ -11,7 +11,7 @@ ORIGIN = os.path.join(HERE, "..", "origin")
 BASE = os.path.join(TMP, "v3_full.mp4")
 OUT = os.path.join(HERE, "the_hidden_prince_ep03_raktaasur.mp4")
 CUT = 175.5                                  # just before the old end card dissolves in
-GAP = 0.8                                    # black between the family and the teaser
+GAP = 2.0                                    # silence and black between the family and the teaser
 TEASER = os.path.join(ORIGIN, "origin_teaser.mp4")   # origin/edit_teaser.py: love -> silence -> glitch -> Raktaasur
 TEASER_GAIN = -3.4                           # dB, the teaser is mixed louder than the episode
 

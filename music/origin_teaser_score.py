@@ -1,8 +1,9 @@
-"""Origin teaser score (~20.5 s): pure love -> silence -> the Raktaasur doom (original, real sampled instruments).
+"""Origin teaser score (~25.3 s): title card -> pure love -> silence -> the Raktaasur doom (original, real instruments).
+ the first PRE = 4.8 s are the opening title card: silence and one soft temple bell. Times below are after the card.
  0.0 - 9.6   'Devansh & Tara' - pure love in D major: piano, strings, bansuri-like flute, soft voice, harp
  9.6 - 10.5  silence
 10.5 - 15.96 the ashes: heartbeat, low drone, rising strings, the ash burst braam (at 13.25) - glitched later by the editor
-15.96 - 20.5 RAKTAASUR: clean - choir, brass, timpani, taiko, his low brass motif
+15.96 - 20.5 RAKTAASUR: clean - choir, brass, timpani, taiko, his low brass motif; 18.1 the title lands
 Usage: python origin_teaser_score.py -> origin_teaser_score.wav (dry, clean; the editor adds the glitch)
 """
 import os
@@ -13,9 +14,11 @@ import mido
 HERE = os.path.dirname(os.path.abspath(__file__))
 SF2 = "/usr/share/sounds/sf2/FluidR3_GM.sf2"
 TPS = 960
+PRE = 4.8
 B0, REVEAL, BURST, DUR = 10.5, 15.96, 13.25, 20.5
+TITLE = B0 + 7.6
 PROG = {"piano": 0, "strings": 49, "flute": 73, "voice": 53, "harp": 46, "cello": 42, "pad": 89, "lowstr": 48,
-        "brass": 61, "trombone": 57, "choir": 52, "timp": 47, "taiko": 116, "hit": 55, "contra": 43}
+        "brass": 61, "bell": 14, "trombone": 57, "choir": 52, "timp": 47, "taiko": 116, "hit": 55}
 ev = {}
 chans = {}
 for k in PROG:                                   # channel 9 is the drum kit
@@ -25,6 +28,7 @@ DRUM = 9
 
 def note(inst, t, n, d, v):
     c = DRUM if inst == "drum" else chans[inst]
+    t += PRE
     ev.setdefault(c, []).append((int(t * TPS), "note_on", n, v))
     ev[c].append((int((t + d) * TPS), "note_off", n, 0))
 
@@ -74,7 +78,7 @@ note("hit", REVEAL, 50, 1.0, 127)
 for n in [38, 41, 45, 50]:
     note("choir", REVEAL, n + 12, DUR - REVEAL, 100)
     note("lowstr", REVEAL, n - 12, DUR - REVEAL, 100)
-note("contra", REVEAL, 26, DUR - REVEAL, 110)
+note("lowstr", REVEAL, 26, DUR - REVEAL, 110)
 for t in [REVEAL, REVEAL + 1.2, REVEAL + 2.4, REVEAL + 3.0, REVEAL + 3.6]:
     note("taiko", t, 38, 0.6, 120)
     note("timp", t, 38, 0.8, 115)
@@ -82,6 +86,11 @@ MOTIF = [(0.0, 38, 0.9), (0.9, 41, 0.3), (1.2, 40, 0.3), (1.5, 38, 0.9), (2.4, 4
 for t, n, d in MOTIF:                                               # his motif, low brass in octaves
     note("trombone", REVEAL + t, n, d, 118)
     note("brass", REVEAL + t, n + 12, d, 110)
+
+note("bell", -4.3, 62, 4.0, 58)                                     # the title card: one soft temple bell
+note("hit", TITLE, 38, 1.0, 120)                                    # "THE BIRTH OF RAKTAASUR" lands
+note("timp", TITLE, 26, 1.6, 127)
+note("drum", TITLE, 49, 1.5, 110)
 
 mid = mido.MidiFile(ticks_per_beat=TPS)
 tr0 = mido.MidiTrack()
@@ -106,7 +115,8 @@ subprocess.run(["fluidsynth", "-ni", "-g", "0.7", "-r", "48000", "-F", raw, SF2,
 wav = os.path.join(HERE, "origin_teaser_score.wav")
 # love fades out before the silence; the silence is cut to true zero; the doom part is louder
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af",
-                f"atrim=0:{DUR},volume='if(lt(t,{B0}),if(gt(t,8.8),max(0,(9.6-t)/0.8),1)*0.8,1.0)':eval=frame,"
-                f"afade=t=out:st={DUR - 0.8}:d=0.8", wav], check=True)
+                f"atrim=0:{PRE + DUR},volume='if(lt(t,{PRE}),0.8,if(lt(t,{PRE + B0}),"
+                f"if(gt(t,{PRE + 8.8}),max(0,({PRE + 9.6}-t)/0.8),1)*0.8,1.0))':eval=frame,"
+                f"afade=t=out:st={PRE + DUR - 0.8}:d=0.8", wav], check=True)
 os.remove(raw)
 print("wrote origin_teaser_score.wav")

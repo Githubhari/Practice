@@ -20,13 +20,16 @@ C = {
     "DEVR": "Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, "
             "cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his "
             "right wrist, a dark red and silver aura rising around him like smoke.",
-    "TARA": "Tara: breathtakingly beautiful Indian woman, age 26, the most powerful magician alive, long wavy black hair with tiny silver "
+    "TARA": "Tara: breathtakingly beautiful Indian princess, age 26, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver "
             "stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, "
             "silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.",
     "KING": "King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, "
             "maroon and gold royal robes, a thin cruel smile.",
     "VAJ": "Vajraketu: an arrogant storm god, towering and glowing, golden armour with lightning patterns, long white-gold hair floating "
            "in the air, eyes crackling with blue-white lightning, a golden lightning spear, a proud cold face.",
+    "GOOD": "King Suryavardhan: a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.",
+    "QUEEN": "Queen Mayavati: a radiant Indian queen, about 45, the greatest and kindest witch of her age, long silver-streaked black hair with tiny silver stars, "
+             "a silver crescent mark on her forehead, deep blue and silver royal saree; soft blue light and glowing petals swirl from her palms.",
     "AMMA": "The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, "
             "a basket of orange marigolds.",
     "GURU": "Maharshi Vishwa: wise old Indian sage, age 75, white hair in a topknot with a wooden hairpin, long white beard, three white "
@@ -53,11 +56,20 @@ P = {
 # ---------------------------------------------------------------- shots
 # (title, type, camera, action_md, dialogue (speaker, line, delivery) or None, sound, music, attach, chars, place, prompt_action)
 PARTS = [
- ("PART 1: THE COMMANDER AND THE MAGICIAN", "Love, a wedding, two little ones, and a king who wants everything Devansh has.", [
-  ("The forbidden kingdom", "ESTABLISHING, action", "Slow aerial glide over the city to the iron pillar.",
-   "0–5 s: Sunrise over Rudrapura: golden domes, the river, the market waking up. 5–8 s: The camera lands on the black iron pillar in the square. The carved crossed-out glowing hand: **magic is forbidden here.**",
-   None, "Temple bells, river, birds.", "A single bansuri note, then soft strings.", "none", [], "CITY",
-   "Slow sweeping aerial shot at sunrise over the golden domes, the river and the market waking up, then the camera glides down and stops on the tall black iron pillar in the main square with its carved crossed-out glowing hand. Peaceful but strict."),
+ ("PART 1: THE COMMANDER AND THE PRINCESS", "A good king's daughter, a cruel uncle on the throne, and a commander who loves her without fear.", [
+  ("The golden days", "ESTABLISHING, action", "Slow crane up from the royal balcony over the city.",
+   "Long ago. 0–4 s: The good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, stand on the palace balcony. 4–8 s: The queen lifts her palms: hundreds of glowing blue lanterns float up over Rudrapura. The people below cheer.",
+   None, "Cheering, temple bells, a soft magical shimmer.", "Warm bansuri and strings: the golden age.", "King Suryavardhan, Queen Mayavati", ["GOOD", "QUEEN"], "CITY",
+   "Night. The good King Suryavardhan and Queen Mayavati stand side by side on a white marble palace balcony, smiling. The queen lifts both palms and hundreds of glowing blue lanterns float up into the sky over the happy city. People in the streets below cheer and wave. The camera slowly cranes up."),
+  ("The crown changes hands", "MEDIUM, action", "Slow push-in on the crown.",
+   "Years later. 0–4 s: The court in mourning white. The good king's simple gold crown rests on a white silk cushion. 4–8 s: **DHURJAYA**, the king's younger brother, lifts it with ringed fingers and places it on his own head. A thin smile. In the back, **TARA** stands alone in white, tears in her eyes.",
+   None, "Silence, a single temple bell.", "One low cello note.", "King Dhurjaya, Tara", ["KING", "TARA"], "HALL",
+   "The white marble throne hall, everyone dressed in plain mourning white, heads bowed. A simple gold crown rests on a white silk cushion. Dhurjaya, in white robes with many gold rings, slowly lifts the crown and places it on his own head, a thin cold smile on his face. In the background Tara stands alone in a white saree, tears in her eyes."),
+  ("The first decree", "WIDE, dialogue", "Low angle on the new king at the iron pillar.",
+   "0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:",
+   ("KING DHURJAYA", "From today... magic is forbidden in Rudrapura.", "loud, looking straight at Tara"),
+   "Hammers on iron, the crowd murmuring.", "Low drums.", "King Dhurjaya", ["KING"], "CITY",
+   "Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd."),
   ("The commander", "WIDE, action", "Circling camera in the training ground.",
    "0–5 s: **DEVANSH** faces five soldiers with wooden staffs. He moves like water: three moves, and all five staffs fly out of their hands. 5–8 s: He laughs, reaches down and **pulls the last soldier up by the hand**. The soldiers cheer and raise their fists.",
    None, "Wood clacking, the crowd shouting \"Commander! Commander!\"", "Taiko drums, heroic.", "Devansh", ["DEV"], "CITY",
@@ -68,9 +80,9 @@ PARTS = [
    "The crowd cheering far below.", "The strings drop to one low note.", "King Dhurjaya", ["KING"], "CITY",
    "Medium close shot of King Dhurjaya on a white marble palace balcony, looking down at a cheering crowd below. His gold-ringed fingers slowly tighten on the marble railing. His thin smile does not reach his cold eyes."),
   ("Every eye on her", "TRACKING, action", "Camera walks backwards in front of her.",
-   "0–8 s: **TARA** walks through the market with a brass water pot on her hip. Every man turns to look at her beauty... and then quickly **looks away in fear**. A merchant drops his scale. Two men step back from her path. She walks on, calm, used to it.",
+   "0–8 s: The princess, now treated like a servant by her uncle: no jewels, a plain faded saree. **TARA** walks through the market with a brass water pot on her hip. Every man turns to look at her beauty... and then quickly **looks away in fear**. A merchant drops his scale. Two men step back from her path. She walks on, calm, used to it.",
    None, "The market goes quiet around her; whispers.", "A soft bell chime.", "Tara", ["TARA"], "CITY",
-   "Tracking shot walking backwards in front of Tara as she walks calmly through the busy market carrying a brass water pot on her hip. Every man turns to stare at her beauty, then quickly looks away, afraid. A merchant drops his weighing scale. Two men step back out of her path. She keeps walking, calm and graceful."),
+   "Tracking shot walking backwards in front of Tara, dressed in a plain faded blue cotton saree with no jewellery, as she walks calmly through the busy market carrying a brass water pot on her hip. Every man turns to stare at her beauty, then quickly looks away, afraid. A merchant drops his weighing scale. Two men step back out of her path. She keeps walking, calm and graceful."),
   ("The promise to the law", "MEDIUM, action", "Slow push-in.",
    "0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.",
    None, "A soft magical hum that stops suddenly.", "Strings, tender.", "Tara, the old flower woman", ["TARA", "AMMA"], "CITY",
@@ -112,9 +124,9 @@ PARTS = [
    "Night. 0–8 s: Tara sits by the oil lamp, softly humming. Behind her, three shapes sleep under one blanket: Devansh and the twins. She looks at them and smiles. **This hum is the same tune as the music box and Nila's lullaby.**",
    None, "Tara humming, crickets.", "Her humming is the music.", "Tara", ["TARA"], "HOME",
    "Night inside the small home, lit by one oil lamp. Tara sits beside the lamp, softly humming a gentle tune with her eyes half closed. Behind her, in soft shadow, three shapes sleep peacefully under one blanket. She looks back at them and smiles."),
-  ("A king should have both", "CLOSE-UP, dialogue", "Slow push-in on the king.",
-   "0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. 3–8 s: To his minister:",
-   ("KING DHURJAYA", "His strength... his wife... a king should have both.", "slow, poisonous"),
+  ("Together they could take my throne", "CLOSE-UP, dialogue", "Slow push-in on the king.",
+   "0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:",
+   ("KING DHURJAYA", "Her mother's magic... his sword... together they could take my throne.", "slow, poisonous"),
    "Silence, a ring tapping on gold.", "A low cello note.", "King Dhurjaya", ["KING"], "HALL",
    "Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen."),
   ("The sky breaks", "WIDE, action", "Low angle from the village, looking up.",
@@ -291,10 +303,12 @@ def main():
            "**Length:** 3 parts, about **2 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.",
            "**Release:** right after Episode 3, one part every 2 days, then Episode 4. Cut 2 teaser Shorts from each part.", "",
            "## The story in one breath",
-           "Long ago, **DEVANSH** was the strongest and kindest commander of the kingdom of **RUDRAPURA**, where magic is forbidden. "
-           "He fell in love with **TARA**, the most powerful magician alive, who had given up her magic to obey the law. Every man wanted her "
-           "and feared her; only Devansh loved her without fear. They married and had twins, **ISHAAN and DIYA**. "
-           "**KING DHURJAYA** was jealous of everything Devansh had: his strength, the people's love and his wife.",
+           "Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** "
+           "in a golden age. After they were gone, the king's younger brother **DHURJAYA** took the crown. His first decree: *magic is forbidden*. "
+           "He feared his niece, **PRINCESS TARA**, who had her mother's magic and the true king's blood, so he took her jewels and her place "
+           "and treated her like a servant in her own palace. She obeyed his law and never used her magic. Every man wanted her and feared her; "
+           "only **DEVANSH**, the strongest and kindest commander of the army, loved her without fear. They married and had twins, "
+           "**ISHAAN and DIYA**. Dhurjaya saw the true king's daughter and the commander the army loved, together, and feared for his throne.",
            "",
            "Then gods and demons went to war on the **sacred battleground**, the only place where powers are allowed. The arrogant storm god "
            "**VAJRAKETU** broke that law: chasing a small imp, he threw his lightning into the village, right at Tara's door. On the battlefield, "
@@ -334,7 +348,7 @@ def main():
             "- Dialogue shots are close-ups of ONE speaker with ONE line. If lips are off, regenerate only that shot.",
             "- **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. "
             "(Every prompt below was checked automatically.)",
-            "- If Part 1 shot 12 (the twins running to Appa) is blocked, use the backup prompt under it.",
+            "- If Part 1 shot 14 (the twins running to Appa) is blocked, use the backup prompt under it.",
             "- Save as `o1_01.mp4 … o1_15.mp4`, `o2_01 … o2_16`, `o3_01 … o3_16`.", ""]
     bad = []
     for pi, (ptitle, logline, shots) in enumerate(PARTS, 1):
@@ -352,12 +366,12 @@ def main():
             out += [p, "```", ""]
             for w in re.findall(BANNED, p, re.I):
                 bad.append((pi, si, w if isinstance(w, str) else w[0]))
-            if pi == 1 and si == 12:
+            if pi == 1 and s[0] == "Appa is home":
                 backup = prompt(s[:10] + ("Devansh walks in through the courtyard gate in his armour, drops to one knee and opens his arms wide, "
                                           "laughing. Two painted wooden toy horses roll toward him across the courtyard and the wooden swing "
                                           "sways as if someone just jumped off it. Tara watches from the doorway, smiling with love.",))
                 out += ["**Backup prompt (if the one above is blocked):**", "```", backup, "```", ""]
-                bad += [(1, 12, w) for w in re.findall(BANNED, backup, re.I)]
+                bad += [(1, si, w) for w in re.findall(BANNED, backup, re.I)]
     out += ["---", "", "## Ending of each part (Mitra adds in the edit)",
             "- **Part 1** ends on the war horn: text *\"PART 2: THE NIGHT OF ASHES\"*.",
             "- **Part 2** ends on his golden eyes opening: text *\"PART 3: RAKTAASUR\"*.",

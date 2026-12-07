@@ -26,38 +26,36 @@ WARM = "eq=contrast=1.04:saturation=1.10,colorbalance=rs=0.03:gs=0.01:bs=-0.03"
 # (clip, start, end, speed, crop "w:h:x:y" or None, grade, transition-in seconds, score cue key, cue offset in source s)
 SHOTS = [
     # ---- cold open (hook)
-    ("in07", 31.15, 33.2, 1.0, None, DARK, 0, None, 0),         # the finger stops
     ("in11", 2.25, 4.85, 1.0, None, DARK, 0, None, 0),          # "You had eighteen."
-    ("TITLE", 0, 1.9, 1.0, None, None, 0, None, 0),
+    ("TITLE", 0, 2.2, 1.0, None, None, 0, None, 0),
     # ---- ACT I
-    ("in01", 0.3, 4.9, 1.0, None, DARK, 0.5, "start", 0),       # the demon kingdom
-    ("in01", 10.0, 13.2, 1.0, None, DARK, 0, "gates", 0),       # the gates
-    ("in01", 14.6, 18.2, 1.0, None, DARK, 0, "hall", 0),        # the silent hall
-    ("in01", 25.0, 28.2, 1.0, None, DARK, 0, None, 0),          # the trembling spear
-    ("in01", 30.0, 35.2, 1.0, None, DARK, 0, "king", 0),        # the king, the golden wine
-    ("in03", 0.0, 1.6, 1.0, None, DARK, 0, "drop", 0),          # push in: silence
-    ("in03", 5.4, 7.0, 1.0, None, DARK, 0, None, 0),            # the servant wipes his boot
-    ("in03", 12.2, 14.6, 1.0, None, DARK, 0, "clean", 0.6),     # "Clean it."
-    ("in03", 20.3, 25.6, 1.0, None, DARK, 0, None, 0),          # on the floor; he drinks
+    ("in01", 0.3, 8.2, 1.0, None, DARK, 0.6, "start", 0),       # the demon kingdom (full aerial)
+    ("in01", 10.0, 13.4, 1.0, None, DARK, 0.3, "gates", 0),     # the gates
+    ("in07", 31.1, 35.1, 1.0, None, DARK, 0.3, None, 0),        # his finger taps the armrest
+    ("in01", 14.4, 20.0, 1.0, None, DARK, 0.3, "hall", 0),      # the silent hall
+    ("in01", 24.8, 29.8, 1.0, None, DARK, 0.3, None, 0),        # the trembling spear
+    ("in01", 30.0, 35.9, 1.0, None, DARK, 0.3, "king", 0),      # the king; the servant pours... and spills
+    ("in03", 0.0, 4.6, 1.0, None, DARK, 0.3, "drop", 0),        # silence: he looks down
+    ("in03", 8.4, 14.6, 1.0, None, DARK, 0.4, "clean", 4.6),    # the servant trembles. "Clean it."
+    ("in03", 20.0, 30.0, 1.0, None, DARK, 0.3, None, 0),        # on his knees, cleaning the boots; the king drinks
     # ---- ACT II
-    ("in04", 31.1, 35.9, 1.0, None, DARK, 0, "general", 0),     # the general arrives
-    ("in05", 31.1, 34.4, 1.15, None, DARK, 0, "kneel", 2.1),    # the giant kneels (tightened)
-    ("in06", 31.1, 36.5, 1.0, None, DARK, 0, "line", 0),        # "I could not find the prince."
-    ("in07", 31.1, 33.7, 1.0, None, DARK, 0, "finger", 0),      # the finger stops: silence
-    ("in08", 31.2, 34.0, 1.0, None, DARK, 0, "rise", 0),        # he stands over him
-    ("in09", 33.5, 38.2, 1.0, None, DARK, 0, "remain", 0),      # "Eighteen years... Two months remain."
-    ("in10", 2.9, 7.9, 1.0, None, DARK, 0, "chance", 0),        # "One more chance, my king... I beg you."
-    ("in11", 2.4, 5.8, 1.0, None, DARK, 0, "eighteen", 0),      # "You had eighteen." + held silence
-    ("in12", 1.6, 9.8, 1.0, None, DARK, 0, "light", 2.2),       # one hand: the white light
-    ("in13", 34.4, 37.0, 1.0, None, DARK, 0, "bath_line", 0),   # "Prepare my bath."
-    ("in14", 33.8, 35.9, 1.0, "382:680:169:600", "eq=contrast=1.12:saturation=1.08:brightness=0.05:gamma=1.15", 0, "bow", 0),   # foreheads to the floor (duplicate removed)
-    # ---- ACT III (smooth: dissolves)
-    ("in15", 31.2, 38.9, 1.0, None, DARK, 0.5, "bath", 0),      # the coat; into the water
-    ("in16", 31.3, 37.9, 1.0, None, DARK, 0.7, "scars", 0),     # the scars glow
-    ("in17", 0.5, 3.8, 1.1, None, DARK, 0.5, "thread", 0),      # the old thread (tightened)
-    ("in17", 4.3, 8.0, 1.0, None, DARK, 0, "two", 0),           # "Two months."
-    ("in18", 3.4, 9.8, 1.0, None, DARK, 0.4, None, 0),          # steam fills the frame
-    # ---- ACT IV (warm)
+    ("in04", 31.1, 40.0, 1.0, None, DARK, 0.3, "general", 0),   # the general enters (complete)
+    ("in05", 31.6, 38.4, 1.0, None, DARK, 0.3, "kneel", 1.7),   # the giant kneels
+    ("in06", 31.1, 38.4, 1.0, None, DARK, 0.25, "line", 0),     # "My king... I could not find the prince."
+    ("in07", 35.2, 38.6, 1.0, None, DARK, 0.25, "finger", 0),   # silence: the king's stare
+    ("in08", 31.2, 37.0, 1.0, None, DARK, 0.25, "rise", 0),     # he stands over him
+    ("in09", 33.0, 39.0, 1.0, None, DARK, 0.25, "remain", 0),   # "Eighteen years I gave you. Two months remain."
+    ("in10", 1.8, 8.6, 1.0, None, DARK, 0.25, "chance", 0),     # "One more chance, my king... I beg you."
+    ("in11", 1.8, 6.6, 1.0, None, DARK, 0.25, "eighteen", 0),   # "You had eighteen." + held silence
+    ("in12", 1.0, 10.0, 1.0, None, DARK, 0, "light", 2.8),      # one hand: the white light (hard cut)
+    ("in13", 33.8, 38.0, 1.0, None, DARK, 0.3, "bath_line", 0), # "Prepare my bath."
+    ("in14", 33.4, 36.0, 1.0, "382:680:169:600", "eq=contrast=1.12:saturation=1.08:brightness=0.05:gamma=1.15", 0.3, "bow", 0),
+    # ---- ACT III (slow, smooth)
+    ("in15", 31.2, 41.0, 1.0, None, DARK, 0.6, "bath", 0),      # the coat; into the water
+    ("in16", 31.3, 40.9, 1.0, None, DARK, 0.8, "scars", 0),     # the scars glow (longer)
+    ("in17", 0.0, 9.7, 1.0, None, DARK, 0.7, "thread", 0),      # the thread rises from the water... "Two months."
+    ("in18", 2.0, 9.8, 1.0, None, DARK, 0.5, None, 0),          # steam fills the frame
+    # ---- ACT IV (warm) - unchanged
     ("in19", 0.0, 7.5, 1.0, None, WARM, 0.35, "forge", 0),      # the forge: "Slower!"
     ("in22", 1.6, 8.9, 1.0, None, WARM, 0, None, 0),            # "Make a stronger one, Nanna!"
     ("in22", 10.2, 16.8, 1.0, None, WARM, 0, None, 0),          # the family
@@ -160,12 +158,14 @@ def main():
     total = sum(d for _, d in groups)
     parts_n = len(groups)
     # ---- score on the real cuts
-    cold = starts[3]
+    cold = starts[2]
 
     cues = {}
     for i, s in enumerate(SHOTS):
-        if s[7] and s[7] != "start":
+        if s[7] and s[7] != "start" and s[7] not in cues:
             cues[s[7]] = round(starts[i] + s[8] / s[3] - cold, 2)
+    i17 = next(k for k, s in enumerate(SHOTS) if s[0] == "in17")
+    cues["two"] = round(starts[i17] + 4.6 - cold, 2)
     cues["DUR"] = round(total - cold, 2)
     env = dict(os.environ, EP3_CUES=json.dumps(cues))
     subprocess.run(["python3", "ep03_raktaasur_score.py"], cwd=MUSIC, env=env, check=True)

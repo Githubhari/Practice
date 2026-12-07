@@ -3,7 +3,7 @@ Techniques: a hook in the first second, hard cuts on action, punch-in zooms, whi
 glitch cuts, speed ramps (smooth slow-motion by frame blending), word-by-word captions, stamped titles, vignette and
 grade, sound design (booms, whooshes, risers, glitches, ticks, a silence before the reveal) and a loop ending that
 flows back into the first shot.
-  short_wed.mp4  'HE HAS 60 DAYS'           - the demon king's deadline -> the hidden prince smiling, unaware
+  short_wed.mp4  'HE GAVE HIM 18 YEARS'     - finger tap -> (wipe up) he ends the general -> (slide) the bath, "Two months."
   short_fri.mp4  'THE DEMON KING WAS ONCE IN LOVE' - Raktaasur -> the love -> the ashes -> the birth -> next Wednesday
 Usage: python shorts.py [wed|fri]
 """
@@ -38,32 +38,25 @@ def S(clip, a, b, speed=1.0, z=(1.0, 1.08), c=(0.5, 0.5), grade="dark", tin=None
 
 
 # ------------------------------------------------------------------ the two Shorts
-WED = [
-    S("in11", 2.25, 4.6, z=(1.12, 1.0), tin="punch", caps=[(0.0, 2.35, "HE GAVE HIM 18 YEARS...", "hook"),
-                                                           (0.6, 2.3, "You had eighteen.", "line")],
-      sfx=[(0.0, "boom", 1.0)]),
-    S("in06", 34.5, 36.4, z=(1.0, 1.1), tin="whip", caps=[(0.0, 1.9, "...I could not find the prince.", "line")],
-      sfx=[(0.0, "whoosh", 0.8)]),
-    S("in07", 35.2, 36.3, z=(1.05, 1.18), tin="punch", sfx=[(0.0, "hit", 0.7)]),
-    S("in09", 33.7, 36.2, z=(1.0, 1.06), tin="flash", caps=[(0.15, 2.5, "Eighteen years I gave you.", "line")],
-      sfx=[(0.0, "hit", 0.6)]),
-    S("in09", 36.3, 38.2, z=(1.18, 1.3), tin="punch", shake=4,
-      caps=[(0.0, 1.9, "Two months remain.", "line"), (0.25, 1.9, "2 MONTHS", "big")], sfx=[(0.2, "boom", 1.0)]),
-    S("in10", 3.0, 5.5, z=(1.0, 1.08), tin="whip", caps=[(0.1, 2.5, "One more chance, my king...", "line")],
-      sfx=[(0.0, "whoosh", 0.8)]),
-    S("in12", 2.6, 4.1, z=(1.0, 1.06), tin="punch", sfx=[(1.0, "riser", 0.8)]),
-    S("in12", 4.1, 5.7, speed=0.65, z=(1.05, 1.2), tin="flash", shake=10, gl=0.35, sfx=[(0.0, "boom", 1.2), (0.0, "glitch", 0.6)]),
-    S("in13", 35.0, 36.7, z=(1.0, 1.07), tin="glitch", caps=[(0.0, 1.7, "Prepare my bath.", "line")],
+WED = [   # Nani: finger tap -> the screen is covered from bottom to top: he ends the general -> from the side: the bath,
+          # the scars, the thread, "Two months."
+    S("in07", 31.15, 35.0, speed=0.9, z=(1.0, 1.12), c=(0.5, 0.55), tin="punch",
+      caps=[(0.0, 4.4, "HE GAVE HIM 18 YEARS...", "hook")], sfx=[(0.0, "boom", 0.9), (3.4, "riser", 0.7)]),
+    S("in11", 2.45, 4.6, z=(1.08, 1.2), tin="wipe_up", caps=[(0.3, 2.15, "You had eighteen.", "line")],
+      sfx=[(0.0, "whoosh", 1.0)]),
+    S("in12", 1.0, 4.1, z=(1.0, 1.08), tin="punch", sfx=[(0.0, "hit", 0.6), (1.8, "riser", 0.8)]),
+    S("in12", 4.1, 6.0, speed=0.65, z=(1.05, 1.22), tin="flash", shake=10, gl=0.35,
+      sfx=[(0.0, "boom", 1.3), (0.0, "glitch", 0.6)]),
+    S("in13", 35.0, 36.7, z=(1.0, 1.08), tin="glitch", caps=[(0.0, 1.7, "Prepare my bath.", "line")],
       sfx=[(0.0, "glitch", 0.5)]),
-    S("in17", 1.6, 3.6, speed=0.7, z=(1.0, 1.15), tin="fade", gain=0.7, sfx=[(0.5, "riser", 0.6)]),
-    S("in17", 4.7, 7.9, z=(1.1, 1.32), c=(0.5, 0.42), tin="punch",
-      caps=[(0.3, 3.2, "Two months.", "line")], sfx=[(0.0, "hit", 0.8)]),
-    S(None, 0, 0.45, dur=0.45, caps=[(0.0, 0.45, "", "none")]),                     # a beat of silence
-    S("in22", 4.0, 6.2, speed=0.85, z=(1.0, 1.1), grade="warm", tin="flash",
-      caps=[(0.3, 2.6, "HE DOESN'T KNOW...", "hook")], sfx=[(0.0, "hit", 0.6)]),
-    S("in22", 20.3, 23.6, z=(1.0, 1.15), c=(0.5, 0.5), grade="warm", tin="punch", shake=3,
-      caps=[(0.2, 3.3, "60 DAYS LEFT", "stamp"), (1.4, 3.3, "FULL EPISODE ON THE CHANNEL", "tag")],
-      sfx=[(0.2, "boom", 1.2)]),
+    S("in15", 35.4, 38.4, speed=0.85, z=(1.0, 1.1), tin="slide_left", gain=0.7, sfx=[(0.0, "whoosh", 1.0)]),
+    S("in16", 33.4, 37.4, speed=0.8, z=(1.0, 1.12), tin="fade", gain=0.6,
+      caps=[(0.6, 4.8, "HIS SCARS REMEMBER...", "hook")], sfx=[(0.6, "hit", 0.5)]),
+    S("in17", 1.6, 3.6, speed=0.7, z=(1.0, 1.15), tin="fade", gain=0.7, sfx=[(0.6, "riser", 0.7)]),
+    S("in17", 4.7, 8.9, z=(1.1, 1.32), c=(0.5, 0.42), tin="punch",
+      caps=[(0.3, 2.6, "Two months.", "line"), (2.4, 4.2, "60 DAYS LEFT", "stamp_low"),
+            (2.9, 4.2, "FULL EPISODE ON THE CHANNEL", "tag")],
+      sfx=[(0.0, "hit", 0.8), (2.4, "boom", 1.2)]),
 ]
 FRI = [
     S("gB", 7.0, 8.8, z=(1.1, 1.0), tin="punch", caps=[(0.0, 1.8, "THE MOST FEARED|DEMON KING...", "hook")],
@@ -192,12 +185,12 @@ def draw_caps(img, caps, t, rng):
                     x += d.textlength(w_ + " ", font=font(size))
                     k += 1
                 y += size * 1.1
-        elif kind in ("hook", "stamp", "big", "big_soft", "tag"):
-            base = {"hook": 104, "stamp": 150, "big": 190, "big_soft": 92, "tag": 72}[kind]
-            col = {"hook": WHITE, "stamp": RED, "big": RED, "big_soft": WHITE, "tag": GOLD}[kind]
-            y0 = {"hook": 330, "stamp": 820, "big": 760, "big_soft": 900, "tag": 1430}[kind]
+        elif kind in ("hook", "stamp", "stamp_low", "big", "big_soft", "tag"):
+            base = {"hook": 104, "stamp": 150, "stamp_low": 150, "big": 190, "big_soft": 92, "tag": 72}[kind]
+            col = {"hook": WHITE, "stamp": RED, "stamp_low": RED, "big": RED, "big_soft": WHITE, "tag": GOLD}[kind]
+            y0 = {"hook": 330, "stamp": 820, "stamp_low": 1020, "big": 760, "big_soft": 900, "tag": 1430}[kind]
             pop = 1.0
-            if kind in ("hook", "stamp", "big"):
+            if kind in ("hook", "stamp", "stamp_low", "big"):
                 pop = 1 + 0.6 * (1 - ease(lt / 0.16)) if lt < 0.16 else 1.0
             sw = 10 if kind != "tag" else 6
             lines = wrap(d, txt, base, W - 140)
@@ -205,7 +198,7 @@ def draw_caps(img, caps, t, rng):
                 size = fit(d, ln, base, W - 140) * pop
                 f = font(size)
                 lw = d.textlength(ln, font=f)
-                jx = rng.normal(0, 6) if kind in ("stamp", "big") and lt < 0.3 else 0
+                jx = rng.normal(0, 6) if kind in ("stamp", "stamp_low", "big") and lt < 0.3 else 0
                 yy = y0 + i * base * 1.05 - (size - base) / 2
                 if kind == "hook" and i == len(lines) - 1 and len(lines) > 1:
                     col_i = RED
@@ -343,6 +336,21 @@ def render(name, shots):
                 if s["tin"] == "whip" and lt < 0.2:                   # whip-pan in
                     dx += (1 - ease(lt / 0.2)) * 260
                 img = grade(view(fr, z, s["c"], dx, dy), s["grade"])
+                if s["tin"] in ("wipe_up", "slide_left") and lt < 0.4:   # the new shot covers the screen
+                    p = ease(lt / 0.4)
+                    k = int(3 + 70 * (1 - p)) | 1
+                    if s["tin"] == "wipe_up":
+                        off = int(H * (1 - p))
+                        inc = cv2.blur(img, (1, k))
+                        img = last.copy()
+                        img[:off] = (img[:off] * (0.55 + 0.45 * (1 - p))).astype(np.uint8)
+                        img[off:] = inc[:H - off]
+                    else:
+                        off = int(W * (1 - p))
+                        inc = cv2.blur(img, (k, 1))
+                        img = last.copy()
+                        img[:, :off] = (img[:, :off] * (0.55 + 0.45 * (1 - p))).astype(np.uint8)
+                        img[:, off:] = inc[:, :W - off]
                 if s["tin"] == "whip" and lt < 0.2:
                     k = int(3 + 60 * (1 - lt / 0.2)) | 1
                     img = cv2.blur(img, (k, 1))

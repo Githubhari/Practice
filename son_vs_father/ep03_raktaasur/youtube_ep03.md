@@ -60,11 +60,11 @@ the hidden prince, raktaasur, demon king, animated story, indian fantasy story, 
 # Shorts (30 s, BGM added by Nani)
 In each Short: Studio → the Short → **Related video** → Episode 3. This puts a clickable "watch the full episode" link on the Short and pulls viewers to the main video.
 
-## Short 1 · Wednesday 6:30 PM IST: `short_wed.mp4` (30.3 s)
+## Short 1 · Wednesday 6:30 PM IST: `short_wed.mp4` (29.8 s)
 Title: **He gave him 18 years… now only 60 DAYS LEFT 😨 #shorts**
 Description:
 ```
-The demon king's general failed. Now only 60 days remain… and the hidden prince is still smiling, not knowing anything.
+His general failed for 18 years. One move of his hand… and now only 60 days remain to find the hidden prince.
 Full episode on the channel ▶ The Hidden Prince Ep 3: RAKTAASUR
 #shorts #TheHiddenPrince #Raktaasur #AnimatedStory #DemonKing #FantasyStory
 ```

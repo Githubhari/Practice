@@ -41,7 +41,7 @@ def S(clip, a, b, speed=1.0, z=(1.0, 1.08), c=(0.5, 0.5), grade="dark", tin=None
 WED = [   # Nani: finger tap -> the screen is covered from bottom to top: he ends the general -> from the side: the bath,
           # the scars, the thread, "Two months."
     S("in07", 31.15, 35.0, speed=0.9, z=(1.0, 1.12), c=(0.5, 0.55), tin="punch",
-      caps=[(0.0, 4.4, "HE GAVE HIM 18 YEARS...", "hook")], sfx=[(0.0, "boom", 0.9), (3.4, "riser", 0.7)]),
+      caps=[(0.0, 4.4, "HE GAVE HIM 18 YEARS|TO FIND THE PRINCE.", "hook")], sfx=[(0.0, "boom", 0.9), (3.4, "riser", 0.7)]),
     S("in11", 2.45, 4.6, z=(1.08, 1.2), tin="wipe_up", caps=[(0.3, 2.15, "You had eighteen.", "line")],
       sfx=[(0.0, "whoosh", 1.0)]),
     S("in12", 1.0, 4.1, z=(1.0, 1.08), tin="punch", sfx=[(0.0, "hit", 0.6), (1.8, "riser", 0.8)]),
@@ -51,7 +51,7 @@ WED = [   # Nani: finger tap -> the screen is covered from bottom to top: he end
       sfx=[(0.0, "glitch", 0.5)]),
     S("in15", 35.4, 38.4, speed=0.85, z=(1.0, 1.1), tin="slide_left", gain=0.7, sfx=[(0.0, "whoosh", 1.0)]),
     S("in16", 33.4, 37.4, speed=0.8, z=(1.0, 1.12), tin="fade", gain=0.6,
-      caps=[(0.6, 4.8, "HIS SCARS REMEMBER...", "hook")], sfx=[(0.6, "hit", 0.5)]),
+      caps=[(0.6, 4.8, "HIS SCARS REMEMBER WARS|THE WORLD HAS FORGOTTEN.", "hook")], sfx=[(0.6, "hit", 0.5)]),
     S("in17", 1.6, 3.6, speed=0.7, z=(1.0, 1.15), tin="fade", gain=0.7, sfx=[(0.6, "riser", 0.7)]),
     S("in17", 4.7, 8.9, z=(1.1, 1.32), c=(0.5, 0.42), tin="punch",
       caps=[(0.3, 2.6, "Two months.", "line"), (2.4, 4.2, "60 DAYS LEFT", "stamp_low"),

@@ -45,12 +45,14 @@ Every week: **one video on Wednesday**, then **2 Shorts cut from that video on F
 | Sun 6 Dec | Trailer: RAKTAASUR (Short) |
 | Wed 9 Dec | Episode 3: RAKTAASUR |
 | Fri 11 Dec / Sun 13 Dec | Shorts from Episode 3 (short_wed.mp4 first, then short_fri.mp4) |
-| Wed 16 Dec | Origin Part 1: The Commander and the Princess (his name revealed) |
-| Fri 18 Dec / Sun 20 Dec | Shorts from Part 1 |
-| Wed 23 Dec | Origin Part 2: The Night of Ashes |
-| Fri 25 Dec / Sun 27 Dec | Shorts from Part 2 |
-| Wed 30 Dec | Origin Part 3: Raktaasur |
-| Fri 1 Jan / Sun 3 Jan | Shorts from Part 3 |
-| Wed 6 Jan | Episode 4: Family Day, then one episode every Wednesday |
+| Wed 16 Dec | Origin Part 1A: The Commander and the Princess (his name revealed; the fight, the flower, the water magic) |
+| Fri 18 Dec / Sun 20 Dec | Shorts from Part 1A (the fight; the flower) |
+| Wed 23 Dec | Origin Part 1B: The King's Promise |
+| Fri 25 Dec / Sun 27 Dec | Shorts from Part 1B |
+| Wed 30 Dec | Origin Part 2: The Night of Ashes |
+| Fri 1 Jan / Sun 3 Jan | Shorts from Part 2 |
+| Wed 6 Jan | Origin Part 3: Raktaasur |
+| Fri 8 Jan / Sun 10 Jan | Shorts from Part 3 |
+| Wed 13 Jan | Episode 4: Family Day, then one episode every Wednesday |
 
 Clips deadline: send the Gemini shots by **Thursday** each week, so Mitra has Friday and Saturday to edit, score and make the thumbnail and Shorts.

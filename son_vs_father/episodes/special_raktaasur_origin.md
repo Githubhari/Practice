@@ -1,9 +1,9 @@
 # THE HIDDEN PRINCE: "RAKTAASUR: ORIGIN" (3-part villain backstory)
 
 **Replaces** `special_before_the_darkness.md` (Devansh is now the kingdom's commander, not a healer).
-**Length:** 3 parts, about **2 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.
-**Release:** Part 1 on Wed 16 Dec (his name is revealed), Part 2 on Wed 23 Dec, Part 3 on Wed 30 Dec, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).
-**Part 1 is already partly made:** shot 14 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.
+**Length:** 4 parts (1A, 1B, 2, 3), about **2–2.5 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.
+**Release:** Part 1A on Wed 16 Dec (his name is revealed), Part 1B on Wed 23 Dec, Part 2 on Wed 30 Dec, Part 3 on Wed 6 Jan, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).
+**Part 1A is already partly made:** shot 14 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.
 
 ## The story in one breath
 Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. **PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment the old king's heart gave way; his last words were *"keep her smiling"*. The king's younger brother **DHURJAYA** took the crown. Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first decree: *magic is forbidden*. Tara, who had her mother's magic, obeyed and never used it again. Dhurjaya saw the true king's heir and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.
@@ -62,12 +62,12 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 - Dialogue shots are close-ups of ONE speaker with ONE line. If lips are off, regenerate only that shot.
 - **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. (Every prompt below was checked automatically.)
 - If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.
-- Save as `o1_01.mp4 … o1_30.mp4`, `o2_01 … o2_19`, `o3_01 … o3_16`.
+- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.
 
 ---
 
-# PART 1: THE COMMANDER AND THE PRINCESS
-*A victory, a smile, a king's last promise, and the days of love before the darkness.*
+# PART 1A: THE COMMANDER AND THE PRINCESS
+*Thirty soldiers, one smile, and the first morning of their love.*
 
 | # | Shot | Line |
 |---|---|---|
@@ -85,24 +85,18 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 | 12 | The hero returns | — |
 | 13 | His name | *"Commander Devansh has returned!"* |
 | 14 | Her smile | — |
-| 15 | As I promised | *"As I promised... my Tara's hand is yours."* |
-| 16 | The king falls | — |
-| 17 | Keep her smiling | *"Devansh... keep her smiling. Promise me."* |
-| 18 | I promise | *"I promise."* |
-| 19 | The hand goes still | — |
-| 20 | The crown changes hands | — |
-| 21 | The wedding | — |
-| 22 | The red thread | *"My promise. I will always come back to you."* |
-| 23 | I will always wait | *"Then I will always wait."* |
-| 24 | The swing | — |
-| 25 | The lullaby | — |
-| 26 | The first decree | *"From today... magic is forbidden in Rudrapura."* |
-| 27 | The promise to the law | — |
-| 28 | He saw everything | *"You stopped yourself. Why?"* |
-| 29 | A promise is stronger | *"Because a promise is stronger than magic."* |
-| 30 | Together they could take my throne | *"Her mother's magic... his sword... together they could take my throne."* |
+| 15 | The morning ride | — |
+| 16 | One flower | — |
+| 17 | He climbs | — |
+| 18 | Use an arrow | *"Commander... you could just use an arrow."* |
+| 19 | For you, I climb | *"Arrows are for enemies. For you... I climb."* |
+| 20 | The flower | — |
+| 21 | Behind her ear | — |
+| 22 | When you blush | *"You look even more beautiful when you blush."* |
+| 23 | Water magic | — |
+| 24 | Catch me | — |
 
-## PART 1 · SHOT 1: Alone  (`o1_01.mp4`)
+## PART 1A · SHOT 1: Alone  (`o1a_01.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Crane down from high above.
 - **Action:** Dawn, a dusty valley between rocks on the eastern border. 0–3 s: Devansh stands alone; his white horse gallops away. 3–8 s: From behind the rocks, **thirty masked soldiers** walk out and form a full circle around him. He does not move. Only **Tara's blue silk ribbon**, tied to his sword hilt, flutters in the wind.
@@ -122,7 +116,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 2: You are alone  (`o1_02.mp4`)
+## PART 1A · SHOT 2: You are alone  (`o1a_02.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on the enemy captain.
 - **Action:** 0–3 s: The enemy captain steps out of the circle, sneering. 3–8 s:
@@ -143,7 +137,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 3: Bring more  (`o1_03.mp4`)
+## PART 1A · SHOT 3: Bring more  (`o1a_03.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Slow push-in on Devansh.
 - **Action:** 0–3 s: Devansh slowly draws his sword, the steel ringing. A small calm smile. 3–8 s:
@@ -164,7 +158,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 4: The first wave  (`o1_04.mp4`)
+## PART 1A · SHOT 4: The first wave  (`o1a_04.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Fast tracking around him.
 - **Action:** 0–8 s: Four soldiers charge at once. Devansh parries the first, ducks under the second, spins, and with two flicks of his blade **the third and fourth swords fly out of their hands** in bright sparks. All four stumble into the dust behind him.
@@ -184,7 +178,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 5: The circle  (`o1_05.mp4`)
+## PART 1A · SHOT 5: The circle  (`o1a_05.mp4`)
 - **Type:** OVERHEAD, action (slow motion)
 - **Camera:** Top-down camera orbiting slowly.
 - **Action:** 0–3 s: Ten soldiers attack together from every side, spears pointed in. 3–8 s: **Slow motion:** Devansh spins in one full circle; his blade cuts **all ten spearheads off in one sweep**, a ring of sparks bursts outward, the ribbon trails behind the blade.
@@ -204,7 +198,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 6: Over the spears  (`o1_06.mp4`)
+## PART 1A · SHOT 6: Over the spears  (`o1a_06.mp4`)
 - **Type:** LOW WIDE, action
 - **Camera:** Low angle, tracking his jump.
 - **Action:** 0–4 s: A line of six spearmen thrusts at him. He steps onto a spear shaft and **flips over their heads**. 4–8 s: He lands behind them and sweeps low with a spinning kick: all six fall forward **like dominoes**.
@@ -224,7 +218,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 7: The shield wall  (`o1_07.mp4`)
+## PART 1A · SHOT 7: The shield wall  (`o1a_07.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Front on, the wall pushing toward camera.
 - **Action:** 0–3 s: The soldiers lock their black shields into a wall and push forward. 3–8 s: Devansh strikes twice, cross-cut: **the shields split in half** with a burst of sparks and the wall collapses.
@@ -244,7 +238,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 8: Arrows  (`o1_08.mp4`)
+## PART 1A · SHOT 8: Arrows  (`o1a_08.mp4`)
 - **Type:** CLOSE, action (slow motion)
 - **Camera:** Close on his face and blade.
 - **Action:** 0–3 s: On the rocks above, archers release a volley. 3–8 s: **Slow motion:** Devansh cuts the arrows out of the air one by one, wooden splinters spinning past his calm face; the blue ribbon floats beside his cheek.
@@ -264,7 +258,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 9: Two swords  (`o1_09.mp4`)
+## PART 1A · SHOT 9: Two swords  (`o1a_09.mp4`)
 - **Type:** TRACKING, action (one long take)
 - **Camera:** One continuous take moving with him.
 - **Action:** 0–2 s: An enemy sword spins through the air; Devansh **catches it in his left hand**: now two swords. 2–7 s: He moves through the last eight soldiers like a whirlwind, disarming each one. 7–8 s: He stops in the centre. **All thirty soldiers lie around him in the dust**, groaning, weapons scattered. Not a scratch on him.
@@ -284,7 +278,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 10: The giant  (`o1_10.mp4`)
+## PART 1A · SHOT 10: The giant  (`o1a_10.mp4`)
 - **Type:** LOW WIDE, action (the last enemy)
 - **Camera:** Low angle from the ground.
 - **Action:** 0–3 s: The last enemy, their general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh slides under it on his knees; the axe hits the ground and cracks it. 6–8 s: Devansh strikes the axe handle with his sword: it **shatters in a burst of sparks** and the giant falls back into the dust.
@@ -304,7 +298,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 11: Go home  (`o1_11.mp4`)
+## PART 1A · SHOT 11: Go home  (`o1a_11.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh, sword lowered.
 - **Action:** 0–3 s: The giant lies in the dust, his mask fallen. Devansh's sword points at him... then he **lowers it**. Mercy: this is who he is. 3–8 s:
@@ -325,7 +319,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 12: The hero returns  (`o1_12.mp4`)
+## PART 1A · SHOT 12: The hero returns  (`o1a_12.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Tracking with the horse through the gopuram.
 - **Action:** Rudrapura. 0–8 s: Devansh rides through the giant gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; people cheer, children of the city wave saffron cloth from the rooftops.
@@ -345,7 +339,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 13: His name  (`o1_13.mp4`)
+## PART 1A · SHOT 13: His name  (`o1a_13.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Low angle on the herald at the palace steps.
 - **Action:** 0–3 s: On the palace steps, the royal herald lifts his brass horn and blows. 3–8 s: He announces. **This is the name reveal:** Mitra adds the title *"DEVANSH"* in the edit.
@@ -366,7 +360,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 14: Her smile  (`o1_14.mp4`)
+## PART 1A · SHOT 14: Her smile  (`o1a_14.mp4`)
 - **Type:** WIDE + CLOSE-UPS, action (ALREADY MADE: gA.mp4)
 - **Camera:** Throne wide, then her close-up, then his.
 - **Action:** 0–3 s: The golden throne hall. **KING SURYAVARDHAN** on the throne; **TARA** behind him. Devansh kneels, hand on his heart. 3–6 s: Tara looks at him and **smiles shyly**. 6–8 s: He looks up and smiles back. *Nani already made this clip (gA.mp4); generate it again only if you want a new take.*
@@ -388,7 +382,240 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 15: As I promised  (`o1_15.mp4`)
+## PART 1A · SHOT 15: The morning ride  (`o1a_15.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Tracking beside the horse.
+- **Action:** Days later, early morning. 0–8 s: Devansh rides his white horse slowly along a forest path of flowering trees. **Tara sits sideways in front of him**, his arms on the reins on either side of her. Golden sunbeams through the mist, petals drifting. She laughs at something he says.
+- **Dialogue:** none
+- **Sound:** Slow hooves, birdsong, her soft laugh.
+- **Music cue:** The love theme (bansuri + piano), gentle.
+- **Attach:** Devansh, Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Early morning on a forest path of tall flowering trees. Devansh rides a white horse slowly; Tara sits sideways in front of him on the horse, his arms holding the reins on either side of her. Golden sunbeams shine through soft mist and pink petals drift down. Tara laughs softly, the wind in her hair. Camera: Tracking beside the horse.
+No dialogue. Nobody speaks.
+Audio: Slow hooves, birdsong, her soft laugh.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 16: One flower  (`o1a_16.mp4`)
+- **Type:** CLOSE-UP, action
+- **Camera:** Close on Tara, then her point of view up into the tree.
+- **Action:** 0–4 s: Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: Behind her, Devansh notices where she is looking. He pulls the reins and **the horse stops**.
+- **Dialogue:** none
+- **Sound:** Birdsong, the horse stopping, a soft snort.
+- **Music cue:** The music holds one note.
+- **Attach:** Tara, Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Close-up of Tara on the horse looking up at the blossoming trees with soft wonder; her gaze settles on one single golden champa flower high up on a branch, lit by a sunbeam. Behind her, Devansh follows her gaze, smiles, and gently pulls the reins so the horse stops. Camera: Close on Tara, then her point of view up into the tree.
+No dialogue. Nobody speaks.
+Audio: Birdsong, the horse stopping, a soft snort.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 17: He climbs  (`o1a_17.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Low angle up the tree trunk.
+- **Action:** 0–3 s: Devansh jumps down from the horse, leaving Tara on it. 3–8 s: He takes off his sword belt, grips the trunk and starts to **climb the tree**.
+- **Dialogue:** none
+- **Sound:** Leaves rustling, bark creaking.
+- **Music cue:** Playful pizzicato strings.
+- **Attach:** Devansh, Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh jumps down from the white horse, leaving Tara sitting on it, walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara watches from the horse, surprised. Camera: Low angle up the tree trunk.
+No dialogue. Nobody speaks.
+Audio: Leaves rustling, bark creaking.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 18: Use an arrow  (`o1a_18.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Tara on the horse, looking up.
+- **Action:** 0–3 s: Tara watches him climb, half worried, half teasing. 3–8 s:
+- **Dialogue:** **TARA** *(teasing, a playful smile)*: "Commander... you could just use an arrow."
+- **Sound:** Leaves rustling above.
+- **Music cue:** —
+- **Attach:** Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Close-up of Tara sitting on the white horse, looking up toward the treetop with a playful teasing smile as she speaks. Camera: Close on Tara on the horse, looking up.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Tara, teasing, a playful smile: "Commander... you could just use an arrow."
+Audio: Leaves rustling above.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 19: For you, I climb  (`o1a_19.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Devansh among the branches, looking down at her.
+- **Action:** 0–3 s: Halfway up, among the blossoms, Devansh looks down at her and smiles. 3–8 s:
+- **Dialogue:** **DEVANSH** *(warm, smiling down at her)*: "Arrows are for enemies. For you... I climb."
+- **Sound:** Leaves, a bird flying off.
+- **Music cue:** The love theme returns.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Close-up of Devansh holding onto a branch high in a flowering tree, pink blossoms all around him, smiling warmly down at someone below as he speaks. Camera: Close on Devansh among the branches, looking down at her.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Devansh, warm, smiling down at her: "Arrows are for enemies. For you... I climb."
+Audio: Leaves, a bird flying off.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 20: The flower  (`o1a_20.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** From below, then following his jump.
+- **Action:** 0–4 s: He reaches the top and **gently picks the golden flower**, careful not to bruise it. 4–8 s: He jumps down lightly and walks back to her, hiding the flower behind his back.
+- **Dialogue:** none
+- **Sound:** A branch swaying, a soft landing.
+- **Music cue:** Harp.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+High in a flowering tree Devansh reaches out and gently picks a single golden champa flower. Then he jumps down lightly to the ground and walks back toward the white horse, smiling, hiding the flower behind his back. Camera: From below, then following his jump.
+No dialogue. Nobody speaks.
+Audio: A branch swaying, a soft landing.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 21: Behind her ear  (`o1a_21.mp4`)
+- **Type:** CLOSE TWO-SHOT, action
+- **Camera:** Very close, slow.
+- **Action:** 0–4 s: Standing beside the horse, he gently **moves her hair aside** with his fingers. 4–8 s: He tucks the golden flower behind her ear. Tara **blushes** and lowers her eyes, smiling.
+- **Dialogue:** none
+- **Sound:** Wind, birds, her soft breath.
+- **Music cue:** Love theme, tender.
+- **Attach:** Devansh, Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Very close two-shot: Devansh stands beside the horse and gently moves a lock of Tara's hair aside with his fingers, then tucks a golden champa flower behind her ear. Tara blushes, cheeks pink, lowers her eyes and smiles shyly. Camera: Very close, slow.
+No dialogue. Nobody speaks.
+Audio: Wind, birds, her soft breath.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 22: When you blush  (`o1a_22.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Devansh, looking up at her.
+- **Action:** 0–3 s: He looks up at her, completely lost. 3–8 s:
+- **Dialogue:** **DEVANSH** *(soft, honest, smiling)*: "You look even more beautiful when you blush."
+- **Sound:** Birdsong.
+- **Music cue:** —
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Close-up of Devansh looking up at someone sitting on a horse, his eyes full of love and wonder, smiling softly as he speaks. Camera: Close on Devansh, looking up at her.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Devansh, soft, honest, smiling: "You look even more beautiful when you blush."
+Audio: Birdsong.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 23: Water magic  (`o1a_23.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Medium on both, then the water toward him.
+- **Action:** 0–3 s: Tara bites her lip, eyes sparkling with mischief. She opens her small silver water flask. 3–8 s: With a flick of her finger, **the water rises out in a glowing, flowing ribbon** through the air, curls around him... and **splashes on his face**. He freezes, dripping, stunned.
+- **Dialogue:** none
+- **Sound:** A magical shimmer, a splash, her burst of laughter.
+- **Music cue:** A playful magic sparkle.
+- **Attach:** Tara, Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara, sitting on the horse, smiles mischievously, opens a small silver water flask and flicks her finger; the water rises out of the flask in a glowing flowing ribbon that curls through the air in the sunlight and splashes onto Devansh's face. He freezes, dripping and surprised, then starts to laugh. Tara laughs out loud. Camera: Medium on both, then the water toward him.
+No dialogue. Nobody speaks.
+Audio: A magical shimmer, a splash, her burst of laughter.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 24: Catch me  (`o1a_24.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Crane up as they run.
+- **Action:** 0–8 s: Tara slips down from the horse and runs laughing through the trees; floating ribbons of water follow her fingers and she flicks them at him. Devansh chases her, laughing, blocking the water with his hands. Petals rain down. The camera rises above the blossoming forest. **END OF PART 1A.**
+- **Dialogue:** none
+- **Sound:** Laughter, splashing, the wind in the trees.
+- **Music cue:** The love theme at full, then a soft ending.
+- **Attach:** Devansh, Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
+Tara slips down from the horse and runs laughing between the flowering trees, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest. Camera: Crane up as they run.
+No dialogue. Nobody speaks.
+Audio: Laughter, splashing, the wind in the trees.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+---
+
+# PART 1B: THE KING'S PROMISE
+*A king keeps his promise, a kingdom loses its king, and the days of love before the darkness.*
+
+| # | Shot | Line |
+|---|---|---|
+| 1 | As I promised | *"As I promised... my Tara's hand is yours."* |
+| 2 | The king falls | — |
+| 3 | Keep her smiling | *"Devansh... keep her smiling. Promise me."* |
+| 4 | I promise | *"I promise."* |
+| 5 | The hand goes still | — |
+| 6 | The crown changes hands | — |
+| 7 | The wedding | — |
+| 8 | The red thread | *"My promise. I will always come back to you."* |
+| 9 | I will always wait | *"Then I will always wait."* |
+| 10 | The swing | — |
+| 11 | The lullaby | — |
+| 12 | The first decree | *"From today... magic is forbidden in Rudrapura."* |
+| 13 | The promise to the law | — |
+| 14 | He saw everything | *"You stopped yourself. Why?"* |
+| 15 | A promise is stronger | *"Because a promise is stronger than magic."* |
+| 16 | Together they could take my throne | *"Her mother's magic... his sword... together they could take my throne."* |
+
+## PART 1B · SHOT 1: As I promised  (`o1b_01.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Slow push-in on the king.
 - **Action:** 0–3 s: The king rises from his throne, laughing warmly; he has seen how they look at each other. 3–8 s: To the whole court:
@@ -409,7 +636,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 16: The king falls  (`o1_16.mp4`)
+## PART 1B · SHOT 2: The king falls  (`o1b_02.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Handheld, sudden.
 - **Action:** 0–3 s: The applause still ringing... the king's smile freezes. He presses his hand to his heart. 3–6 s: He staggers and falls on the throne steps. 6–8 s: Tara runs to him, crying out; Devansh rushes up the steps.
@@ -431,7 +658,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 17: Keep her smiling  (`o1_17.mp4`)
+## PART 1B · SHOT 3: Keep her smiling  (`o1b_03.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on the king in Tara's arms.
 - **Action:** 0–3 s: The king lies in Tara's arms, breathing slowly, looking past her at Devansh. 3–8 s: Weak, gentle:
@@ -452,7 +679,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 18: I promise  (`o1_18.mp4`)
+## PART 1B · SHOT 4: I promise  (`o1b_04.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh, kneeling.
 - **Action:** 0–3 s: Devansh kneels beside them, tears in his eyes, and takes the king's hand. 3–8 s:
@@ -473,7 +700,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 19: The hand goes still  (`o1_19.mp4`)
+## PART 1B · SHOT 5: The hand goes still  (`o1b_05.mp4`)
 - **Type:** INSERT, action
 - **Camera:** Close on the hands, then Tara's face.
 - **Action:** 0–4 s: The king's hand slowly slips out of Devansh's hands and rests still; his eyes close peacefully. 4–8 s: Tara presses her forehead to her father's, eyes closed, tears falling. A temple bell rings once, far away. **Nothing is shown or said: the audience understands.**
@@ -494,7 +721,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 20: The crown changes hands  (`o1_20.mp4`)
+## PART 1B · SHOT 6: The crown changes hands  (`o1b_06.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Slow push-in on the crown.
 - **Action:** Days later. 0–4 s: The court in mourning white. The good king's simple gold crown rests on a white silk cushion. 4–8 s: **DHURJAYA**, the king's younger brother, lifts it with ringed fingers and places it on his own head. A thin smile. In the back, **TARA** stands alone in white, tears in her eyes.
@@ -515,7 +742,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 21: The wedding  (`o1_21.mp4`)
+## PART 1B · SHOT 7: The wedding  (`o1b_07.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Crane shot rising above the mandap.
 - **Action:** A year later. 0–4 s: Marigold petals rain down as Devansh and Tara **exchange garlands** under the wedding mandap; the people cheer. 4–6 s: Tara lifts her palm: glowing blue petals swirl up into the sky (her mother's magic, still free). 6–8 s: At the back, a royal messenger places **the new king's gift**, a cold gold box, and walks away without a smile.
@@ -536,7 +763,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 22: The red thread  (`o1_22.mp4`)
+## PART 1B · SHOT 8: The red thread  (`o1b_08.mp4`)
 - **Type:** CLOSE TWO-SHOT, dialogue
 - **Camera:** Close on their hands, then up to his face.
 - **Action:** Love days. 0–4 s: On the moonlit ghat, Devansh ties a **red thread** around Tara's wrist, slowly, carefully, three knots. 4–8 s: He looks into her eyes.
@@ -558,7 +785,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 23: I will always wait  (`o1_23.mp4`)
+## PART 1B · SHOT 9: I will always wait  (`o1b_09.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara.
 - **Action:** 0–3 s: Tara looks at the thread, then at him, tears shining, laughing at the same time. 3–8 s: She speaks.
@@ -579,7 +806,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 24: The swing  (`o1_24.mp4`)
+## PART 1B · SHOT 10: The swing  (`o1b_10.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Slow dolly around the swing.
 - **Action:** 0–8 s: Evening at their small home. On the wooden swing under the neem tree, Tara rests her head on Devansh's shoulder. He tucks a white jasmine flower into her hair; she laughs and pushes him gently; the swing sways. Simple, happy.
@@ -600,7 +827,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 25: The lullaby  (`o1_25.mp4`)
+## PART 1B · SHOT 11: The lullaby  (`o1b_11.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Static, lamp-lit.
 - **Action:** Night. 0–8 s: Tara sits by the oil lamp; Devansh sleeps peacefully with his head in her lap. She strokes his hair and **hums a soft tune**. **This tune is the music box and Nila's lullaby.**
@@ -621,7 +848,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 26: The first decree  (`o1_26.mp4`)
+## PART 1B · SHOT 12: The first decree  (`o1b_12.mp4`)
 - **Type:** WIDE, dialogue
 - **Camera:** Low angle on the new king at the iron pillar.
 - **Action:** After the wedding. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:
@@ -642,7 +869,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 27: The promise to the law  (`o1_27.mp4`)
+## PART 1B · SHOT 13: The promise to the law  (`o1b_13.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Slow push-in.
 - **Action:** 0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.
@@ -663,7 +890,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 28: He saw everything  (`o1_28.mp4`)
+## PART 1B · SHOT 14: He saw everything  (`o1b_14.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh, then she turns.
 - **Action:** 0–3 s: Devansh saw it all. He comes beside his wife, soft, amazed. 3–8 s: He speaks.
@@ -685,7 +912,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 29: A promise is stronger  (`o1_29.mp4`)
+## PART 1B · SHOT 15: A promise is stronger  (`o1b_15.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara.
 - **Action:** 0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.
@@ -706,7 +933,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1 · SHOT 30: Together they could take my throne  (`o1_30.mp4`)
+## PART 1B · SHOT 16: Together they could take my throne  (`o1b_16.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Slow push-in on the king.
 - **Action:** 0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:
@@ -1513,15 +1740,19 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ---
 
 ## Ending of each part (Mitra adds in the edit)
-- **Part 1** opens cold on the fight (Devansh alone against 30 soldiers, ~30 s, cut on the drums), the name *"DEVANSH"* lands on the herald's line, and it ends on Dhurjaya's line, then black and the text *"PART 2: THE NIGHT OF ASHES"*.
+- **Part 1A** opens cold on the fight (Devansh alone against 30 soldiers, ~30 s, cut on the drums), the name *"DEVANSH"* lands on the herald's line, and it ends on the crane shot over the blossoming forest, their laughter, then *"PART 1B: THE KING'S PROMISE"*.
+- **Part 1B** ends on Dhurjaya's line, then black and the text *"PART 2: THE NIGHT OF ASHES"*.
 - **Part 2** ends on his golden eyes opening: text *"PART 3: RAKTAASUR"*.
 - **Part 3** ends on the Maharshi's tear, then the crimson moon and the title *"RAKTAASUR"*, then *"THE HIDDEN PRINCE"*.
 
 ## Music (Mitra composes)
-- Part 1: the battle (taiko, brass, braam), the heroic return, the love theme (piano, bansuri, strings), silence for the king, warm folk for the wedding, Tara's humming, then a cold low drone for Dhurjaya.
+- Part 1A: the fight (taiko, brass, braam, silence when all 30 are down), the heroic return, then the love theme (bansuri, piano, strings, harp) for the ride, playful pizzicato for the climb, a magic sparkle for the water.
+- Part 1B: silence for the king, warm folk for the wedding, Tara's humming, then a cold low drone for Dhurjaya.
 - Part 2: war choir, then the lullaby breaking apart, then SILENCE when he finds the ash, then the birth (choir + braam + taiko).
 - Part 3: the Episode 3 swagger groove and orchestra at full power, silence for "Mercy", the music box for the three names, and the cosmic choir for the stars.
 
 ## Teaser Shorts
-- Part 1: Short A = the fight against 30 soldiers + "Commander Devansh has returned!" (shots 1–13). Short B = her smile + "As I promised" + the king falls (shots 14–19).- Part 2: "I broke no promise" → the ash → golden eyes (shots 9, 13, 16).
+- Part 1A: Short A = the fight against 30 soldiers + "Commander Devansh has returned!" (shots 1–13). Short B = the flower: "Arrows are for enemies. For you... I climb." + the blush + the water magic (shots 15–24).
+- Part 1B: her father's promise + the king falls (shots 1–5).
+- Part 2: "I broke no promise" → the ash → golden eyes (shots 12, 16, 19).
 - Part 3: "You broke your own law. My family paid." → the spear breaks (shots 6–9).

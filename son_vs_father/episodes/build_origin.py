@@ -52,6 +52,8 @@ P = {
              "oil lamps, warm golden light, white marble steps up to a golden throne, saffron and white silk drapes.",
     "MANDAP": "Place: a palace temple courtyard decorated for a wedding: a wedding mandap of marigold garlands and banana leaves, a sacred "
               "fire bowl, brass lamps, carved stone pillars, crowds of happy people.",
+    "FOREST": "Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden "
+              "champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.",
     "GHAT": "Place: the stone steps of a riverside ghat at night under a bright full moon, the moon reflected in the calm river, small "
             "oil lamps on the steps.",
     "HOME": "Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard "
@@ -66,7 +68,7 @@ P = {
 # ---------------------------------------------------------------- shots
 # (title, type, camera, action_md, dialogue (speaker, line, delivery) or None, sound, music, attach, chars, place, prompt_action)
 PARTS = [
- ("PART 1: THE COMMANDER AND THE PRINCESS", "A victory, a smile, a king's last promise, and the days of love before the darkness.", [
+ ("PART 1A: THE COMMANDER AND THE PRINCESS", "Thirty soldiers, one smile, and the first morning of their love.", [
   # ---- THE FIGHT: Devansh alone against 30 soldiers (~30 s in the edit, ~3 s of each shot)
   # Fight rules: he never takes a life. He disarms, breaks weapons, sweeps and kicks: a master, calm, almost dancing.
   # Love hook: Tara's blue silk ribbon is tied to his sword hilt (she gave it before the war); it flutters in every slow motion.
@@ -131,6 +133,52 @@ PARTS = [
    "0–3 s: The golden throne hall. **KING SURYAVARDHAN** on the throne; **TARA** behind him. Devansh kneels, hand on his heart. 3–6 s: Tara looks at him and **smiles shyly**. 6–8 s: He looks up and smiles back. *Nani already made this clip (gA.mp4); generate it again only if you want a new take.*",
    None, "Soft hall echo.", "The love theme begins (piano + bansuri).", "King Suryavardhan, Tara, Devansh", ["GOOD", "TARA", "DEV"], "COURT",
    "In the golden throne hall, King Suryavardhan sits on the throne, Tara stands behind him. Devansh kneels before the throne with his hand on his heart. Tara looks at Devansh and smiles shyly, lowering her eyes. Devansh looks up at her and smiles back warmly."),
+  # ---- the morning ride (the love story begins; the king lives on in Part 1A)
+  ("The morning ride", "WIDE, action", "Tracking beside the horse.",
+   "Days later, early morning. 0–8 s: Devansh rides his white horse slowly along a forest path of flowering trees. **Tara sits sideways in front of him**, his arms on the reins on either side of her. Golden sunbeams through the mist, petals drifting. She laughs at something he says.",
+   None, "Slow hooves, birdsong, her soft laugh.", "The love theme (bansuri + piano), gentle.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
+   "Early morning on a forest path of tall flowering trees. Devansh rides a white horse slowly; Tara sits sideways in front of him on the horse, his arms holding the reins on either side of her. Golden sunbeams shine through soft mist and pink petals drift down. Tara laughs softly, the wind in her hair."),
+  ("One flower", "CLOSE-UP, action", "Close on Tara, then her point of view up into the tree.",
+   "0–4 s: Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: Behind her, Devansh notices where she is looking. He pulls the reins and **the horse stops**.",
+   None, "Birdsong, the horse stopping, a soft snort.", "The music holds one note.", "Tara, Devansh", ["TARA", "DEV"], "FOREST",
+   "Close-up of Tara on the horse looking up at the blossoming trees with soft wonder; her gaze settles on one single golden champa flower high up on a branch, lit by a sunbeam. Behind her, Devansh follows her gaze, smiles, and gently pulls the reins so the horse stops."),
+  ("He climbs", "WIDE, action", "Low angle up the tree trunk.",
+   "0–3 s: Devansh jumps down from the horse, leaving Tara on it. 3–8 s: He takes off his sword belt, grips the trunk and starts to **climb the tree**.",
+   None, "Leaves rustling, bark creaking.", "Playful pizzicato strings.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
+   "Devansh jumps down from the white horse, leaving Tara sitting on it, walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara watches from the horse, surprised."),
+  ("Use an arrow", "CLOSE-UP, dialogue", "Close on Tara on the horse, looking up.",
+   "0–3 s: Tara watches him climb, half worried, half teasing. 3–8 s:",
+   ("TARA", "Commander... you could just use an arrow.", "teasing, a playful smile"),
+   "Leaves rustling above.", "—", "Tara", ["TARA"], "FOREST",
+   "Close-up of Tara sitting on the white horse, looking up toward the treetop with a playful teasing smile as she speaks."),
+  ("For you, I climb", "CLOSE-UP, dialogue", "Close on Devansh among the branches, looking down at her.",
+   "0–3 s: Halfway up, among the blossoms, Devansh looks down at her and smiles. 3–8 s:",
+   ("DEVANSH", "Arrows are for enemies. For you... I climb.", "warm, smiling down at her"),
+   "Leaves, a bird flying off.", "The love theme returns.", "Devansh", ["DEV"], "FOREST",
+   "Close-up of Devansh holding onto a branch high in a flowering tree, pink blossoms all around him, smiling warmly down at someone below as he speaks."),
+  ("The flower", "MEDIUM, action", "From below, then following his jump.",
+   "0–4 s: He reaches the top and **gently picks the golden flower**, careful not to bruise it. 4–8 s: He jumps down lightly and walks back to her, hiding the flower behind his back.",
+   None, "A branch swaying, a soft landing.", "Harp.", "Devansh", ["DEV"], "FOREST",
+   "High in a flowering tree Devansh reaches out and gently picks a single golden champa flower. Then he jumps down lightly to the ground and walks back toward the white horse, smiling, hiding the flower behind his back."),
+  ("Behind her ear", "CLOSE TWO-SHOT, action", "Very close, slow.",
+   "0–4 s: Standing beside the horse, he gently **moves her hair aside** with his fingers. 4–8 s: He tucks the golden flower behind her ear. Tara **blushes** and lowers her eyes, smiling.",
+   None, "Wind, birds, her soft breath.", "Love theme, tender.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
+   "Very close two-shot: Devansh stands beside the horse and gently moves a lock of Tara's hair aside with his fingers, then tucks a golden champa flower behind her ear. Tara blushes, cheeks pink, lowers her eyes and smiles shyly."),
+  ("When you blush", "CLOSE-UP, dialogue", "Close on Devansh, looking up at her.",
+   "0–3 s: He looks up at her, completely lost. 3–8 s:",
+   ("DEVANSH", "You look even more beautiful when you blush.", "soft, honest, smiling"),
+   "Birdsong.", "—", "Devansh", ["DEV"], "FOREST",
+   "Close-up of Devansh looking up at someone sitting on a horse, his eyes full of love and wonder, smiling softly as he speaks."),
+  ("Water magic", "MEDIUM, action", "Medium on both, then the water toward him.",
+   "0–3 s: Tara bites her lip, eyes sparkling with mischief. She opens her small silver water flask. 3–8 s: With a flick of her finger, **the water rises out in a glowing, flowing ribbon** through the air, curls around him... and **splashes on his face**. He freezes, dripping, stunned.",
+   None, "A magical shimmer, a splash, her burst of laughter.", "A playful magic sparkle.", "Tara, Devansh", ["TARA", "DEV"], "FOREST",
+   "Tara, sitting on the horse, smiles mischievously, opens a small silver water flask and flicks her finger; the water rises out of the flask in a glowing flowing ribbon that curls through the air in the sunlight and splashes onto Devansh's face. He freezes, dripping and surprised, then starts to laugh. Tara laughs out loud."),
+  ("Catch me", "WIDE, action", "Crane up as they run.",
+   "0–8 s: Tara slips down from the horse and runs laughing through the trees; floating ribbons of water follow her fingers and she flicks them at him. Devansh chases her, laughing, blocking the water with his hands. Petals rain down. The camera rises above the blossoming forest. **END OF PART 1A.**",
+   None, "Laughter, splashing, the wind in the trees.", "The love theme at full, then a soft ending.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
+   "Tara slips down from the horse and runs laughing between the flowering trees, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest."),
+ ]),
+ ("PART 1B: THE KING'S PROMISE", "A king keeps his promise, a kingdom loses its king, and the days of love before the darkness.", [
   # ---- the promise and the sudden end
   ("As I promised", "CLOSE-UP, dialogue", "Slow push-in on the king.",
    "0–3 s: The king rises from his throne, laughing warmly; he has seen how they look at each other. 3–8 s: To the whole court:",
@@ -387,9 +435,9 @@ def prompt(shot):
 def main():
     out = ["# THE HIDDEN PRINCE: \"RAKTAASUR: ORIGIN\" (3-part villain backstory)", "",
            "**Replaces** `special_before_the_darkness.md` (Devansh is now the kingdom's commander, not a healer).",
-           "**Length:** 3 parts, about **2 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.",
-           "**Release:** Part 1 on Wed 16 Dec (his name is revealed), Part 2 on Wed 23 Dec, Part 3 on Wed 30 Dec, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).",
-           "**Part 1 is already partly made:** shot 14 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.", "",
+           "**Length:** 4 parts (1A, 1B, 2, 3), about **2–2.5 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.",
+           "**Release:** Part 1A on Wed 16 Dec (his name is revealed), Part 1B on Wed 23 Dec, Part 2 on Wed 30 Dec, Part 3 on Wed 6 Jan, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).",
+           "**Part 1A is already partly made:** shot 14 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.", "",
            "## The story in one breath",
            "Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** "
            "in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. "
@@ -439,16 +487,17 @@ def main():
             "- **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. "
             "(Every prompt below was checked automatically.)",
             "- If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.",
-            "- Save as `o1_01.mp4 … o1_30.mp4`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
+            "- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
     bad = []
     for pi, (ptitle, logline, shots) in enumerate(PARTS, 1):
+        code = ptitle.split(":")[0].split()[1].lower()
         out += ["---", "", f"# {ptitle}", f"*{logline}*", "", "| # | Shot | Line |", "|---|---|---|"]
         for si, s in enumerate(shots, 1):
             out.append(f"| {si} | {s[0]} | {'*\"' + s[4][1] + '\"*' if s[4] else '—'} |")
         out.append("")
         for si, s in enumerate(shots, 1):
             title, typ, cam, act, dlg, snd, mus, att = s[:8]
-            out += [f"## PART {pi} · SHOT {si}: {title}  (`o{pi}_{si:02d}.mp4`)", f"- **Type:** {typ}", f"- **Camera:** {cam}",
+            out += [f"## PART {code.upper()} · SHOT {si}: {title}  (`o{code}_{si:02d}.mp4`)", f"- **Type:** {typ}", f"- **Camera:** {cam}",
                     f"- **Action:** {act}"]
             out.append(f"- **Dialogue:** **{dlg[0]}** *({dlg[2]})*: \"{dlg[1]}\"" if dlg else "- **Dialogue:** none")
             out += [f"- **Sound:** {snd}", f"- **Music cue:** {mus}", f"- **Attach:** {att}", "", "```"]
@@ -456,25 +505,28 @@ def main():
             out += [p, "```", ""]
             for w in re.findall(BANNED, p, re.I):
                 bad.append((pi, si, w if isinstance(w, str) else w[0]))
-            if pi == 2 and s[0] == "Appa is home":
+            if code == "2" and s[0] == "Appa is home":
                 backup = prompt(s[:10] + ("Devansh walks in through the courtyard gate in his armour, drops to one knee and opens his arms wide, "
                                           "laughing. Two painted wooden toy horses roll toward him across the courtyard and the wooden swing "
                                           "sways as if someone just jumped off it. Tara watches from the doorway, smiling with love.",))
                 out += ["**Backup prompt (if the one above is blocked):**", "```", backup, "```", ""]
                 bad += [(2, si, w) for w in re.findall(BANNED, backup, re.I)]
     out += ["---", "", "## Ending of each part (Mitra adds in the edit)",
-            "- **Part 1** opens cold on the fight (Devansh alone against 30 soldiers, ~30 s, cut on the drums), the name *\"DEVANSH\"* lands on the herald's line, "
-            "and it ends on Dhurjaya's line, then black and the text *\"PART 2: THE NIGHT OF ASHES\"*.",
+            "- **Part 1A** opens cold on the fight (Devansh alone against 30 soldiers, ~30 s, cut on the drums), the name *\"DEVANSH\"* lands on the herald's line, "
+            "and it ends on the crane shot over the blossoming forest, their laughter, then *\"PART 1B: THE KING'S PROMISE\"*.",
+            "- **Part 1B** ends on Dhurjaya's line, then black and the text *\"PART 2: THE NIGHT OF ASHES\"*.",
             "- **Part 2** ends on his golden eyes opening: text *\"PART 3: RAKTAASUR\"*.",
             "- **Part 3** ends on the Maharshi's tear, then the crimson moon and the title *\"RAKTAASUR\"*, then *\"THE HIDDEN PRINCE\"*.",
             "", "## Music (Mitra composes)",
-            "- Part 1: the battle (taiko, brass, braam), the heroic return, the love theme (piano, bansuri, strings), silence for the king, "
-            "warm folk for the wedding, Tara's humming, then a cold low drone for Dhurjaya.",
+            "- Part 1A: the fight (taiko, brass, braam, silence when all 30 are down), the heroic return, then the love theme (bansuri, piano, strings, harp) "
+            "for the ride, playful pizzicato for the climb, a magic sparkle for the water.",
+            "- Part 1B: silence for the king, warm folk for the wedding, Tara's humming, then a cold low drone for Dhurjaya.",
             "- Part 2: war choir, then the lullaby breaking apart, then SILENCE when he finds the ash, then the birth (choir + braam + taiko).",
             "- Part 3: the Episode 3 swagger groove and orchestra at full power, silence for \"Mercy\", the music box for the three names, "
             "and the cosmic choir for the stars.",
-            "", "## Teaser Shorts", "- Part 1: Short A = the fight against 30 soldiers + \"Commander Devansh has returned!\" (shots 1–13). Short B = her smile + \"As I promised\" + the king falls (shots 14–19)."
-            "- Part 2: \"I broke no promise\" → the ash → golden eyes (shots 9, 13, 16).",
+            "", "## Teaser Shorts", "- Part 1A: Short A = the fight against 30 soldiers + \"Commander Devansh has returned!\" (shots 1–13). Short B = the flower: \"Arrows are for enemies. For you... I climb.\" + the blush + the water magic (shots 15–24)."
+            , "- Part 1B: her father's promise + the king falls (shots 1–5).",
+            "- Part 2: \"I broke no promise\" → the ash → golden eyes (shots 12, 16, 19).",
             "- Part 3: \"You broke your own law. My family paid.\" → the spear breaks (shots 6–9)."]
     assert not bad, bad
     open(os.path.join(HERE, "special_raktaasur_origin.md"), "w").write("\n".join(out) + "\n")

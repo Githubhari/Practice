@@ -1,0 +1,13 @@
+Story beats for doodle-psychology-01-spotlight.mp4 (22.3 s, loops: the last second runs straight back into the first)
+time   | on screen
+0:00.0 | caption: You walk in wearing an embarrassing T-shirt.
+0:01.9 | sound/word: !!!
+0:02.4 | caption: It feels like everyone is staring.
+0:05.2 | caption: Psychologists actually tested this.
+0:07.2 | caption: Students wore an embarrassing T-shirt into a room.
+0:09.8 | caption: They guessed about half the room noticed.
+0:12.6 | caption: Only about 1 in 4 actually did.
+0:12.6 | sound/word: WAIT, WHAT?
+0:15.8 | caption: It is called the Spotlight Effect.
+0:18.4 | caption: Nobody watches you as closely as you think.
+0:22.3 | caption: You walk in wearing an embarrassing T-shirt.

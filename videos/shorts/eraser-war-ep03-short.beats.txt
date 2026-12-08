@@ -1,0 +1,30 @@
+Story beats for eraser-war-ep03-short.mp4 (27.4 s, loops: the last second runs straight back into the first)
+time   | on screen
+0:00.0 | caption: Round 1,000. Nobody remembers why.
+0:00.3 | sound/word: POW!
+0:01.1 | sound/word: THWAK!
+0:01.4 | caption: Then the eraser showed up. Again.
+0:01.4 | (the giant eraser comes down)
+0:02.6 | caption: Truce?
+0:02.6 | sound/word: TRUCE?
+0:03.7 | caption: Truce.
+0:05.3 | sound/word: NOPE!
+0:06.6 | caption: Scratch had an idea.
+0:07.2 | caption: He drew a door.
+0:09.0 | sound/word: CREAK
+0:09.7 | caption: Exit, stage left.
+0:11.4 | caption: Wait for me!
+0:12.9 | caption: The artist was not amused.
+0:12.9 | (the giant eraser comes down)
+0:16.6 | caption: Problem solved?
+0:17.5 | caption: Not quite.
+0:18.3 | caption: A door drew itself. From the inside.
+0:19.8 | sound/word: CREAK
+0:21.0 | caption: They made it!
+0:22.5 | caption: Best friends forever.
+0:22.5 | sound/word: YES!
+0:24.5 | caption: Forever lasted two seconds.
+0:25.5 | sound/word: BONK!
+0:26.2 | sound/word: POW!
+0:26.5 | caption: Round 1,001.
+0:27.4 | caption: Round 1,000. Nobody remembers why.

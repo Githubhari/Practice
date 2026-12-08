@@ -1,0 +1,68 @@
+{
+  "episode": 3,
+  "title": "The Door",
+  "style": "human storyteller: deep, slow, warm, a little mysterious; stretch the pauses on '...'",
+  "loop_note": "'...Round one thousand one.' runs straight back into 'Round one thousand.'",
+  "lines": [
+    {
+      "t": 0.0,
+      "text": "Round one thousand."
+    },
+    {
+      "t": 1.4,
+      "text": "Then the eraser showed up... again."
+    },
+    {
+      "t": 3.7,
+      "text": "Truce."
+    },
+    {
+      "t": 6.6,
+      "text": "Scratch had an idea."
+    },
+    {
+      "t": 8.0,
+      "text": "He drew a door..."
+    },
+    {
+      "t": 9.7,
+      "text": "and walked right out of the story."
+    },
+    {
+      "t": 11.6,
+      "text": "Smudge followed."
+    },
+    {
+      "t": 12.9,
+      "text": "The artist... was not amused."
+    },
+    {
+      "t": 16.6,
+      "text": "Problem solved?"
+    },
+    {
+      "t": 17.6,
+      "text": "Not quite."
+    },
+    {
+      "t": 18.4,
+      "text": "Because doors... work both ways."
+    },
+    {
+      "t": 21.0,
+      "text": "They made it."
+    },
+    {
+      "t": 22.5,
+      "text": "Best friends forever."
+    },
+    {
+      "t": 24.2,
+      "text": "Forever lasted two seconds."
+    },
+    {
+      "t": 25.8,
+      "text": "Round one thousand one."
+    }
+  ]
+}

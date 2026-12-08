@@ -15,7 +15,7 @@ Mix of **continuing** episodes (pick up from the last one) and **standalone** ep
 - Hook in the first second: open mid-action with the first caption fully visible (no title card). End by putting both doodles back in exactly the opening pose (for example the artist redraws them) so the last frame flows into the first.
 - Keep the action in the middle; YouTube's buttons cover the right edge and the bottom ~25%.
 - Render: `node tools/render-video.js /abs/path/shorts/epNN.html /abs/path/videos/shorts/eraser-war-epNN-short.mp4`. This writes `-short.mp4` (full mix, -14 LUFS), `-short-voice.mp4` (music lowered for narration), `.beats.txt` (timestamped beats for writing narration in ChatGPT, see narration-guide.md) and `.cues.json`. Loop mode fits the tempo to whole bars and wraps the audio tails, so the music loops seamlessly too.
-- Narration: write `videos/shorts/eraser-war-epNN-short.narration.json` (storytelling voiceover, see narration-guide.md) and run `tools/narrate.py` to make `-short-narrated.mp4`, the file to upload.
+- Narration: a **human** storyteller voice recorded by the creator (see narration-guide.md). Each day write `eraser-war-epNN-short.narration.json` plus `eraser-war-epNN-short.script.txt` for recording (about 2 words a second). When the recording arrives, `tools/mix-recording.py` makes `-short-narrated.mp4`.
 - The horizontal 16:9 version (`eraser-war.html`) is kept for longer compilations.
 
 ## Cast
@@ -27,3 +27,5 @@ Mix of **continuing** episodes (pick up from the last one) and **standalone** ep
 | # | Type | Page | Story |
 |---|------|------|-------|
 | 1 | continuing (pilot); Short version loops by having the artist redraw both doodles | 47 | Scratch and Smudge get drawn and fight. The artist erases Scratch's arm; Scratch draws a new arm and a sword, Smudge draws a shield. Scratch cuts the eraser in half; the half lands on Smudge and erases him. Scratch wins, then the artist erases Scratch too. Page turns. |
+| 2 | standalone | 12 | "Detention": mid-fight in class, the teacher's red pen draws a red-ink DETENTION cage around Scratch and Smudge; Smudge snitches, Scratch gets bonked, and the artist's eraser can't rub out red ink. (Made by the 7 Dec scheduled run; its source file was lost because that session couldn't push. Only the delivered video exists.) |
+| 3 | continuing | 47 | "The Door": round 1,000 of the fight; the eraser forces a truce. Scratch draws a door and they both walk out of the story; the artist erases the door, but a door draws itself from the inside and they come back. "Best friends forever" lasts two seconds; Smudge punches, Scratch punches back, and they end in the opening pose (round 1,001), so it loops. |

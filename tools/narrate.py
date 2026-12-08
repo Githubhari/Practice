@@ -90,6 +90,6 @@ with wave.open(mix_wav, 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(mix, -1, 1) * 32767).astype('<i2').tobytes())
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', bed_path, '-i', mix_wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), '-c:a', 'aac', '-b:a', '192k', '-shortest',
+                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.79:level=disabled', '-ar', str(SR), '-c:a', 'aac', '-b:a', '192k', '-shortest',
                 '-movflags', '+faststart', out_path], check=True)
 print('wrote', out_path)

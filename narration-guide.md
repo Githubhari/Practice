@@ -1,12 +1,25 @@
 # Narration guide: The Eraser War Shorts
 
-## Automatic storytelling voice (default)
-Every episode now gets a voiced, storytelling narration: **`eraser-war-epNN-short-narrated.mp4`** is ready to upload as is.
+## Human voice (default from Episode 3)
+The creator records the narration themselves: a deep, slow, warm storyteller voice. AI voices sounded too artificial.
 
-- Script: `videos/shorts/eraser-war-epNN-short.narration.json` (a list of `{"t": seconds, "text": "..."}` lines).
-- Voice: Kokoro text-to-speech (Apache-2.0, fine for monetized videos), default `bm_george` (British male storyteller). Other voices: `am_michael` (US male), `bm_fable` (British male, lighter), `af_heart` (US female). Hear them in `videos/shorts/voice-samples.mp3`.
-- Setup once per machine: `tools/get-voice-models.sh`. Then: `python3 tools/narrate.py <narration.json> <...-short-voice.mp4> <...-short-narrated.mp4> [--voice bm_george]`.
-- Writing rules: about 50–60 words for a 30 s Short (the voice speaks about 2.7 words a second), one line per story beat, short sentences, a hook first, a twist line slowed with "...", and a last line that runs straight into the first so the loop never ends. Lines never overlap; a long line is sped up at most 1.12x and pushes the next one later, so if the tool prints "late" or "CUT", shorten the text.
+Each day's files:
+| File | Use |
+|---|---|
+| `eraser-war-epNN-short.mp4` | Finished Short with music, no voice (backup upload) |
+| `eraser-war-epNN-short-voice.mp4` | Same video with the music lowered: the bed for the narration |
+| `eraser-war-epNN-short.script.txt` | Numbered lines to read, with their times |
+| `eraser-war-epNN-short.narration.json` | The same lines with start times, for the mixing tool |
+
+**Recording (phone, about 1 minute):** quiet soft room, phone 15–20 cm away and a little to the side; slow, low, warm, like a late-night story; **2 seconds of silence after every line**; one take of the whole script (a mistake means recording the whole script again).
+
+**Mixing:** `python3 tools/mix-recording.py <recording> <narration.json> <...-short-voice.mp4> <...-short-narrated.mp4> [--deeper 1]`
+It finds each line on the silences, cleans the voice (rumble, noise, sibilance), adds warmth, gentle compression and a small room echo, places every line at its time (a long line pushes the next one later; it is sped up at most 1.1x, pitch kept), ducks the music under the voice, and normalises to -14 LUFS with peaks below -1 dB. `--deeper 1` lowers the pitch by one semitone if the voice should sound deeper.
+
+**Writing scripts for a human reader:** people read slower than TTS, about 2 words a second. Keep it to about 50–55 words for a 27–30 s Short, at most about 6 words when lines are under 2 s apart, a hook first, "..." for dramatic pauses, and a last line that runs into the first.
+
+## Automatic AI voice (fallback only)
+Kokoro text-to-speech via `tools/narrate.py`, used only if the creator asks for it. The creator found it too artificial.
 
 ## Doing your own narration instead
 

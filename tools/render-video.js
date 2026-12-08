@@ -24,7 +24,7 @@ await b.close();console.log('errors',errs);
 if(noAudio)return;
 const cj=path.join(tmp,'cues.json'),wav=path.join(tmp,'bgm.wav');fs.writeFileSync(cj,JSON.stringify(cues));
 const ep=(path.basename(html).match(/\d+/)||['1'])[0];
-const mux=(w,o,lufs)=>execFileSync('ffmpeg',['-y','-loglevel','error','-i',silent,'-i',w,'-map','0:v','-map','1:a','-c:v','copy','-af',`loudnorm=I=${lufs}:TP=-1.5:LRA=11`,'-ar','44100','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',o],{stdio:'inherit'});
+const mux=(w,o,lufs)=>execFileSync('ffmpeg',['-y','-loglevel','error','-i',silent,'-i',w,'-map','0:v','-map','1:a','-c:v','copy','-af',`loudnorm=I=${lufs}:TP=-1.5:LRA=11,alimiter=limit=0.79:level=disabled`,'-ar','44100','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',o],{stdio:'inherit'});
 execFileSync('python3',[path.join(__dirname,'make-bgm.py'),cj,wav,'--seed',seed||ep],{stdio:'inherit'});
 mux(wav,out,-14);
 // narration bed: music about 9 dB lower, effects kept, overall quieter so a voice can sit on top

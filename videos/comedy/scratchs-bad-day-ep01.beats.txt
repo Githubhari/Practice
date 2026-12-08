@@ -1,0 +1,8 @@
+Story beats for scratchs-bad-day-ep01.mp4 (25.0 s, loops: the last second runs straight back into the first)
+time   | on screen
+0:00.5 | sound/word: !
+0:01.4 | sound/word: !
+0:17.0 | sound/word: ?
+0:17.0 | sound/word: ?
+0:17.0 | sound/word: ?
+0:17.0 | sound/word: ?

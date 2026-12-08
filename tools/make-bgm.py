@@ -171,6 +171,99 @@ def sfx_pencil(d):
     return n * strokes * a * 0.12
 
 
+# ---------- comedy sound effects (named "sfx" cues) ----------
+def glide(f0, f1, d, shape='sin', curve=1.0):
+    t = tt(d); f = f0 + (f1 - f0) * (t / d) ** curve; ph = 2 * np.pi * np.cumsum(f) / SR
+    if shape == 'saw': return sum(np.sin(k * ph) / k for k in range(1, 7))
+    return np.sin(ph)
+
+
+def c_heaven():  # choir-like swell: stacked soft tones + shimmer
+    d = 1.6; t = tt(d); s = np.zeros_like(t)
+    for m in (72, 76, 79, 84):
+        for det in (-0.12, 0.12): s += np.sin(2 * np.pi * hz(m + det) * t) * (1 + 0.3 * np.sin(2 * np.pi * 5 * t))
+    a = np.minimum(1, t / 0.35) * np.minimum(1, (d - t) / 0.6)
+    out = s * a * 0.07
+    for m in (84, 88, 91):
+        b = bell(m, 1.4)[:len(t)]; out[:len(b)] += b * 0.25
+    return out
+
+
+def c_dundun():  # dramatic low brass hits: dun dun DUNNN
+    out = np.zeros(int(1.6 * SR))
+    for i, (m, d) in enumerate(((38, .22), (38, .22), (37, 1.0))):
+        t = tt(d); f = hz(m); s = sum(np.sin(2 * np.pi * f * k * t) / k for k in range(1, 8))
+        s *= np.minimum(1, t / 0.01) * np.exp(-t * (6 if d < .5 else 1.6)) * 0.45
+        a = int((0, 0.3, 0.6)[i] * SR); out[a:a + len(s)] += s
+    return out
+
+
+def c_whoosh(d=0.45):
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 2 + int(10 * 0))
+    return lowpass(n, 3) * np.sin(np.pi * t / d) ** 2 * 0.5
+
+
+def c_slowmo(d=2.0):  # deep slowing-down rumble + air
+    t = tt(d); s = glide(180, 50, d) * 0.4 * np.minimum(1, t / .2) * np.exp(-t * 0.8)
+    n = lowpass(rng.standard_normal(len(t)), 30) * np.sin(np.pi * t / d) * 1.2
+    return s + n
+
+
+def c_screech():
+    d = 0.6; t = tt(d); f = 2400 - 900 * t / d + 120 * np.sin(2 * np.pi * 28 * t)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3) * 0.18
+
+
+def c_squish():  # wet paint squelch
+    d = 0.5; t = tt(d); n = lowpass(rng.standard_normal(len(t)), 25) * 3
+    g = glide(420, 90, d) * 0.35
+    return (n + g) * np.minimum(1, t / 0.01) * np.exp(-t * 7)
+
+
+def c_cricket(d=1.6):
+    t = tt(d); s = np.sin(2 * np.pi * 4600 * t) * (np.sin(2 * np.pi * 30 * t) > 0.2)
+    gate = (np.floor(t / 0.42) % 1 == 0) & ((t % 0.42) < 0.16)
+    return s * gate * 0.12
+
+
+def c_whistle():  # slide whistle up then down
+    d = 0.9; t = tt(d); f = np.where(t < d / 2, 700 + 1100 * (t / (d / 2)), 1800 - 1300 * ((t - d / 2) / (d / 2)))
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t / .03) * np.minimum(1, (d - t) / .05) * 0.22
+
+
+def c_ding():
+    return np.concatenate([bell(88, 0.35)[:int(.3 * SR)], bell(84, 1.2)]) * 0.9
+
+
+def c_boing():
+    d = 0.45; t = tt(d); f = 300 * np.exp(-t * 3) + 60 * np.sin(2 * np.pi * 16 * t) * np.exp(-t * 4) + 90
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 6) * 0.5
+
+
+def c_wah():  # sad trombone
+    out = []
+    for m, d in ((58, .35), (57, .35), (56, .35), (55, 1.1)):
+        t = tt(d); f = hz(m) * (1 + (0.02 * np.sin(2 * np.pi * 6 * t) if d > 1 else 0))
+        ph = 2 * np.pi * np.cumsum(f * np.ones_like(t)) / SR
+        s = sum(np.sin(k * ph) / k ** 1.3 for k in range(1, 8)) * np.minimum(1, t / .03) * np.minimum(1, (d - t) / .06)
+        out.append(s * 0.25)
+    return np.concatenate(out)
+
+
+def c_splat():
+    d = 0.4; t = tt(d); n = lowpass(rng.standard_normal(len(t)), 10) * 2.5 * np.exp(-t * 10)
+    return n + glide(150, 55, d) * np.exp(-t * 9) * 0.6
+
+
+def c_tick():
+    t = tt(0.05); return np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 90) * 0.4
+
+
+SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
+       'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
+       'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick}
+
+
 # ---------- composition ----------
 BPM = 124
 if LOOP:  # whole bars across the loop, so the beat lines up at the seam
@@ -273,6 +366,18 @@ for e in EV:
         add(sfx_scrub(e['dur']), t, 0.9)
     elif e['type'] == 'pencil':
         add(sfx_pencil(e['dur']), t, 0.9, 0.15)
+    elif e['type'] == 'sfx' and e['txt'].upper() in SFX:
+        add(SFX[e['txt'].upper()](), t, float(e.get('gain', 1.0)), float(e.get('pan', 0.0)))
+
+# music drops out completely during "hush" cues (awkward silences)
+hush = np.ones(N)
+for e in EV:
+    if e['type'] == 'hush':
+        a = int(e['t'] * SR); b = int((e['t'] + e['dur']) * SR); r = int(0.05 * SR)
+        hush[a:b] = 0
+        hush[max(0, a - r):a] = np.minimum(hush[max(0, a - r):a], np.linspace(1, 0, a - max(0, a - r)))
+        hush[b:b + r] = np.minimum(hush[b:b + r], np.linspace(0, 1, len(hush[b:b + r])))
+bus['music'][0] *= hush; bus['music'][1] *= hush
 
 # ---------- master ----------
 ND = int(DUR * SR)

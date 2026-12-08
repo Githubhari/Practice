@@ -69,9 +69,11 @@ P = {
 # (title, type, camera, action_md, dialogue (speaker, line, delivery) or None, sound, music, attach, chars, place, prompt_action)
 PARTS = [
  ("PART 1A: THE COMMANDER AND THE PRINCESS", "Thirty soldiers, one smile, and the first morning of their love.", [
-  # ---- THE FIGHT: Devansh alone against 30 soldiers (~30 s in the edit, ~3 s of each shot)
-  # Fight rules: he never takes a life. He disarms, breaks weapons, sweeps and kicks: a master, calm, almost dancing.
-  # Love hook: Tara's blue silk ribbon is tied to his sword hilt (she gave it before the war); it flutters in every slow motion.
+  # ---- THE FIGHT, Gemini-safe version (~30 s in the edit). Rules that make Veo good at action:
+  # ONE move per clip, only 1-3 enemies in frame, slow motion on the contact, wide/medium camera, show the RESULT (sparks, a
+  # flying sword, a fall). Mitra cuts fast between them with speed ramps, shakes, flashes and heavy sound so it feels like 30.
+  # He never takes a life: he disarms, breaks weapons and knocks enemies down. Tara's blue ribbon is on his sword hilt.
+  # (For a single 30-second Seedance shot instead, see ../origin/fight_seedance_prompt.md.)
   ("Alone", "WIDE, action", "Crane down from high above.",
    "Dawn, a dusty valley between rocks on the eastern border. 0–3 s: Devansh stands alone; his white horse gallops away. 3–8 s: From behind the rocks, **thirty masked soldiers** walk out and form a full circle around him. He does not move. Only **Tara's blue silk ribbon**, tied to his sword hilt, flutters in the wind.",
    None, "Wind, thirty pairs of boots on gravel, armour creaking.", "One low drone, a slow heartbeat drum.", "Devansh", ["DEV"], "BORDER",
@@ -86,34 +88,38 @@ PARTS = [
    ("DEVANSH", "Then you should have brought more.", "calm, a quiet smile"),
    "The long ring of a sword being drawn.", "Silence, then the first taiko hit right after the line.", "Devansh", ["DEV"], "BORDER",
    "Close-up of Devansh in a dusty valley at dawn, slowly drawing his gleaming sword from its sheath, a blue silk ribbon on the hilt, a small calm confident smile on his face as he speaks."),
-  ("The first wave", "MEDIUM, action", "Fast tracking around him.",
-   "0–8 s: Four soldiers charge at once. Devansh parries the first, ducks under the second, spins, and with two flicks of his blade **the third and fourth swords fly out of their hands** in bright sparks. All four stumble into the dust behind him.",
-   None, "Steel on steel, four fast clangs, boots skidding.", "Taiko drums at full speed.", "Devansh", ["DEV"], "BORDER",
-   "Four soldiers in black iron armour and iron masks charge at Devansh at once. In one smooth flowing move he parries the first sword, ducks under the second, spins, and with two quick flicks of his blade knocks the swords out of the third and fourth soldiers' hands in bright sparks. All four stumble past him and fall into the dust. Elegant, precise, like a master swordsman."),
-  ("The circle", "OVERHEAD, action (slow motion)", "Top-down camera orbiting slowly.",
-   "0–3 s: Ten soldiers attack together from every side, spears pointed in. 3–8 s: **Slow motion:** Devansh spins in one full circle; his blade cuts **all ten spearheads off in one sweep**, a ring of sparks bursts outward, the ribbon trails behind the blade.",
-   None, "One long metallic SHING in slow motion, sparks crackling.", "A braam hit on the spin.", "Devansh", ["DEV"], "BORDER",
-   "Overhead top-down view: ten masked soldiers rush in from every side at once, spears pointed at Devansh in the centre. In slow motion he spins in one full circle and his sword slices the metal tips off all ten spears in a single sweep; a perfect ring of bright sparks bursts outward and the soldiers stumble backwards holding broken wooden poles. A blue ribbon trails behind his sword."),
-  ("Over the spears", "LOW WIDE, action", "Low angle, tracking his jump.",
-   "0–4 s: A line of six spearmen thrusts at him. He steps onto a spear shaft and **flips over their heads**. 4–8 s: He lands behind them and sweeps low with a spinning kick: all six fall forward **like dominoes**.",
-   None, "Whoosh of the flip, a heavy landing, six thuds in a row.", "Drums stop for the flip, slam back on the landing.", "Devansh", ["DEV"], "BORDER",
-   "A line of six masked spearmen thrusts their spears at Devansh. He runs, steps onto one spear shaft and flips high over all their heads in a graceful somersault, lands behind them, and sweeps low with a spinning kick; all six soldiers topple forward one after another like dominoes into the dust."),
-  ("The shield wall", "MEDIUM, action", "Front on, the wall pushing toward camera.",
-   "0–3 s: The soldiers lock their black shields into a wall and push forward. 3–8 s: Devansh strikes twice, cross-cut: **the shields split in half** with a burst of sparks and the wall collapses.",
-   None, "Shields slamming together, two huge metal cracks.", "Braam.", "Devansh", ["DEV"], "BORDER",
-   "A row of masked soldiers locks their heavy black iron shields together into a wall and pushes forward. Devansh steps in and strikes twice in a cross; the shields split cleanly in half in a burst of bright sparks and the soldiers behind them fall back, the wall collapsing."),
-  ("Arrows", "CLOSE, action (slow motion)", "Close on his face and blade.",
-   "0–3 s: On the rocks above, archers release a volley. 3–8 s: **Slow motion:** Devansh cuts the arrows out of the air one by one, wooden splinters spinning past his calm face; the blue ribbon floats beside his cheek.",
-   None, "Bowstrings, then slow-motion whistles and wood cracking.", "Everything drops to one high string note.", "Devansh", ["DEV"], "BORDER",
-   "Archers on the rocks release a volley of arrows toward Devansh. In extreme slow motion he cuts the arrows out of the air one after another with fast precise strokes; wooden splinters spin past his calm focused face and a blue silk ribbon floats beside his cheek."),
-  ("Two swords", "TRACKING, action (one long take)", "One continuous take moving with him.",
-   "0–2 s: An enemy sword spins through the air; Devansh **catches it in his left hand**: now two swords. 2–7 s: He moves through the last eight soldiers like a whirlwind, disarming each one. 7–8 s: He stops in the centre. **All thirty soldiers lie around him in the dust**, groaning, weapons scattered. Not a scratch on him.",
-   None, "A rapid storm of clangs, then sudden silence, only groans and wind.", "The drums peak and cut to silence.", "Devansh", ["DEV"], "BORDER",
-   "A spinning enemy sword flies through the air and Devansh catches it in his left hand, now holding two swords. In one continuous take he moves through the last eight masked soldiers like a whirlwind, knocking every weapon out of their hands. He stops in the centre of the valley, calm, two swords lowered, while all the soldiers lie around him in the dust, groaning, their weapons scattered everywhere. He is unhurt."),
+  ("One strike", "MEDIUM WIDE, action (slow motion on the hit)", "Side view, still camera.",
+   "0–3 s: One masked soldier runs at Devansh and swings his sword. 3–6 s: **Slow motion:** Devansh steps aside and strikes the enemy sword: it **flies out of his hand in a burst of sparks**, spinning through the air. 6–8 s: The soldier stumbles past and falls into the dust.",
+   None, "Running boots, one huge clang, a slow-motion whoosh, a thud.", "First taiko hits.", "Devansh", ["DEV"], "BORDER",
+   "Side view, still camera. One soldier in black iron armour and an iron face mask runs at Devansh and swings his sword. In slow motion Devansh steps aside and strikes the enemy's sword with his own; the enemy sword flies out of the soldier's hand in a bright burst of sparks and spins away through the air. The soldier stumbles past and falls into the dust. Only these two people in frame."),
+  ("The spin", "OVERHEAD WIDE, action (slow motion)", "Top-down, slowly rotating.",
+   "0–8 s: **Slow motion from above:** Devansh spins in one full circle with his sword held out; the blade leaves a **glowing arc of light and a ring of sparks** around him, and the ring of soldiers around him **stumbles backwards** and falls. (No close contact: the power shows in the ring.)",
+   None, "One long metallic SHING, sparks crackling, armour clattering.", "Braam on the spin.", "Devansh", ["DEV"], "BORDER",
+   "Top-down overhead view in slow motion: Devansh stands in the centre of a dusty circle and spins once with his sword held out; the blade leaves a glowing arc of light and a ring of bright sparks bursts outward around him. The masked soldiers standing in a wide circle around him stumble backwards and fall to the ground. The camera slowly rotates above."),
+  ("The leap", "WIDE, action (slow motion)", "Low angle, still camera.",
+   "0–5 s: Two soldiers rush at him from the front. **Slow motion:** Devansh leaps high and **somersaults over both of them**, the blue ribbon trailing. 5–8 s: He lands crouched behind them; they turn around, confused.",
+   None, "A whoosh, a soft landing in the dust.", "The drums drop out for the jump, slam back on the landing.", "Devansh", ["DEV"], "BORDER",
+   "Low angle wide shot, still camera. Two masked soldiers rush toward Devansh. In slow motion he leaps high into the air and does a graceful somersault over both of them, a blue ribbon trailing from his sword hilt. He lands crouched in the dust behind them, and they turn around confused. Only these three people in frame."),
+  ("The shield", "MEDIUM, action (slow motion on the hit)", "Front on, still camera.",
+   "0–3 s: A soldier with a heavy black iron shield blocks his way. 3–6 s: Devansh strikes once, downward: **the shield splits cleanly in half** in a burst of sparks. 6–8 s: The soldier stares at the two halves and backs away.",
+   None, "One giant metal crack, sparks fizzling.", "Braam.", "Devansh", ["DEV"], "BORDER",
+   "Front on medium shot, still camera. A masked soldier holds up a heavy round black iron shield in front of Devansh. Devansh strikes once downward with his sword and in slow motion the shield splits cleanly in half with a burst of bright sparks. The soldier stares at the two broken halves in his hands and backs away in fear."),
+  ("The arrow", "CLOSE-UP, action (extreme slow motion)", "Close on his face and blade.",
+   "0–4 s: An arrow flies straight toward him. 4–8 s: **Extreme slow motion:** with one stroke he **cuts it in half in mid-air**; the two halves spin past his calm face, the ribbon floating beside his cheek.",
+   None, "An arrow whistling, slowed down; a soft crack of wood.", "Everything drops to one high string note.", "Devansh", ["DEV"], "BORDER",
+   "Extreme slow motion close-up of Devansh's calm focused face. A single arrow flies straight toward him; he lifts his sword in one smooth stroke and cuts the arrow in half in mid-air. The two halves spin slowly past his face and a blue silk ribbon floats beside his cheek."),
+  ("Two swords", "MEDIUM, action", "Slow push-in.",
+   "0–4 s: An enemy sword spins through the air toward him; Devansh **catches it in his left hand** without looking. 4–8 s: He turns slowly, now holding **two swords**, and takes a calm fighting stance. The soldiers still standing back away.",
+   None, "A sword spinning, a sharp catch, steel ringing.", "The drums build.", "Devansh", ["DEV"], "BORDER",
+   "Medium shot, slow push-in. A sword spins through the air toward Devansh and he catches it by the handle in his left hand without looking. He turns slowly, now holding a sword in each hand, and takes a calm, powerful fighting stance. In the background a few masked soldiers back away in fear."),
+  ("All down", "WIDE, action", "Slow crane up and back.",
+   "0–8 s: Silence. Devansh stands calm in the centre of the valley, two swords lowered, sunrise behind him. **All the soldiers lie around him in the dust**, groaning, their weapons scattered everywhere. Dust settles; the blue ribbon slowly comes to rest.",
+   None, "Wind, soft groans, a sword falling flat in the dust.", "The drums cut to silence.", "Devansh", ["DEV"], "BORDER",
+   "Wide shot, slow crane up and back. Devansh stands calm in the centre of a dusty valley at sunrise, holding two swords lowered at his sides, breathing steadily. All around him masked soldiers in black iron armour lie on the ground in the dust, groaning, their swords, spears and broken shields scattered everywhere. Dust slowly settles. A blue silk ribbon on his sword hilt comes to rest."),
   ("The giant", "LOW WIDE, action (the last enemy)", "Low angle from the ground.",
-   "0–3 s: The last enemy, their general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh slides under it on his knees; the axe hits the ground and cracks it. 6–8 s: Devansh strikes the axe handle with his sword: it **shatters in a burst of sparks** and the giant falls back into the dust.",
-   None, "A huge metal crash, the ground cracking, a heavy thud.", "Braam hit.", "Devansh", ["DEV"], "BORDER",
-   "Low angle: a giant enemy general in black iron armour and an iron mask swings a huge battle axe down. Devansh slides under it on his knees; the axe slams into the earth and cracks it. Devansh spins and strikes the axe handle with his sword; the axe shatters in a burst of bright sparks and the giant falls backwards into the dust, unharmed but defeated."),
+   "0–3 s: The last enemy, their general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh **blocks with both swords crossed**: the axe **shatters in a burst of sparks**. 6–8 s: The giant falls back into the dust.",
+   None, "A huge metal crash, a heavy thud.", "Braam hit.", "Devansh", ["DEV"], "BORDER",
+   "Low angle shot. A giant enemy general in black iron armour and an iron mask swings a huge battle axe down at Devansh. Devansh raises his two swords crossed above his head and blocks it; the axe shatters into pieces in a burst of bright sparks, and the giant falls backwards into the dust, unharmed but defeated. Only these two people in frame."),
   ("Go home", "CLOSE-UP, dialogue", "Close on Devansh, sword lowered.",
    "0–3 s: The giant lies in the dust, his mask fallen. Devansh's sword points at him... then he **lowers it**. Mercy: this is who he is. 3–8 s:",
    ("DEVANSH", "Go home. This war is over.", "calm, kind, strong"),
@@ -437,7 +443,7 @@ def main():
            "**Replaces** `special_before_the_darkness.md` (Devansh is now the kingdom's commander, not a healer).",
            "**Length:** 4 parts (1A, 1B, 2, 3), about **2–2.5 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.",
            "**Release:** Part 1A on Wed 16 Dec (his name is revealed), Part 1B on Wed 23 Dec, Part 2 on Wed 30 Dec, Part 3 on Wed 6 Jan, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).",
-           "**Part 1A is already partly made:** shot 14 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.", "",
+           "**Part 1A is already partly made:** shot 15 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.", "",
            "## The story in one breath",
            "Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** "
            "in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. "
@@ -487,7 +493,7 @@ def main():
             "- **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. "
             "(Every prompt below was checked automatically.)",
             "- If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.",
-            "- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
+            "- Save as `o1a_01.mp4 … o1a_25.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
     bad = []
     for pi, (ptitle, logline, shots) in enumerate(PARTS, 1):
         code = ptitle.split(":")[0].split()[1].lower()
@@ -525,7 +531,7 @@ def main():
             "- Part 2: war choir, then the lullaby breaking apart, then SILENCE when he finds the ash, then the birth (choir + braam + taiko).",
             "- Part 3: the Episode 3 swagger groove and orchestra at full power, silence for \"Mercy\", the music box for the three names, "
             "and the cosmic choir for the stars.",
-            "", "## Teaser Shorts", "- Part 1A: Short A = the fight against 30 soldiers + \"Commander Devansh has returned!\" (shots 1–13). Short B = the flower: \"Arrows are for enemies. For you... I climb.\" + the blush + the water magic (shots 15–24)."
+            "", "## Teaser Shorts", "- Part 1A: Short A = the fight against 30 soldiers + \"Commander Devansh has returned!\" (shots 1–14). Short B = the flower: \"Arrows are for enemies. For you... I climb.\" + the blush + the water magic (shots 16–25)."
             , "- Part 1B: her father's promise + the king falls (shots 1–5).",
             "- Part 2: \"I broke no promise\" → the ash → golden eyes (shots 12, 16, 19).",
             "- Part 3: \"You broke your own law. My family paid.\" → the spear breaks (shots 6–9)."]

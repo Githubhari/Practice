@@ -3,7 +3,7 @@
 **Replaces** `special_before_the_darkness.md` (Devansh is now the kingdom's commander, not a healer).
 **Length:** 4 parts (1A, 1B, 2, 3), about **2–2.5 minutes each** (Mitra uses the best 4–6 s of every 8-second shot). Vertical 9:16.
 **Release:** Part 1A on Wed 16 Dec (his name is revealed), Part 1B on Wed 23 Dec, Part 2 on Wed 30 Dec, Part 3 on Wed 6 Jan, 6:30 PM IST. 2 Shorts from each part (Fri + Sun).
-**Part 1A is already partly made:** shot 14 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.
+**Part 1A is already partly made:** shot 15 (Her smile) = Nani's `gA.mp4`; the doom transformation (`gB.mp4`) belongs to the end of Part 2.
 
 ## The story in one breath
 Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. **PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment the old king's heart gave way; his last words were *"keep her smiling"*. The king's younger brother **DHURJAYA** took the crown. Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first decree: *magic is forbidden*. Tara, who had her mother's magic, obeyed and never used it again. Dhurjaya saw the true king's heir and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.
@@ -62,7 +62,7 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 - Dialogue shots are close-ups of ONE speaker with ONE line. If lips are off, regenerate only that shot.
 - **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. (Every prompt below was checked automatically.)
 - If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.
-- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.
+- Save as `o1a_01.mp4 … o1a_25.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.
 
 ---
 
@@ -74,27 +74,28 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 | 1 | Alone | — |
 | 2 | You are alone | *"Surrender, Commander. You are alone."* |
 | 3 | Bring more | *"Then you should have brought more."* |
-| 4 | The first wave | — |
-| 5 | The circle | — |
-| 6 | Over the spears | — |
-| 7 | The shield wall | — |
-| 8 | Arrows | — |
+| 4 | One strike | — |
+| 5 | The spin | — |
+| 6 | The leap | — |
+| 7 | The shield | — |
+| 8 | The arrow | — |
 | 9 | Two swords | — |
-| 10 | The giant | — |
-| 11 | Go home | *"Go home. This war is over."* |
-| 12 | The hero returns | — |
-| 13 | His name | *"Commander Devansh has returned!"* |
-| 14 | Her smile | — |
-| 15 | The morning ride | — |
-| 16 | One flower | — |
-| 17 | He climbs | — |
-| 18 | Use an arrow | *"Commander... you could just use an arrow."* |
-| 19 | For you, I climb | *"Arrows are for enemies. For you... I climb."* |
-| 20 | The flower | — |
-| 21 | Behind her ear | — |
-| 22 | When you blush | *"You look even more beautiful when you blush."* |
-| 23 | Water magic | — |
-| 24 | Catch me | — |
+| 10 | All down | — |
+| 11 | The giant | — |
+| 12 | Go home | *"Go home. This war is over."* |
+| 13 | The hero returns | — |
+| 14 | His name | *"Commander Devansh has returned!"* |
+| 15 | Her smile | — |
+| 16 | The morning ride | — |
+| 17 | One flower | — |
+| 18 | He climbs | — |
+| 19 | Use an arrow | *"Commander... you could just use an arrow."* |
+| 20 | For you, I climb | *"Arrows are for enemies. For you... I climb."* |
+| 21 | The flower | — |
+| 22 | Behind her ear | — |
+| 23 | When you blush | *"You look even more beautiful when you blush."* |
+| 24 | Water magic | — |
+| 25 | Catch me | — |
 
 ## PART 1A · SHOT 1: Alone  (`o1a_01.mp4`)
 - **Type:** WIDE, action
@@ -158,72 +159,72 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 4: The first wave  (`o1a_04.mp4`)
-- **Type:** MEDIUM, action
-- **Camera:** Fast tracking around him.
-- **Action:** 0–8 s: Four soldiers charge at once. Devansh parries the first, ducks under the second, spins, and with two flicks of his blade **the third and fourth swords fly out of their hands** in bright sparks. All four stumble into the dust behind him.
+## PART 1A · SHOT 4: One strike  (`o1a_04.mp4`)
+- **Type:** MEDIUM WIDE, action (slow motion on the hit)
+- **Camera:** Side view, still camera.
+- **Action:** 0–3 s: One masked soldier runs at Devansh and swings his sword. 3–6 s: **Slow motion:** Devansh steps aside and strikes the enemy sword: it **flies out of his hand in a burst of sparks**, spinning through the air. 6–8 s: The soldier stumbles past and falls into the dust.
 - **Dialogue:** none
-- **Sound:** Steel on steel, four fast clangs, boots skidding.
-- **Music cue:** Taiko drums at full speed.
+- **Sound:** Running boots, one huge clang, a slow-motion whoosh, a thud.
+- **Music cue:** First taiko hits.
 - **Attach:** Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Four soldiers in black iron armour and iron masks charge at Devansh at once. In one smooth flowing move he parries the first sword, ducks under the second, spins, and with two quick flicks of his blade knocks the swords out of the third and fourth soldiers' hands in bright sparks. All four stumble past him and fall into the dust. Elegant, precise, like a master swordsman. Camera: Fast tracking around him.
+Side view, still camera. One soldier in black iron armour and an iron face mask runs at Devansh and swings his sword. In slow motion Devansh steps aside and strikes the enemy's sword with his own; the enemy sword flies out of the soldier's hand in a bright burst of sparks and spins away through the air. The soldier stumbles past and falls into the dust. Only these two people in frame. Camera: Side view, still camera.
 No dialogue. Nobody speaks.
-Audio: Steel on steel, four fast clangs, boots skidding.
+Audio: Running boots, one huge clang, a slow-motion whoosh, a thud.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 5: The circle  (`o1a_05.mp4`)
-- **Type:** OVERHEAD, action (slow motion)
-- **Camera:** Top-down camera orbiting slowly.
-- **Action:** 0–3 s: Ten soldiers attack together from every side, spears pointed in. 3–8 s: **Slow motion:** Devansh spins in one full circle; his blade cuts **all ten spearheads off in one sweep**, a ring of sparks bursts outward, the ribbon trails behind the blade.
+## PART 1A · SHOT 5: The spin  (`o1a_05.mp4`)
+- **Type:** OVERHEAD WIDE, action (slow motion)
+- **Camera:** Top-down, slowly rotating.
+- **Action:** 0–8 s: **Slow motion from above:** Devansh spins in one full circle with his sword held out; the blade leaves a **glowing arc of light and a ring of sparks** around him, and the ring of soldiers around him **stumbles backwards** and falls. (No close contact: the power shows in the ring.)
 - **Dialogue:** none
-- **Sound:** One long metallic SHING in slow motion, sparks crackling.
-- **Music cue:** A braam hit on the spin.
+- **Sound:** One long metallic SHING, sparks crackling, armour clattering.
+- **Music cue:** Braam on the spin.
 - **Attach:** Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Overhead top-down view: ten masked soldiers rush in from every side at once, spears pointed at Devansh in the centre. In slow motion he spins in one full circle and his sword slices the metal tips off all ten spears in a single sweep; a perfect ring of bright sparks bursts outward and the soldiers stumble backwards holding broken wooden poles. A blue ribbon trails behind his sword. Camera: Top-down camera orbiting slowly.
+Top-down overhead view in slow motion: Devansh stands in the centre of a dusty circle and spins once with his sword held out; the blade leaves a glowing arc of light and a ring of bright sparks bursts outward around him. The masked soldiers standing in a wide circle around him stumble backwards and fall to the ground. The camera slowly rotates above. Camera: Top-down, slowly rotating.
 No dialogue. Nobody speaks.
-Audio: One long metallic SHING in slow motion, sparks crackling.
+Audio: One long metallic SHING, sparks crackling, armour clattering.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 6: Over the spears  (`o1a_06.mp4`)
-- **Type:** LOW WIDE, action
-- **Camera:** Low angle, tracking his jump.
-- **Action:** 0–4 s: A line of six spearmen thrusts at him. He steps onto a spear shaft and **flips over their heads**. 4–8 s: He lands behind them and sweeps low with a spinning kick: all six fall forward **like dominoes**.
+## PART 1A · SHOT 6: The leap  (`o1a_06.mp4`)
+- **Type:** WIDE, action (slow motion)
+- **Camera:** Low angle, still camera.
+- **Action:** 0–5 s: Two soldiers rush at him from the front. **Slow motion:** Devansh leaps high and **somersaults over both of them**, the blue ribbon trailing. 5–8 s: He lands crouched behind them; they turn around, confused.
 - **Dialogue:** none
-- **Sound:** Whoosh of the flip, a heavy landing, six thuds in a row.
-- **Music cue:** Drums stop for the flip, slam back on the landing.
+- **Sound:** A whoosh, a soft landing in the dust.
+- **Music cue:** The drums drop out for the jump, slam back on the landing.
 - **Attach:** Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-A line of six masked spearmen thrusts their spears at Devansh. He runs, steps onto one spear shaft and flips high over all their heads in a graceful somersault, lands behind them, and sweeps low with a spinning kick; all six soldiers topple forward one after another like dominoes into the dust. Camera: Low angle, tracking his jump.
+Low angle wide shot, still camera. Two masked soldiers rush toward Devansh. In slow motion he leaps high into the air and does a graceful somersault over both of them, a blue ribbon trailing from his sword hilt. He lands crouched in the dust behind them, and they turn around confused. Only these three people in frame. Camera: Low angle, still camera.
 No dialogue. Nobody speaks.
-Audio: Whoosh of the flip, a heavy landing, six thuds in a row.
+Audio: A whoosh, a soft landing in the dust.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 7: The shield wall  (`o1a_07.mp4`)
-- **Type:** MEDIUM, action
-- **Camera:** Front on, the wall pushing toward camera.
-- **Action:** 0–3 s: The soldiers lock their black shields into a wall and push forward. 3–8 s: Devansh strikes twice, cross-cut: **the shields split in half** with a burst of sparks and the wall collapses.
+## PART 1A · SHOT 7: The shield  (`o1a_07.mp4`)
+- **Type:** MEDIUM, action (slow motion on the hit)
+- **Camera:** Front on, still camera.
+- **Action:** 0–3 s: A soldier with a heavy black iron shield blocks his way. 3–6 s: Devansh strikes once, downward: **the shield splits cleanly in half** in a burst of sparks. 6–8 s: The soldier stares at the two halves and backs away.
 - **Dialogue:** none
-- **Sound:** Shields slamming together, two huge metal cracks.
+- **Sound:** One giant metal crack, sparks fizzling.
 - **Music cue:** Braam.
 - **Attach:** Devansh
 
@@ -231,19 +232,19 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-A row of masked soldiers locks their heavy black iron shields together into a wall and pushes forward. Devansh steps in and strikes twice in a cross; the shields split cleanly in half in a burst of bright sparks and the soldiers behind them fall back, the wall collapsing. Camera: Front on, the wall pushing toward camera.
+Front on medium shot, still camera. A masked soldier holds up a heavy round black iron shield in front of Devansh. Devansh strikes once downward with his sword and in slow motion the shield splits cleanly in half with a burst of bright sparks. The soldier stares at the two broken halves in his hands and backs away in fear. Camera: Front on, still camera.
 No dialogue. Nobody speaks.
-Audio: Shields slamming together, two huge metal cracks.
+Audio: One giant metal crack, sparks fizzling.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 8: Arrows  (`o1a_08.mp4`)
-- **Type:** CLOSE, action (slow motion)
+## PART 1A · SHOT 8: The arrow  (`o1a_08.mp4`)
+- **Type:** CLOSE-UP, action (extreme slow motion)
 - **Camera:** Close on his face and blade.
-- **Action:** 0–3 s: On the rocks above, archers release a volley. 3–8 s: **Slow motion:** Devansh cuts the arrows out of the air one by one, wooden splinters spinning past his calm face; the blue ribbon floats beside his cheek.
+- **Action:** 0–4 s: An arrow flies straight toward him. 4–8 s: **Extreme slow motion:** with one stroke he **cuts it in half in mid-air**; the two halves spin past his calm face, the ribbon floating beside his cheek.
 - **Dialogue:** none
-- **Sound:** Bowstrings, then slow-motion whistles and wood cracking.
+- **Sound:** An arrow whistling, slowed down; a soft crack of wood.
 - **Music cue:** Everything drops to one high string note.
 - **Attach:** Devansh
 
@@ -251,39 +252,59 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Archers on the rocks release a volley of arrows toward Devansh. In extreme slow motion he cuts the arrows out of the air one after another with fast precise strokes; wooden splinters spin past his calm focused face and a blue silk ribbon floats beside his cheek. Camera: Close on his face and blade.
+Extreme slow motion close-up of Devansh's calm focused face. A single arrow flies straight toward him; he lifts his sword in one smooth stroke and cuts the arrow in half in mid-air. The two halves spin slowly past his face and a blue silk ribbon floats beside his cheek. Camera: Close on his face and blade.
 No dialogue. Nobody speaks.
-Audio: Bowstrings, then slow-motion whistles and wood cracking.
+Audio: An arrow whistling, slowed down; a soft crack of wood.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
 ## PART 1A · SHOT 9: Two swords  (`o1a_09.mp4`)
-- **Type:** TRACKING, action (one long take)
-- **Camera:** One continuous take moving with him.
-- **Action:** 0–2 s: An enemy sword spins through the air; Devansh **catches it in his left hand**: now two swords. 2–7 s: He moves through the last eight soldiers like a whirlwind, disarming each one. 7–8 s: He stops in the centre. **All thirty soldiers lie around him in the dust**, groaning, weapons scattered. Not a scratch on him.
+- **Type:** MEDIUM, action
+- **Camera:** Slow push-in.
+- **Action:** 0–4 s: An enemy sword spins through the air toward him; Devansh **catches it in his left hand** without looking. 4–8 s: He turns slowly, now holding **two swords**, and takes a calm fighting stance. The soldiers still standing back away.
 - **Dialogue:** none
-- **Sound:** A rapid storm of clangs, then sudden silence, only groans and wind.
-- **Music cue:** The drums peak and cut to silence.
+- **Sound:** A sword spinning, a sharp catch, steel ringing.
+- **Music cue:** The drums build.
 - **Attach:** Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-A spinning enemy sword flies through the air and Devansh catches it in his left hand, now holding two swords. In one continuous take he moves through the last eight masked soldiers like a whirlwind, knocking every weapon out of their hands. He stops in the centre of the valley, calm, two swords lowered, while all the soldiers lie around him in the dust, groaning, their weapons scattered everywhere. He is unhurt. Camera: One continuous take moving with him.
+Medium shot, slow push-in. A sword spins through the air toward Devansh and he catches it by the handle in his left hand without looking. He turns slowly, now holding a sword in each hand, and takes a calm, powerful fighting stance. In the background a few masked soldiers back away in fear. Camera: Slow push-in.
 No dialogue. Nobody speaks.
-Audio: A rapid storm of clangs, then sudden silence, only groans and wind.
+Audio: A sword spinning, a sharp catch, steel ringing.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 10: The giant  (`o1a_10.mp4`)
+## PART 1A · SHOT 10: All down  (`o1a_10.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Slow crane up and back.
+- **Action:** 0–8 s: Silence. Devansh stands calm in the centre of the valley, two swords lowered, sunrise behind him. **All the soldiers lie around him in the dust**, groaning, their weapons scattered everywhere. Dust settles; the blue ribbon slowly comes to rest.
+- **Dialogue:** none
+- **Sound:** Wind, soft groans, a sword falling flat in the dust.
+- **Music cue:** The drums cut to silence.
+- **Attach:** Devansh
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
+Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
+Wide shot, slow crane up and back. Devansh stands calm in the centre of a dusty valley at sunrise, holding two swords lowered at his sides, breathing steadily. All around him masked soldiers in black iron armour lie on the ground in the dust, groaning, their swords, spears and broken shields scattered everywhere. Dust slowly settles. A blue silk ribbon on his sword hilt comes to rest. Camera: Slow crane up and back.
+No dialogue. Nobody speaks.
+Audio: Wind, soft groans, a sword falling flat in the dust.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1A · SHOT 11: The giant  (`o1a_11.mp4`)
 - **Type:** LOW WIDE, action (the last enemy)
 - **Camera:** Low angle from the ground.
-- **Action:** 0–3 s: The last enemy, their general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh slides under it on his knees; the axe hits the ground and cracks it. 6–8 s: Devansh strikes the axe handle with his sword: it **shatters in a burst of sparks** and the giant falls back into the dust.
+- **Action:** 0–3 s: The last enemy, their general, a giant in black armour, swings a huge axe down at him. 3–6 s: Devansh **blocks with both swords crossed**: the axe **shatters in a burst of sparks**. 6–8 s: The giant falls back into the dust.
 - **Dialogue:** none
-- **Sound:** A huge metal crash, the ground cracking, a heavy thud.
+- **Sound:** A huge metal crash, a heavy thud.
 - **Music cue:** Braam hit.
 - **Attach:** Devansh
 
@@ -291,14 +312,14 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver armour under saffron flags facing an invading army in black iron armour with iron face masks.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Low angle: a giant enemy general in black iron armour and an iron mask swings a huge battle axe down. Devansh slides under it on his knees; the axe slams into the earth and cracks it. Devansh spins and strikes the axe handle with his sword; the axe shatters in a burst of bright sparks and the giant falls backwards into the dust, unharmed but defeated. Camera: Low angle from the ground.
+Low angle shot. A giant enemy general in black iron armour and an iron mask swings a huge battle axe down at Devansh. Devansh raises his two swords crossed above his head and blocks it; the axe shatters into pieces in a burst of bright sparks, and the giant falls backwards into the dust, unharmed but defeated. Only these two people in frame. Camera: Low angle from the ground.
 No dialogue. Nobody speaks.
-Audio: A huge metal crash, the ground cracking, a heavy thud.
+Audio: A huge metal crash, a heavy thud.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 11: Go home  (`o1a_11.mp4`)
+## PART 1A · SHOT 12: Go home  (`o1a_12.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh, sword lowered.
 - **Action:** 0–3 s: The giant lies in the dust, his mask fallen. Devansh's sword points at him... then he **lowers it**. Mercy: this is who he is. 3–8 s:
@@ -319,7 +340,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 12: The hero returns  (`o1a_12.mp4`)
+## PART 1A · SHOT 13: The hero returns  (`o1a_13.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Tracking with the horse through the gopuram.
 - **Action:** Rudrapura. 0–8 s: Devansh rides through the giant gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; people cheer, children of the city wave saffron cloth from the rooftops.
@@ -339,7 +360,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 13: His name  (`o1a_13.mp4`)
+## PART 1A · SHOT 14: His name  (`o1a_14.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Low angle on the herald at the palace steps.
 - **Action:** 0–3 s: On the palace steps, the royal herald lifts his brass horn and blows. 3–8 s: He announces. **This is the name reveal:** Mitra adds the title *"DEVANSH"* in the edit.
@@ -360,7 +381,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 14: Her smile  (`o1a_14.mp4`)
+## PART 1A · SHOT 15: Her smile  (`o1a_15.mp4`)
 - **Type:** WIDE + CLOSE-UPS, action (ALREADY MADE: gA.mp4)
 - **Camera:** Throne wide, then her close-up, then his.
 - **Action:** 0–3 s: The golden throne hall. **KING SURYAVARDHAN** on the throne; **TARA** behind him. Devansh kneels, hand on his heart. 3–6 s: Tara looks at him and **smiles shyly**. 6–8 s: He looks up and smiles back. *Nani already made this clip (gA.mp4); generate it again only if you want a new take.*
@@ -382,7 +403,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 15: The morning ride  (`o1a_15.mp4`)
+## PART 1A · SHOT 16: The morning ride  (`o1a_16.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Tracking beside the horse.
 - **Action:** Days later, early morning. 0–8 s: Devansh rides his white horse slowly along a forest path of flowering trees. **Tara sits sideways in front of him**, his arms on the reins on either side of her. Golden sunbeams through the mist, petals drifting. She laughs at something he says.
@@ -403,7 +424,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 16: One flower  (`o1a_16.mp4`)
+## PART 1A · SHOT 17: One flower  (`o1a_17.mp4`)
 - **Type:** CLOSE-UP, action
 - **Camera:** Close on Tara, then her point of view up into the tree.
 - **Action:** 0–4 s: Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: Behind her, Devansh notices where she is looking. He pulls the reins and **the horse stops**.
@@ -424,7 +445,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 17: He climbs  (`o1a_17.mp4`)
+## PART 1A · SHOT 18: He climbs  (`o1a_18.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Wide, then low angle up the tree trunk.
 - **Action:** 0–3 s: Devansh jumps down from the horse and **helps Tara down**, his hands at her waist; she lands lightly beside him. 3–8 s: He leans his sword belt against the trunk and starts to **climb the tree** while she watches from below.
@@ -445,7 +466,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 18: Use an arrow  (`o1a_18.mp4`)
+## PART 1A · SHOT 19: Use an arrow  (`o1a_19.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara standing under the tree, looking up.
 - **Action:** 0–3 s: Tara watches him climb, half worried, half teasing. 3–8 s:
@@ -466,7 +487,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 19: For you, I climb  (`o1a_19.mp4`)
+## PART 1A · SHOT 20: For you, I climb  (`o1a_20.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh among the branches, looking down at her.
 - **Action:** 0–3 s: Halfway up, among the blossoms, Devansh looks down at her and smiles. 3–8 s:
@@ -487,7 +508,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 20: The flower  (`o1a_20.mp4`)
+## PART 1A · SHOT 21: The flower  (`o1a_21.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** From below, then following his jump.
 - **Action:** 0–4 s: He reaches the top and **gently picks the golden flower**, careful not to bruise it. 4–8 s: He jumps down lightly in front of her, hiding the flower behind his back.
@@ -507,7 +528,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 21: Behind her ear  (`o1a_21.mp4`)
+## PART 1A · SHOT 22: Behind her ear  (`o1a_22.mp4`)
 - **Type:** CLOSE TWO-SHOT, action
 - **Camera:** Very close, slow.
 - **Action:** 0–4 s: Standing face to face under the tree, he gently **moves her hair aside** with his fingers. 4–8 s: He tucks the golden flower behind her ear. Tara **blushes** and lowers her eyes, smiling.
@@ -528,7 +549,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 22: When you blush  (`o1a_22.mp4`)
+## PART 1A · SHOT 23: When you blush  (`o1a_23.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh, face to face with her.
 - **Action:** 0–3 s: He looks up at her, completely lost. 3–8 s:
@@ -549,7 +570,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 23: Water magic  (`o1a_23.mp4`)
+## PART 1A · SHOT 24: Water magic  (`o1a_24.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Medium two-shot standing, then follow the water ribbon to him.
 - **Action:** 0–2 s: Still blushing, Tara steps back with a mischievous smile and takes the small silver water flask from her waist. 2–5 s: She opens it and draws a circle with one finger: **the water rises out and flows through the air like a glowing ribbon**, sparkling in the sunbeams, curling around Devansh. 5–8 s: She flicks her finger and the ribbon **splashes on his face**. He freezes, dripping, stunned.
@@ -570,7 +591,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1A · SHOT 24: Catch me  (`o1a_24.mp4`)
+## PART 1A · SHOT 25: Catch me  (`o1a_25.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Crane up as they run.
 - **Action:** 0–8 s: Tara turns and runs laughing through the trees; floating ribbons of water follow her fingers and she flicks them at him. Devansh chases her, laughing, blocking the water with his hands. Petals rain down. The camera rises above the blossoming forest. **END OF PART 1A.**
@@ -1753,7 +1774,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 - Part 3: the Episode 3 swagger groove and orchestra at full power, silence for "Mercy", the music box for the three names, and the cosmic choir for the stars.
 
 ## Teaser Shorts
-- Part 1A: Short A = the fight against 30 soldiers + "Commander Devansh has returned!" (shots 1–13). Short B = the flower: "Arrows are for enemies. For you... I climb." + the blush + the water magic (shots 15–24).
+- Part 1A: Short A = the fight against 30 soldiers + "Commander Devansh has returned!" (shots 1–14). Short B = the flower: "Arrows are for enemies. For you... I climb." + the blush + the water magic (shots 16–25).
 - Part 1B: her father's promise + the king falls (shots 1–5).
 - Part 2: "I broke no promise" → the ash → golden eyes (shots 12, 16, 19).
 - Part 3: "You broke your own law. My family paid." → the spear breaks (shots 6–9).

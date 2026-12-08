@@ -426,8 +426,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## PART 1A · SHOT 17: He climbs  (`o1a_17.mp4`)
 - **Type:** WIDE, action
-- **Camera:** Low angle up the tree trunk.
-- **Action:** 0–3 s: Devansh jumps down from the horse, leaving Tara on it. 3–8 s: He takes off his sword belt, grips the trunk and starts to **climb the tree**.
+- **Camera:** Wide, then low angle up the tree trunk.
+- **Action:** 0–3 s: Devansh jumps down from the horse and **helps Tara down**, his hands at her waist; she lands lightly beside him. 3–8 s: He leans his sword belt against the trunk and starts to **climb the tree** while she watches from below.
 - **Dialogue:** none
 - **Sound:** Leaves rustling, bark creaking.
 - **Music cue:** Playful pizzicato strings.
@@ -438,7 +438,7 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Devansh jumps down from the white horse, leaving Tara sitting on it, walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara watches from the horse, surprised. Camera: Low angle up the tree trunk.
+Devansh jumps down from the white horse and gently helps Tara down; she lands lightly on the grass beside him. He walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara stands below beside the horse, watching, surprised. Camera: Wide, then low angle up the tree trunk.
 No dialogue. Nobody speaks.
 Audio: Leaves rustling, bark creaking.
 No background music.
@@ -447,7 +447,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## PART 1A · SHOT 18: Use an arrow  (`o1a_18.mp4`)
 - **Type:** CLOSE-UP, dialogue
-- **Camera:** Close on Tara on the horse, looking up.
+- **Camera:** Close on Tara standing under the tree, looking up.
 - **Action:** 0–3 s: Tara watches him climb, half worried, half teasing. 3–8 s:
 - **Dialogue:** **TARA** *(teasing, a playful smile)*: "Commander... you could just use an arrow."
 - **Sound:** Leaves rustling above.
@@ -458,7 +458,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Close-up of Tara sitting on the white horse, looking up toward the treetop with a playful teasing smile as she speaks. Camera: Close on Tara on the horse, looking up.
+Close-up of Tara standing under a flowering tree, looking up toward the treetop with a playful teasing smile as she speaks, petals drifting around her. Camera: Close on Tara standing under the tree, looking up.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Tara, teasing, a playful smile: "Commander... you could just use an arrow."
 Audio: Leaves rustling above.
@@ -490,7 +490,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ## PART 1A · SHOT 20: The flower  (`o1a_20.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** From below, then following his jump.
-- **Action:** 0–4 s: He reaches the top and **gently picks the golden flower**, careful not to bruise it. 4–8 s: He jumps down lightly and walks back to her, hiding the flower behind his back.
+- **Action:** 0–4 s: He reaches the top and **gently picks the golden flower**, careful not to bruise it. 4–8 s: He jumps down lightly in front of her, hiding the flower behind his back.
 - **Dialogue:** none
 - **Sound:** A branch swaying, a soft landing.
 - **Music cue:** Harp.
@@ -500,7 +500,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-High in a flowering tree Devansh reaches out and gently picks a single golden champa flower. Then he jumps down lightly to the ground and walks back toward the white horse, smiling, hiding the flower behind his back. Camera: From below, then following his jump.
+High in a flowering tree Devansh reaches out and gently picks a single golden champa flower. Then he jumps down lightly onto the grass in front of Tara, smiling, hiding the flower behind his back. Camera: From below, then following his jump.
 No dialogue. Nobody speaks.
 Audio: A branch swaying, a soft landing.
 No background music.
@@ -510,7 +510,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ## PART 1A · SHOT 21: Behind her ear  (`o1a_21.mp4`)
 - **Type:** CLOSE TWO-SHOT, action
 - **Camera:** Very close, slow.
-- **Action:** 0–4 s: Standing beside the horse, he gently **moves her hair aside** with his fingers. 4–8 s: He tucks the golden flower behind her ear. Tara **blushes** and lowers her eyes, smiling.
+- **Action:** 0–4 s: Standing face to face under the tree, he gently **moves her hair aside** with his fingers. 4–8 s: He tucks the golden flower behind her ear. Tara **blushes** and lowers her eyes, smiling.
 - **Dialogue:** none
 - **Sound:** Wind, birds, her soft breath.
 - **Music cue:** Love theme, tender.
@@ -521,7 +521,7 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Very close two-shot: Devansh stands beside the horse and gently moves a lock of Tara's hair aside with his fingers, then tucks a golden champa flower behind her ear. Tara blushes, cheeks pink, lowers her eyes and smiles shyly. Camera: Very close, slow.
+Very close two-shot under a flowering tree: Devansh and Tara stand face to face. He gently moves a lock of her hair aside with his fingers, then tucks a golden champa flower behind her ear. Tara blushes, cheeks pink, lowers her eyes and smiles shyly. Petals drift between them. Camera: Very close, slow.
 No dialogue. Nobody speaks.
 Audio: Wind, birds, her soft breath.
 No background music.
@@ -530,7 +530,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## PART 1A · SHOT 22: When you blush  (`o1a_22.mp4`)
 - **Type:** CLOSE-UP, dialogue
-- **Camera:** Close on Devansh, looking up at her.
+- **Camera:** Close on Devansh, face to face with her.
 - **Action:** 0–3 s: He looks up at her, completely lost. 3–8 s:
 - **Dialogue:** **DEVANSH** *(soft, honest, smiling)*: "You look even more beautiful when you blush."
 - **Sound:** Birdsong.
@@ -541,7 +541,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Close-up of Devansh looking up at someone sitting on a horse, his eyes full of love and wonder, smiling softly as he speaks. Camera: Close on Devansh, looking up at her.
+Close-up of Devansh standing under a flowering tree, looking down into someone's eyes just in front of him, his eyes full of love and wonder, smiling softly as he speaks. Camera: Close on Devansh, face to face with her.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Devansh, soft, honest, smiling: "You look even more beautiful when you blush."
 Audio: Birdsong.
@@ -551,8 +551,8 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## PART 1A · SHOT 23: Water magic  (`o1a_23.mp4`)
 - **Type:** MEDIUM, action
-- **Camera:** Medium on both, then the water toward him.
-- **Action:** 0–3 s: Tara bites her lip, eyes sparkling with mischief. She opens her small silver water flask. 3–8 s: With a flick of her finger, **the water rises out in a glowing, flowing ribbon** through the air, curls around him... and **splashes on his face**. He freezes, dripping, stunned.
+- **Camera:** Medium two-shot standing, then follow the water ribbon to him.
+- **Action:** 0–2 s: Still blushing, Tara steps back with a mischievous smile and takes the small silver water flask from her waist. 2–5 s: She opens it and draws a circle with one finger: **the water rises out and flows through the air like a glowing ribbon**, sparkling in the sunbeams, curling around Devansh. 5–8 s: She flicks her finger and the ribbon **splashes on his face**. He freezes, dripping, stunned.
 - **Dialogue:** none
 - **Sound:** A magical shimmer, a splash, her burst of laughter.
 - **Music cue:** A playful magic sparkle.
@@ -563,7 +563,7 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
-Tara, sitting on the horse, smiles mischievously, opens a small silver water flask and flicks her finger; the water rises out of the flask in a glowing flowing ribbon that curls through the air in the sunlight and splashes onto Devansh's face. He freezes, dripping and surprised, then starts to laugh. Tara laughs out loud. Camera: Medium on both, then the water toward him.
+Under a flowering tree, Tara steps back from Devansh with a mischievous smile, takes a small silver water flask from her waist and opens it. She draws a circle in the air with one finger and the water rises out of the flask, flowing through the air like a glowing sparkling ribbon in the sunbeams, curling around Devansh. She flicks her finger and the water splashes gently onto his face. He freezes, dripping and surprised, then starts to laugh. Tara laughs out loud. Camera: Medium two-shot standing, then follow the water ribbon to him.
 No dialogue. Nobody speaks.
 Audio: A magical shimmer, a splash, her burst of laughter.
 No background music.
@@ -573,7 +573,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ## PART 1A · SHOT 24: Catch me  (`o1a_24.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Crane up as they run.
-- **Action:** 0–8 s: Tara slips down from the horse and runs laughing through the trees; floating ribbons of water follow her fingers and she flicks them at him. Devansh chases her, laughing, blocking the water with his hands. Petals rain down. The camera rises above the blossoming forest. **END OF PART 1A.**
+- **Action:** 0–8 s: Tara turns and runs laughing through the trees; floating ribbons of water follow her fingers and she flicks them at him. Devansh chases her, laughing, blocking the water with his hands. Petals rain down. The camera rises above the blossoming forest. **END OF PART 1A.**
 - **Dialogue:** none
 - **Sound:** Laughter, splashing, the wind in the trees.
 - **Music cue:** The love theme at full, then a soft ending.
@@ -584,7 +584,7 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses magic, soft blue light and glowing petals swirl from her palms.
-Tara slips down from the horse and runs laughing between the flowering trees, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest. Camera: Crane up as they run.
+Tara turns and runs laughing between the flowering trees, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest. Camera: Crane up as they run.
 No dialogue. Nobody speaks.
 Audio: Laughter, splashing, the wind in the trees.
 No background music.

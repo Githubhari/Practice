@@ -1741,6 +1741,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## Ending of each part (Mitra adds in the edit)
 - **Part 1A** opens cold on the fight (Devansh alone against 30 soldiers, ~30 s, cut on the drums), the name *"DEVANSH"* lands on the herald's line, and it ends on the crane shot over the blossoming forest, their laughter, then *"PART 1B: THE KING'S PROMISE"*.
+- **Part 1B (to be finalised by Nani):** add a short action sequence where TARA shows she is a strong warrior and the most powerful magician. Story first, then shots.
 - **Part 1B** ends on Dhurjaya's line, then black and the text *"PART 2: THE NIGHT OF ASHES"*.
 - **Part 2** ends on his golden eyes opening: text *"PART 3: RAKTAASUR"*.
 - **Part 3** ends on the Maharshi's tear, then the crimson moon and the title *"RAKTAASUR"*, then *"THE HIDDEN PRINCE"*.

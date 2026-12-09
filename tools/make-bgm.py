@@ -259,9 +259,59 @@ def c_tick():
     t = tt(0.05); return np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 90) * 0.4
 
 
+def c_clink():  # coin into slot
+    t = tt(0.35); s = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in ((2637, 1, 14), (3951, .6, 18), (5274, .3, 24)))
+    return s * 0.22
+
+
+def c_beep():
+    t = tt(0.12); return np.sin(2 * np.pi * 1320 * t) * np.minimum(1, t / .005) * np.minimum(1, (0.12 - t) / .01) * 0.18
+
+
+def c_rattle(d=1.4):  # shaking a metal box full of stuff
+    t = tt(d); out = np.zeros_like(t)
+    for i in range(int(d * 14)):
+        a = int((i / 14 + rng.uniform(0, .02)) * SR); h = sfx_hit()[:int(.12 * SR)] * .35 + sfx_clang()[:int(.12 * SR)] * .25
+        out[a:a + len(h)] += h[:len(out) - a]
+    n = lowpass(rng.standard_normal(len(t)), 6) * 0.25 * np.abs(np.sin(2 * np.pi * 7 * t))
+    return (out + n) * np.minimum(1, (d - t) / .1)
+
+
+def c_creak(d=1.0):
+    t = tt(d); f = 140 + 60 * np.sin(2 * np.pi * 1.3 * t) + 30 * t
+    ph = 2 * np.pi * np.cumsum(f) / SR; s = sum(np.sin(k * ph) / k for k in range(1, 10))
+    s *= (0.6 + 0.4 * (np.sin(2 * np.pi * 23 * t) > 0)) * np.sin(np.pi * t / d)
+    return s * 0.12
+
+
+def c_crash():  # heavy machine slams the floor
+    d = 1.2; t = tt(d); f = 40 + 120 * np.exp(-t * 18)
+    boom = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 4) * 1.0
+    n = lowpass(rng.standard_normal(len(t)), 5) * np.exp(-t * 7) * 2.0
+    c = np.zeros_like(t); g = sfx_clang(); c[:len(g)] += g * 1.4
+    return (boom + n + c) * 0.7
+
+
+def c_jackpot():  # snacks cascading out + bright arpeggio
+    d = 1.8; out = np.zeros(int(d * SR))
+    for i in range(22):
+        a = int((i * 0.065 + rng.uniform(0, .02)) * SR); h = sfx_pop() * rng.uniform(.5, 1)
+        out[a:a + len(h)] += h[:len(out) - a]
+    for i, m in enumerate((76, 79, 84, 88, 91)):
+        b = bell(m, 0.8) * 0.3; a = int(i * 0.09 * SR); out[a:a + len(b)] += b[:len(out) - a]
+    return out
+
+
+def c_tweet():  # dizzy birds
+    d = 1.0; t = tt(d); f = 2800 + 700 * np.sin(2 * np.pi * 9 * t)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * ((t % 0.25) < 0.12) * 0.1
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
-       'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick}
+       'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
+       'CLINK': c_clink, 'BEEP': c_beep, 'RATTLE': c_rattle, 'CREAK': c_creak, 'CRASH': c_crash,
+       'JACKPOT': c_jackpot, 'TWEET': c_tweet}
 
 
 # ---------- composition ----------

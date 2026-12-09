@@ -79,3 +79,17 @@ His name is revealed next Wednesday. Full story on the channel ▶ The Hidden Pr
 #shorts #TheHiddenPrince #Raktaasur #VillainOrigin #AnimatedStory #LoveStory
 ```
 Pinned comment: "What do you think happened to the princess? 👇"
+
+---
+
+# Quizzes (Community tab, or a poll in the Shorts)
+Post one every 1–2 days after the episode. The correct answer is marked ✅ (YouTube's quiz post lets you mark it and add an explanation).
+
+1. **How many years did Raktaasur give his general to find the prince?** A) 10 · B) 18 ✅ · C) 60 · D) 2
+   Explanation: "Eighteen years I gave you." Watch Episode 3!
+2. **How many days are left to find the hidden prince?** A) 18 · B) 30 · C) 60 ✅ · D) 100
+3. **What rose from Raktaasur's bath water?** A) A sword · B) A red thread ✅ · C) A crown · D) A flower
+4. **What colour is the moon over Raktaasur's kingdom?** A) Silver · B) Gold · C) Blood red ✅ · D) Blue
+5. **Before he became Raktaasur, he was a…** A) Thief · B) Priest · C) Commander ✅ · D) Farmer (answer revealed in the post-credit scene)
+6. **Poll, no right answer (post on Monday):** What do you think Raktaasur's real name is? A) Vikram · B) Devansh · C) Aryan · D) Rudra
+   Reveal: next Wednesday in Origin Part 1A. Don't mark an answer; let people guess.

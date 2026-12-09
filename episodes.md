@@ -1,5 +1,7 @@
 # The Eraser War — episode log
 
+> **Retired on 9 Dec 2026.** The daily format is now the stick-man series: see `stick-series.md`. This file is kept as the log of the Eraser War episodes.
+
 One 40-second pencil-sketch video per day, uploaded by the creator at 6:30 PM IST.
 Topic is always **The Eraser War**: notebook doodles fighting, and an artist's eraser/pencil interfering.
 Mix of **continuing** episodes (pick up from the last one) and **standalone** episodes (a fresh fight on a new page, possibly new doodles), roughly alternating, never three standalones in a row.

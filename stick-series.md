@@ -1,0 +1,34 @@
+# Scratch's Bad Day: stick-man series (the only daily format)
+
+Wordless stick-figure slapstick Shorts. One per day, uploaded by the creator at 6:30 PM IST.
+Black stick figures on a clean white room, smooth physical comedy, sound effects and music, **no words anywhere**
+(no captions, no dialogue, no signs with text; the symbols `!` and `?` in bubbles are fine). No narration.
+
+## Rules
+- Vertical 9:16, 1080×1920, about 22–35 s, and it loops: the last frame flows back into the first.
+- Hook in the first second: something already happening (a coin flip, a fall, a chase), not an empty room.
+- One simple everyday goal for Scratch (get a snack, catch a bus, take a selfie, open a door), escalating failures in threes,
+  a near-miss, someone else succeeding effortlessly, and a final payoff where it goes worst for Scratch.
+- Every episode is a new situation and setting; never repeat a gag. Vary the side character (kid, granny, cat, dog, office worker).
+- Keep the action in the middle; YouTube's buttons cover the right edge and the bottom ~25%.
+- Original characters only. The style is the stick-figure genre; never copy another channel's characters, gags or look.
+
+## Cast
+- **Scratch**: black stick man with a red headband whose tails flow behind him (verlet physics). Determined, unlucky, never gives up.
+- Side characters are smaller or marked with one colour accessory (the kid has a yellow cap). Add new ones the same way.
+
+## How an episode is made
+- Engine and Ep 1: `stick/ep01-vending.html`. A new episode is a copy at `stick/epNN-<slug>.html` with a new props section and story
+  (everything after `/* ================= episode:` up to `/* ================= loop, render, controls`).
+- Engine features: `mkC` rig with poses `P` (absolute limb angles from straight down, + = toward the facing side), `gait` (walk/run),
+  `pose`/`tw`/`set`/`once`/`arc` tweens, `camTo`/`onHead` camera, `bubble('!'|'?')`, `burst`, `dust`, `puff`, `impactT` (inverted
+  impact frames), `blur` motion trails, `shk` screen shake, eyes (`dot wide happy squint angry flat x`, `front:true` looks at the camera), `sweat`, `dazed` stars.
+- Sound: `sfx('NAME')` cues and `hush(seconds)` (music drops out). Names live in `tools/make-bgm.py` `SFX`
+  (HEAVEN DUNDUN WHOOSH SLOWMO THUD SCREECH SQUISH CRICKET WHISTLE DING BOING WAH SPLAT POP TICK CLINK BEEP RATTLE CREAK CRASH JACKPOT TWEET);
+  add new synthesized ones there when needed.
+- Render: `node tools/render-video.js /abs/stick/epNN-<slug>.html /abs/videos/stick/scratch-<slug>-epNN.mp4` (-14 LUFS, true peak below -1 dBFS).
+
+## Episodes
+| # | Title | Story |
+|---|-------|-------|
+| 1 | The Vending Machine | Scratch's snack gets stuck. Taps, a kick (hops holding his foot), a flying kick (bounces off, somersaults, dazed), a shake (the machine nearly falls on him). A kid taps once and gets a jackpot tower of snacks. Scratch taps gently; the machine falls flat on him and his stuck snack finally drops onto his twitching leg. |

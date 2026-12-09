@@ -1,0 +1,60 @@
+{
+  "episode": 4,
+  "title": "Tic-Tac-Toe",
+  "style": "human storyteller: deep, slow, warm, a little mysterious; stretch the pauses on '...'",
+  "loop_note": "'Round two...' runs straight back into 'Page eighty-eight.'",
+  "lines": [
+    {
+      "t": 0.0,
+      "text": "Page eighty-eight."
+    },
+    {
+      "t": 1.4,
+      "text": "Then the artist got bored..."
+    },
+    {
+      "t": 4.3,
+      "text": "Tic-tac-toe, for the page."
+    },
+    {
+      "t": 6.1,
+      "text": "Scratch took the middle."
+    },
+    {
+      "t": 8.7,
+      "text": "Then... set a trap."
+    },
+    {
+      "t": 10.7,
+      "text": "Smudge took two turns."
+    },
+    {
+      "t": 13.7,
+      "text": "And called it a win."
+    },
+    {
+      "t": 14.9,
+      "text": "The artist saw everything."
+    },
+    {
+      "t": 18.3,
+      "text": "Scratch's turn."
+    },
+    {
+      "t": 19.5,
+      "text": "Three in a row..."
+    },
+    {
+      "t": 20.7,
+      "text": "a line too far."
+    },
+    {
+      "t": 22.3,
+      "text": "Best of three?"
+    },
+    {
+      "t": 26.0,
+      "text": "Round two..."
+    }
+  ]
+}

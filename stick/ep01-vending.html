@@ -142,12 +142,13 @@ function drawMachine(){
   ctx.restore();}
 
 /* --- scene dressing --- */
+let NOCLOCK=false;
 function drawRoom(){
   ctx.fillStyle='#fbfbf7';ctx.fillRect(-400,-400,W+800,FLOOR+400);
   ctx.fillStyle='#ececf0';ctx.fillRect(-400,FLOOR,W+800,H);
   pl([[-400,FLOOR-30],[W+400,FLOOR-30]],4,'#dddde3');pl([[-400,FLOOR],[W+400,FLOOR]],7);
-  circ(250,640,62,'#fff',6);for(let i=0;i<12;i++){const a=i*TAU/12;pl([[250+Math.cos(a)*48,640+Math.sin(a)*48],[250+Math.cos(a)*54,640+Math.sin(a)*54]],4);}
-  pl([[250,640],[250+Math.cos(clock*.6)*40,640+Math.sin(clock*.6)*40]],6);pl([[250,640],[250+Math.cos(clock*.05-1)*28,640+Math.sin(clock*.05-1)*28]],7);circ(250,640,6,INK);
+  if(!NOCLOCK){circ(250,640,62,'#fff',6);for(let i=0;i<12;i++){const a=i*TAU/12;pl([[250+Math.cos(a)*48,640+Math.sin(a)*48],[250+Math.cos(a)*54,640+Math.sin(a)*54]],4);}
+  pl([[250,640],[250+Math.cos(clock*.6)*40,640+Math.sin(clock*.6)*40]],6);pl([[250,640],[250+Math.cos(clock*.05-1)*28,640+Math.sin(clock*.05-1)*28]],7);circ(250,640,6,INK);}
   rr(890,FLOOR-170,110,170,10,'#9aa3ad',6);rr(880,FLOOR-190,130,26,10,'#7a838d',6);pl([[920,FLOOR-150],[920,FLOOR-20]],4,'#7a838d');pl([[970,FLOOR-150],[970,FLOOR-20]],4,'#7a838d');
   ell(M.x+M.w/2,FLOOR+4,M.w*.62,14,'rgba(20,20,20,.1)');}
 
@@ -298,6 +299,13 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!paused)u
 const pb=document.getElementById('play');pb.addEventListener('click',()=>{paused=!paused;pb.textContent=paused?'Play':'Pause';});
 document.getElementById('restart').addEventListener('click',restart);
 fit();restart();
+window.__thumb=()=>{ /* thumbnail still: open with ?render, then call __thumb() */
+  M.tilt=-.42;M.stuck=1;Object.assign(scratch,{x:235,pose:{...P.lookUp},eyes:'wide',mouth:'o',sweat:1});Object.assign(cam,{x:430,y:1060,z:1.32});NOCLOCK=true;
+  scratch.tail=null;for(let i=0;i<90;i++){clock+=1/30;updTail(scratch,rig(scratch),1/30);}bubbles=[];render();const R=rig(scratch);bubbles=[{sym:'!',x:R.head[0]+10,y:R.head[1]-170,t:.4}];
+  const k=cv.width/W;ctx.setTransform(k,0,0,k,0,0);ctx.translate(W/2,H/2);ctx.scale(cam.z,cam.z);ctx.translate(-cam.x,-cam.y);drawBubbles();
+  ctx.setTransform(k,0,0,k,0,0);ctx.textAlign='center';ctx.lineJoin='round';
+  const T=(t,y,sz,fill)=>{ctx.font=`700 ${sz}px Fredoka, sans-serif`;ctx.lineWidth=sz*.22;ctx.strokeStyle=INK;ctx.strokeText(t,W/2,y);ctx.fillStyle=fill;ctx.fillText(t,W/2,y);};
+  T("DON'T TAP IT",300,150,'#fff');T('(he tapped it)',420,84,'#ffd23f');};
 if(!REN)requestAnimationFrame(frame);else render();
 }
 </script>

@@ -23,6 +23,11 @@ C = {
     "TARA": "Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver "
             "stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, "
             "silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.",
+    "TARAW": "Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny "
+             "silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a "
+             "warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for "
+             "riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her "
+             "waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.",
     "KING": "King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, "
             "maroon and gold royal robes, a thin cruel smile.",
     "VAJ": "Vajraketu: an arrogant storm god, towering and glowing, golden armour with lightning patterns, long white-gold hair floating "
@@ -135,22 +140,22 @@ PARTS = [
    None, "Soft hall echo.", "The love theme begins (piano + bansuri).", "King Suryavardhan, Tara, Devansh", ["GOOD", "TARA", "DEV"], "COURT",
    "In the golden throne hall, King Suryavardhan sits on the throne, Tara stands behind him. Devansh kneels before the throne with his hand on his heart. Tara looks at Devansh and smiles shyly, lowering her eyes. Devansh looks up at her and smiles back warmly."),
   # ---- the morning ride (the love story begins; the king lives on in Part 1A)
-  ("The morning ride", "WIDE, action", "Tracking beside the horse.",
-   "Days later, early morning. 0–8 s: Devansh rides his white horse slowly along a forest path of flowering trees. **Tara sits sideways in front of him**, his arms on the reins on either side of her. Golden sunbeams through the mist, petals drifting. She laughs at something he says.",
-   None, "Slow hooves, birdsong, her soft laugh.", "The love theme (bansuri + piano), gentle.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
-   "Early morning on a forest path of tall flowering trees. Devansh rides a white horse slowly; Tara sits sideways in front of him on the horse, his arms holding the reins on either side of her. Golden sunbeams shine through soft mist and pink petals drift down. Tara laughs softly, the wind in her hair."),
-  ("One flower", "CLOSE-UP, action", "Close on Tara, then her point of view up into the tree.",
-   "0–4 s: Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: Behind her, Devansh notices where she is looking. He pulls the reins and **the horse stops**.",
-   None, "Birdsong, the horse stopping, a soft snort.", "The music holds one note.", "Tara, Devansh", ["TARA", "DEV"], "FOREST",
-   "Close-up of Tara on the horse looking up at the blossoming trees with soft wonder; her gaze settles on one single golden champa flower high up on a branch, lit by a sunbeam. Behind her, Devansh follows her gaze, smiles, and gently pulls the reins so the horse stops."),
+  ("The morning ride", "WIDE, action", "Tracking beside the two horses.",
+   "Days later, early morning. 0–8 s: **Two horses side by side** on a forest path of flowering trees: Devansh on his white horse, **Tara on her own dark brown horse**, riding like a warrior queen in her blue riding saree and silver armour. Golden sunbeams through the mist, petals drifting. She glances at him and laughs at something he says.",
+   None, "Two horses' slow hooves, birdsong, her soft laugh.", "The love theme (bansuri + piano), gentle.", "Devansh, Tara (riding clothes)", ["DEV", "TARAW"], "FOREST",
+   "Early morning on a forest path of tall flowering trees. Two horses walk slowly side by side: Devansh rides a white horse, and Tara rides her own dark brown horse beside him, sitting tall and confident in the saddle like a warrior queen. Golden sunbeams shine through soft mist and pink petals drift down. Tara glances at Devansh and laughs softly, the wind in her hair. Each rides alone on their own horse."),
+  ("One flower", "CLOSE-UP, action", "Close on Tara on her horse, then her point of view up into the tree.",
+   "0–4 s: Riding, Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: On his horse beside her, Devansh notices where she is looking. He smiles and pulls the reins; **both horses stop**.",
+   None, "Birdsong, the horses stopping, a soft snort.", "The music holds one note.", "Tara (riding clothes), Devansh", ["TARAW", "DEV"], "FOREST",
+   "Close-up of Tara riding her dark brown horse, looking up at the blossoming trees with soft wonder; her gaze settles on one single golden champa flower high up on a branch, lit by a sunbeam. Beside her on his white horse, Devansh follows her gaze, smiles, and pulls the reins; both horses stop."),
   ("He climbs", "WIDE, action", "Wide, then low angle up the tree trunk.",
-   "0–3 s: Devansh jumps down from the horse and **helps Tara down**, his hands at her waist; she lands lightly beside him. 3–8 s: He leans his sword belt against the trunk and starts to **climb the tree** while she watches from below.",
-   None, "Leaves rustling, bark creaking.", "Playful pizzicato strings.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
-   "Devansh jumps down from the white horse and gently helps Tara down; she lands lightly on the grass beside him. He walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara stands below beside the horse, watching, surprised."),
+   "0–3 s: **Both jump down from their horses**, Tara as lightly as a warrior. 3–8 s: Devansh leans his sword belt against the trunk and starts to **climb the tree** while she watches from below, surprised.",
+   None, "Two soft landings, leaves rustling, bark creaking.", "Playful pizzicato strings.", "Devansh, Tara (riding clothes)", ["DEV", "TARAW"], "FOREST",
+   "Devansh and Tara both swing down from their own horses and land lightly on the grass. Devansh walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara stands below beside the two horses, watching, surprised."),
   ("Use your Shakti", "CLOSE-UP, dialogue", "Close on Tara standing under the tree, looking up.",
    "0–3 s: Tara watches him climb, half worried, half teasing. 3–8 s:",
    ("TARA", "Commander... you could just use your Shakti.", "teasing, a playful smile"),
-   "Leaves rustling above.", "—", "Tara", ["TARA"], "FOREST",
+   "Leaves rustling above.", "—", "Tara (riding clothes)", ["TARAW"], "FOREST",
    "Close-up of Tara standing under a flowering tree, looking up toward the treetop with a playful teasing smile as she speaks, petals drifting around her."),
   ("For you, I climb", "CLOSE-UP, dialogue", "Close on Devansh among the branches, looking down at her.",
    "0–3 s: Halfway up, among the blossoms, Devansh looks down at her and smiles. 3–8 s:",
@@ -163,7 +168,7 @@ PARTS = [
    "High in a flowering tree Devansh reaches out and gently picks a single golden champa flower. Then he jumps down lightly onto the grass in front of Tara, smiling, hiding the flower behind his back."),
   ("Behind her ear", "CLOSE TWO-SHOT, action", "Very close, slow.",
    "0–4 s: Standing face to face under the tree, he gently **moves her hair aside** with his fingers. 4–8 s: He tucks the golden flower behind her ear. Tara **blushes** and lowers her eyes, smiling.",
-   None, "Wind, birds, her soft breath.", "Love theme, tender.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
+   None, "Wind, birds, her soft breath.", "Love theme, tender.", "Devansh, Tara (riding clothes)", ["DEV", "TARAW"], "FOREST",
    "Very close two-shot under a flowering tree: Devansh and Tara stand face to face. He gently moves a lock of her hair aside with his fingers, then tucks a golden champa flower behind her ear. Tara blushes, cheeks pink, lowers her eyes and smiles shyly. Petals drift between them."),
   ("When you blush", "CLOSE-UP, dialogue", "Close on Devansh, face to face with her.",
    "0–3 s: He looks up at her, completely lost. 3–8 s:",
@@ -172,12 +177,12 @@ PARTS = [
    "Close-up of Devansh standing under a flowering tree, looking down into someone's eyes just in front of him, his eyes full of love and wonder, smiling softly as he speaks."),
   ("Water magic", "MEDIUM, action", "Medium two-shot standing, then follow the water ribbon to him.",
    "0–2 s: Still blushing, Tara steps back with a mischievous smile and takes the small silver water flask from her waist. 2–5 s: She opens it and draws a circle with one finger: **the water rises out and flows through the air like a glowing ribbon**, sparkling in the sunbeams, curling around Devansh. 5–8 s: She flicks her finger and the ribbon **splashes on his face**. He freezes, dripping, stunned.",
-   None, "A magical shimmer, a splash, her burst of laughter.", "A playful magic sparkle.", "Tara, Devansh", ["TARA", "DEV"], "FOREST",
+   None, "A magical shimmer, a splash, her burst of laughter.", "A playful magic sparkle.", "Tara (riding clothes), Devansh", ["TARAW", "DEV"], "FOREST",
    "Under a flowering tree, Tara steps back from Devansh with a mischievous smile, takes a small silver water flask from her waist and opens it. She draws a circle in the air with one finger and the water rises out of the flask, flowing through the air like a glowing sparkling ribbon in the sunbeams, curling around Devansh. She flicks her finger and the water splashes gently onto his face. He freezes, dripping and surprised, then starts to laugh. Tara laughs out loud."),
   ("Catch me", "WIDE, action", "Crane up as they run.",
    "0–8 s: Tara turns and runs laughing through the trees; floating ribbons of water follow her fingers and she flicks them at him. Devansh chases her, laughing, blocking the water with his hands. Petals rain down. The camera rises above the blossoming forest. **END OF PART 1A.**",
-   None, "Laughter, splashing, the wind in the trees.", "The love theme at full, then a soft ending.", "Devansh, Tara", ["DEV", "TARA"], "FOREST",
-   "Tara turns and runs laughing between the flowering trees, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest."),
+   None, "Laughter, splashing, the wind in the trees.", "The love theme at full, then a soft ending.", "Devansh, Tara (riding clothes)", ["DEV", "TARAW"], "FOREST",
+   "Tara turns and runs laughing between the flowering trees past the two grazing horses, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest."),
  ]),
  ("PART 1B: THE KING'S PROMISE", "A king keeps his promise, a kingdom loses its king, and the days of love before the darkness.", [
   # ---- the promise and the sudden end
@@ -480,7 +485,7 @@ def main():
            "",
            "## Character images (make these first in Gemini, attach them to every shot they appear in)",
            ]
-    imgs = [("Devansh (commander)", "DEV"), ("Devansh (changed)", "DEVR"), ("Tara", "TARA"), ("King Suryavardhan", "GOOD"),
+    imgs = [("Devansh (commander)", "DEV"), ("Devansh (changed)", "DEVR"), ("Tara", "TARA"), ("Tara (riding clothes, Part 1A forest)", "TARAW"), ("King Suryavardhan", "GOOD"),
             ("The royal herald", "HERALD"), ("The enemy captain", "CAPTAIN"), ("King Dhurjaya", "KING"),
             ("Vajraketu", "VAJ"), ("The old flower woman", "AMMA")]
     for name, k in imgs:

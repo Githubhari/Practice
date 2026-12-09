@@ -33,6 +33,10 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 ```
+**Tara (riding clothes, Part 1A forest):**
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+```
 **King Suryavardhan:**
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. a kind noble Indian king, about 55, warm smile, grey-streaked beard, white and gold royal robes, a simple gold crown.
@@ -385,42 +389,42 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## PART 1A · SHOT 15: The morning ride  (`o1a_15.mp4`)
 - **Type:** WIDE, action
-- **Camera:** Tracking beside the horse.
-- **Action:** Days later, early morning. 0–8 s: Devansh rides his white horse slowly along a forest path of flowering trees. **Tara sits sideways in front of him**, his arms on the reins on either side of her. Golden sunbeams through the mist, petals drifting. She laughs at something he says.
+- **Camera:** Tracking beside the two horses.
+- **Action:** Days later, early morning. 0–8 s: **Two horses side by side** on a forest path of flowering trees: Devansh on his white horse, **Tara on her own dark brown horse**, riding like a warrior queen in her blue riding saree and silver armour. Golden sunbeams through the mist, petals drifting. She glances at him and laughs at something he says.
 - **Dialogue:** none
-- **Sound:** Slow hooves, birdsong, her soft laugh.
+- **Sound:** Two horses' slow hooves, birdsong, her soft laugh.
 - **Music cue:** The love theme (bansuri + piano), gentle.
-- **Attach:** Devansh, Tara
+- **Attach:** Devansh, Tara (riding clothes)
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
-Early morning on a forest path of tall flowering trees. Devansh rides a white horse slowly; Tara sits sideways in front of him on the horse, his arms holding the reins on either side of her. Golden sunbeams shine through soft mist and pink petals drift down. Tara laughs softly, the wind in her hair. Camera: Tracking beside the horse.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Early morning on a forest path of tall flowering trees. Two horses walk slowly side by side: Devansh rides a white horse, and Tara rides her own dark brown horse beside him, sitting tall and confident in the saddle like a warrior queen. Golden sunbeams shine through soft mist and pink petals drift down. Tara glances at Devansh and laughs softly, the wind in her hair. Each rides alone on their own horse. Camera: Tracking beside the two horses.
 No dialogue. Nobody speaks.
-Audio: Slow hooves, birdsong, her soft laugh.
+Audio: Two horses' slow hooves, birdsong, her soft laugh.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
 ## PART 1A · SHOT 16: One flower  (`o1a_16.mp4`)
 - **Type:** CLOSE-UP, action
-- **Camera:** Close on Tara, then her point of view up into the tree.
-- **Action:** 0–4 s: Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: Behind her, Devansh notices where she is looking. He pulls the reins and **the horse stops**.
+- **Camera:** Close on Tara on her horse, then her point of view up into the tree.
+- **Action:** 0–4 s: Riding, Tara looks up at the trees. Thousands of blossoms... but her eyes stop on **one single golden champa flower** high on a branch, glowing in a sunbeam. 4–8 s: On his horse beside her, Devansh notices where she is looking. He smiles and pulls the reins; **both horses stop**.
 - **Dialogue:** none
-- **Sound:** Birdsong, the horse stopping, a soft snort.
+- **Sound:** Birdsong, the horses stopping, a soft snort.
 - **Music cue:** The music holds one note.
-- **Attach:** Tara, Devansh
+- **Attach:** Tara (riding clothes), Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
-Close-up of Tara on the horse looking up at the blossoming trees with soft wonder; her gaze settles on one single golden champa flower high up on a branch, lit by a sunbeam. Behind her, Devansh follows her gaze, smiles, and gently pulls the reins so the horse stops. Camera: Close on Tara, then her point of view up into the tree.
+Close-up of Tara riding her dark brown horse, looking up at the blossoming trees with soft wonder; her gaze settles on one single golden champa flower high up on a branch, lit by a sunbeam. Beside her on his white horse, Devansh follows her gaze, smiles, and pulls the reins; both horses stop. Camera: Close on Tara on her horse, then her point of view up into the tree.
 No dialogue. Nobody speaks.
-Audio: Birdsong, the horse stopping, a soft snort.
+Audio: Birdsong, the horses stopping, a soft snort.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
@@ -428,20 +432,20 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ## PART 1A · SHOT 17: He climbs  (`o1a_17.mp4`)
 - **Type:** WIDE, action
 - **Camera:** Wide, then low angle up the tree trunk.
-- **Action:** 0–3 s: Devansh jumps down from the horse and **helps Tara down**, his hands at her waist; she lands lightly beside him. 3–8 s: He leans his sword belt against the trunk and starts to **climb the tree** while she watches from below.
+- **Action:** 0–3 s: **Both jump down from their horses**, Tara as lightly as a warrior. 3–8 s: Devansh leans his sword belt against the trunk and starts to **climb the tree** while she watches from below, surprised.
 - **Dialogue:** none
-- **Sound:** Leaves rustling, bark creaking.
+- **Sound:** Two soft landings, leaves rustling, bark creaking.
 - **Music cue:** Playful pizzicato strings.
-- **Attach:** Devansh, Tara
+- **Attach:** Devansh, Tara (riding clothes)
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
-Devansh jumps down from the white horse and gently helps Tara down; she lands lightly on the grass beside him. He walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara stands below beside the horse, watching, surprised. Camera: Wide, then low angle up the tree trunk.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Devansh and Tara both swing down from their own horses and land lightly on the grass. Devansh walks to a tall flowering tree, unbuckles his sword belt and leans it against the trunk, then begins climbing the tree with strong easy movements. Tara stands below beside the two horses, watching, surprised. Camera: Wide, then low angle up the tree trunk.
 No dialogue. Nobody speaks.
-Audio: Leaves rustling, bark creaking.
+Audio: Two soft landings, leaves rustling, bark creaking.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
@@ -453,12 +457,12 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 - **Dialogue:** **TARA** *(teasing, a playful smile)*: "Commander... you could just use your Shakti."
 - **Sound:** Leaves rustling above.
 - **Music cue:** —
-- **Attach:** Tara
+- **Attach:** Tara (riding clothes)
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Close-up of Tara standing under a flowering tree, looking up toward the treetop with a playful teasing smile as she speaks, petals drifting around her. Camera: Close on Tara standing under the tree, looking up.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
 Tara, teasing, a playful smile: "Commander... you could just use your Shakti."
@@ -515,13 +519,13 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 - **Dialogue:** none
 - **Sound:** Wind, birds, her soft breath.
 - **Music cue:** Love theme, tender.
-- **Attach:** Devansh, Tara
+- **Attach:** Devansh, Tara (riding clothes)
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Very close two-shot under a flowering tree: Devansh and Tara stand face to face. He gently moves a lock of her hair aside with his fingers, then tucks a golden champa flower behind her ear. Tara blushes, cheeks pink, lowers her eyes and smiles shyly. Petals drift between them. Camera: Very close, slow.
 No dialogue. Nobody speaks.
 Audio: Wind, birds, her soft breath.
@@ -557,12 +561,12 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 - **Dialogue:** none
 - **Sound:** A magical shimmer, a splash, her burst of laughter.
 - **Music cue:** A playful magic sparkle.
-- **Attach:** Tara, Devansh
+- **Attach:** Tara (riding clothes), Devansh
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
 Under a flowering tree, Tara steps back from Devansh with a mischievous smile, takes a small silver water flask from her waist and opens it. She draws a circle in the air with one finger and the water rises out of the flask, flowing through the air like a glowing sparkling ribbon in the sunbeams, curling around Devansh. She flicks her finger and the water splashes gently onto his face. He freezes, dripping and surprised, then starts to laugh. Tara laughs out loud. Camera: Medium two-shot standing, then follow the water ribbon to him.
 No dialogue. Nobody speaks.
@@ -578,14 +582,14 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 - **Dialogue:** none
 - **Sound:** Laughter, splashing, the wind in the trees.
 - **Music cue:** The love theme at full, then a soft ending.
-- **Attach:** Devansh, Tara
+- **Attach:** Devansh, Tara (riding clothes)
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
 Place: a forest path near Rudrapura in early morning: tall trees covered in pink and white blossoms and a few golden champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
-Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
-Tara turns and runs laughing between the flowering trees, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest. Camera: Crane up as they run.
+Tara in her riding clothes: breathtakingly beautiful Indian princess, age 26, fair skin, long wavy black hair braided back with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, a calm confident face; she wears a warrior queen's riding saree in deep blue and silver, draped tightly in the traditional nine-yard style tucked between the legs for riding, a polished silver chest guard and silver arm guards over the saree, a silver belt with a small silver water flask at her waist, leather riding boots; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Tara turns and runs laughing between the flowering trees past the two grazing horses, glowing ribbons of water floating from her fingertips which she playfully flicks at Devansh. He chases after her, laughing and blocking the splashes with his hands. Pink petals rain down around them. The camera slowly rises above the blossoming forest. Camera: Crane up as they run.
 No dialogue. Nobody speaks.
 Audio: Laughter, splashing, the wind in the trees.
 No background music.

@@ -47,14 +47,14 @@ def CARD(kind, dur, cue=None, sfx=()):
 #          hits [(t, (cx, cy), big)] -> shockwave ripple (+ anime impact frames if big) + a reverse whoosh into it,
 #          petals, leaks (light leaks + glint), dream (t0, t1), sparkle (t0, t1), ghost [t] (1 red frame of the future),
 #          whiteout (the last 0.2 s burn to white)
-WAR = dict(war=1, embers=1, glow=1)
+WAR = dict(war=1, glow=1)
 LOVE = dict(petals=1, leaks=1)
 SHOTS = [
     CARD("open", 4.2, cue="open"),
     # ---- the battle
-    S("up1", 0.3, 9.9, z=(1.0, 1.1), tin="fadein", cue="stand", sfx=[(5.0, "riser", 0.4)], fx=dict(war=1, embers=1)),
+    S("up1", 0.3, 9.9, z=(1.0, 1.1), tin="fadein", cue="stand", sfx=[(5.0, "riser", 0.4)], fx=dict(war=1)),
     S("up2", 0.0, 6.2, z=(1.04, 1.12), c=(0.5, 0.45), tin="punch", vox=[(0.3, 6.0)], cue="capt", sfx=[(0, "hit", 0.5)],
-      fx=dict(war=1, embers=1)),
+      fx=dict(war=1)),
     S("up2", 10.2, 12.5, z=(1.0, 1.06), c=(0.5, 0.42), tin="whip", cue="devl",
       sfx=[(0, "whoosh", 0.8), (1.6, "crack", 0.8)], fx=WAR),
     # the hero freeze: time stops on the raised sword
@@ -76,7 +76,7 @@ SHOTS = [
     S("up4", 37.5, 41.0, z=(1.08, 1.0), gain=0.8, shake=2, sfx=[(1.2, "crack", 0.7)], fx=WAR),
     S("up6", 31.15, 40.0, z=(1.0, 1.1), c=(0.5, 0.45), tin="flash", gain=0.8, shake=2, cue="golem",
       sfx=[(1.6, "boom", 1.2), (4.0, "boom", 0.9), (6.5, "riser", 0.7)],
-      fx=dict(war=1, embers=1, bars=(1.2, 99), hits=[(1.6, (0.5, 0.75), 1), (4.0, (0.5, 0.6), 0)])),
+      fx=dict(war=1, bars=(1.2, 99), hits=[(1.6, (0.5, 0.75), 1), (4.0, (0.5, 0.6), 0)])),
     S("up5", 33.3, 36.0, speed=0.8, z=(1.0, 1.1), tin="whip", gain=0.7, cue="charge",
       sfx=[(0, "whoosh", 0.9), (0.7, "crack", 1.2), (0.7, "boom", 0.9)],
       fx=dict(WAR, bars=(-1, 99), speedlines=1, hits=[(0.7, (0.5, 0.55), 1)])),
@@ -84,10 +84,10 @@ SHOTS = [
       fx=dict(WAR, bars=(-1, 99), hits=[(0.6, (0.5, 0.8), 1)])),
     S("up6", 39.6, 40.6, speed=0.5, z=(1.1, 1.22), c=(0.5, 0.4), tin="punch", gain=0.0, vfx="bolt", cue="strike",
       sfx=[(0.25, "crack", 1.4), (0.95, "thunder", 1.5), (0.95, "boom", 1.3), (0.95, "drop", 1.2)],
-      fx=dict(war=1, embers=1, bars=(-1, 0.95), hits=[(0.95, (0.5, 0.46), 1)])),
-    S("up7", 31.4, 36.2, z=(1.0, 1.06), tin="whitein", gain=0.5, cue="down", fx=dict(war=1, embers=1)),
+      fx=dict(war=1, bars=(-1, 0.95), hits=[(0.95, (0.5, 0.46), 1)])),
+    S("up7", 31.4, 36.2, z=(1.0, 1.06), tin="whitein", gain=0.5, cue="down", fx=dict(war=1)),
     S("up8", 31.3, 38.6, z=(1.0, 1.08), c=(0.5, 0.42), gain=0.4, vox=[(34.3, 37.2)], cue="gohome",
-      fx=dict(war=1, embers=1)),
+      fx=dict(war=1)),
     CARD("title", 5.0, cue="title", sfx=[(0.6, "boom", 0.9)]),
     # ---- Rudrapura: the name
     S("up9", 31.15, 39.6, z=(1.0, 1.08), c=(0.5, 0.45), tin="fadein", gain=0.7, vox=[(34.4, 37.0)], cue="herald",
@@ -105,20 +105,20 @@ SHOTS = [
     S("up14", 2.6, 8.0, z=(1.25, 1.32), c=(0.5, 0.35), grade="warm", gain=0.35, vox=[(2.9, 7.4)], cue="tline", bloom=0.3,
       fx=LOVE),
     S("up15", 2.2, 8.6, z=(1.0, 1.06), c=(0.5, 0.4), grade="warm", gain=0.35, vox=[(3.1, 7.8)], cue="dline", bloom=0.3,
-      fx=dict(LOVE, ghost=[6.0])),
+      fx=dict(LOVE)),
     S("up16", 0.0, 8.2, z=(1.0, 1.05), grade="warm", gain=0.35, cue="pick", bloom=0.3, fx=LOVE),
     # the flower behind her ear: time slows, the edges go dreamy
     S("up17", 0.0, 3.0, z=(1.0, 1.03), c=(0.5, 0.42), grade="warm", gain=0.25, cue="tuck", bloom=0.35, fx=LOVE),
     S("up17", 3.0, 6.0, speed=0.75, z=(1.03, 1.1), c=(0.5, 0.42), grade="warm", gain=0.2, bloom=0.4,
       sfx=[(1.8, "chime", 0.5)], fx=dict(LOVE, dream=(0, 4.0))),
     S("up17", 6.0, 9.6, z=(1.1, 1.14), c=(0.5, 0.42), grade="warm", gain=0.25, bloom=0.35,
-      fx=dict(LOVE, dream=(0, 1.0), ghost=[2.4])),
+      fx=dict(LOVE, dream=(0, 1.0))),
     S("up18", 2.0, 7.4, z=(1.02, 1.1), c=(0.5, 0.4), grade="warm", gain=0.35, vox=[(3.1, 6.1)], cue="bline", bloom=0.3,
       fx=LOVE),
     S("up19", 0.0, 10.0, z=(1.0, 1.05), grade="warm", gain=0.6, cue="water", bloom=0.3,
-      sfx=[(3.6, "chime", 0.7), (6.8, "whoosh", 0.6)], fx=dict(LOVE, sparkle=(3.3, 8.2))),
+      sfx=[(3.6, "chime", 0.7), (6.8, "whoosh", 0.6)], fx=LOVE),
     S("up20", 31.15, 40.6, z=(1.0, 1.08), grade="warm", gain=0.5, cue="chase", bloom=0.35, tout="fadeout",
-      fx=dict(LOVE, sparkle=(1.0, 6.0), ghost=[7.2])),
+      fx=LOVE),
     CARD("end", 5.2, cue="endcard", sfx=[(0.4, "boom", 0.7)]),
 ]
 

@@ -119,7 +119,7 @@ for k, ch in enumerate([[50, 53, 57], [51, 55, 58], [53, 57, 60], [55, 58, 62], 
     chord("brass", s0 + k * (s1 - s0) / 5, ch, (s1 - s0) / 5, 100 + k * 5)
 for k in range(int((s1 - s0 + 0.9) / 0.06)):
     note("drum", s0 + k * 0.06, 38, 0.05, min(127, 60 + k * 2))
-hit = C["strike"] + 0.95
+hit = C["strike"] + 0.5
 note("hit", hit, 50, 1.2, 127)
 chord("brass", hit, [26, 38, 45], 2.5, 125)
 chord("trombone", hit, [26, 38], 3.0, 127)

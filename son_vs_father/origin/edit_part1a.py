@@ -27,6 +27,7 @@ MUSIC = os.path.join(ROOT, "music")
 W, H, FPS, SR = 1080, 1920, 24, 48000
 GOLD, CREAM, RED = (255, 205, 96), (245, 238, 225), (235, 30, 40)
 SH.SRC.update({f"up{i}": os.path.join(RAW, f"up{i}.mp4") for i in range(1, 21)})
+SH.SRC["gfx"] = os.path.join(RAW, "golem_combo.mp4")       # made by golem_combo.py (silent)
 
 
 def S(clip, a, b, speed=1.0, z=(1.0, 1.06), c=(0.5, 0.5), grade="dark", tin=None, shake=0.0, gain=0.35, vox=(),
@@ -80,12 +81,24 @@ SHOTS = [
     S("up5", 33.3, 36.0, speed=0.8, z=(1.0, 1.1), tin="whip", gain=0.7, cue="charge",
       sfx=[(0, "whoosh", 0.9), (0.7, "crack", 1.2), (0.7, "boom", 0.9)],
       fx=dict(WAR, bars=(-1, 99), speedlines=1, hits=[(0.7, (0.5, 0.55), 1)])),
+    # ---- the combo (VFX on the golem): slash, slash ...
+    S("gfx", 0.0, 2.0, z=(1.04, 1.1), c=(0.5, 0.45), tin="whip", gain=0.0, cue="combo", shake=3,
+      sfx=[(0.3, "whoosh", 1.1), (0.35, "crack", 1.0), (0.35, "hit", 1.0), (1.1, "whoosh", 1.1), (1.15, "crack", 1.0),
+           (1.15, "boom", 0.9)],
+      fx=dict(war=1, bars=(-1, 99), hits=[(0.38, (0.5, 0.45), 1), (1.18, (0.5, 0.45), 1)])),
+    # ... he gathers the storm ...
     S("up5", 36.0, 38.4, z=(1.05, 1.0), gain=0.8, shake=5, sfx=[(0.6, "boom", 1.0), (0.6, "hit", 0.8)],
       fx=dict(WAR, bars=(-1, 99), hits=[(0.6, (0.5, 0.8), 1)])),
-    S("up6", 39.6, 40.6, speed=0.5, z=(1.1, 1.22), c=(0.5, 0.4), tin="punch", gain=0.0, vfx="bolt", cue="strike",
-      sfx=[(0.25, "crack", 1.4), (0.95, "thunder", 1.5), (0.95, "boom", 1.3), (0.95, "drop", 1.2)],
-      fx=dict(war=1, bars=(-1, 0.95), hits=[(0.95, (0.5, 0.46), 1)])),
-    S("up7", 31.4, 36.2, z=(1.0, 1.06), tin="whitein", gain=0.5, cue="down", fx=dict(war=1)),
+    # ... the X-slash, the cracks spread ...
+    S("gfx", 2.0, 4.1, z=(1.08, 1.16), c=(0.5, 0.42), tin="punch", gain=0.0, shake=4,
+      sfx=[(0.3, "whoosh", 1.2), (0.35, "crack", 1.1), (0.35, "boom", 1.0), (0.55, "crack", 1.1), (0.55, "hit", 1.0),
+           (0.8, "riser", 0.8)],
+      fx=dict(war=1, bars=(-1, 99), speedlines=1, hits=[(0.38, (0.5, 0.42), 1), (0.58, (0.5, 0.42), 1)])),
+    # ... the sky bolt, and the golem shatters
+    S("gfx", 4.1, 7.6, z=(1.06, 1.0), c=(0.5, 0.45), gain=0.0, cue="strike", shake=2,
+      sfx=[(0.0, "crack", 1.3), (0.5, "thunder", 1.5), (0.5, "boom", 1.3), (0.5, "drop", 1.2), (0.6, "rocks", 1.2)],
+      fx=dict(war=1, bars=(-1, 0.9), hits=[(0.5, (0.5, 0.37), 1)])),
+    S("up7", 31.4, 36.2, z=(1.0, 1.06), tin="fade", gain=0.5, cue="down", fx=dict(war=1)),
     S("up8", 31.3, 38.6, z=(1.0, 1.08), c=(0.5, 0.42), gain=0.4, vox=[(34.3, 37.2)], cue="gohome",
       fx=dict(war=1)),
     CARD("title", 5.0, cue="title", sfx=[(0.6, "boom", 0.9)]),
@@ -559,6 +572,17 @@ def sfx(name, rng):
         k = np.linspace(0, 1, n)
         x = SH.sosfilt(SH.sos("bandpass", [400, 5000]), rng.normal(0, 1, n))
         return x * k ** 3 * 0.9
+    if name == "rocks":                                      # rocks crashing down: many hard clicks over a rumble
+        n = int(2.8 * SR)
+        t = np.arange(n) / SR
+        s = SH.sosfilt(SH.sos("lowpass", 220), rng.normal(0, 1, n)) * np.exp(-t * 1.2) * 2.0
+        for _ in range(70):
+            k = int(rng.uniform(0, 2.4) ** 1.6 / 2.4 ** 0.6 * SR)
+            ln = int(rng.uniform(0.02, 0.08) * SR)
+            if k + ln < n:
+                s[k:k + ln] += SH.sosfilt(SH.sos("bandpass", [300, 3000]), rng.normal(0, 1, ln)) * np.exp(
+                    -np.arange(ln) / SR * 60) * rng.uniform(0.4, 1.2)
+        return s * 0.8
     if name == "drop":                                       # a deep bass drop
         n = int(2.2 * SR)
         t = np.arange(n) / SR
@@ -600,7 +624,7 @@ def main():
         n = int(round(s["dur"] * FPS))
         print(f"shot {si:2d} {s.get('clip') or s.get('card'):6s} {t0:6.1f}s", flush=True)
         # ---- sound: the clip (quiet), its voice windows (full), an L-cut tail, the effects
-        if s["clip"]:
+        if s["clip"] and s["clip"] != "gfx":                  # the combo clip is silent
             au = clip_audio(s["clip"], s["a"], s["b"], s["speed"])
             tt = s["a"] + np.arange(len(au)) / SR * s["speed"]
             g = np.full(len(au), s["gain"])

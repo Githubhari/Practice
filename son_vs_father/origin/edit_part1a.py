@@ -63,7 +63,7 @@ SHOTS = [
     S("up5", 36.0, 38.4, z=(1.05, 1.0), gain=0.8, shake=5, sfx=[(0.6, "boom", 1.0), (0.6, "hit", 0.8)]),
     S("up6", 39.6, 40.6, speed=0.5, z=(1.1, 1.22), c=(0.5, 0.4), tin="punch", gain=0.0, vfx="bolt", cue="strike",
       sfx=[(0.25, "crack", 1.4), (0.95, "thunder", 1.5), (0.95, "boom", 1.3)]),
-    S("up7", 31.4, 38.0, z=(1.0, 1.06), tin="whitein", gain=0.5, cue="down"),
+    S("up7", 31.4, 36.2, z=(1.0, 1.06), tin="whitein", gain=0.5, cue="down"),
     S("up8", 31.3, 38.6, z=(1.0, 1.08), c=(0.5, 0.42), gain=0.4, vox=[(34.3, 37.2)], cue="gohome"),
     CARD("title", 5.0, cue="title", sfx=[(0.6, "boom", 0.9)]),
     # ---- Rudrapura: the name
@@ -76,8 +76,8 @@ SHOTS = [
     S("up11", 0.4, 7.6, z=(1.0, 1.06), grade="warm", tin="fadein", gain=0.25, cue="ride", bloom=0.35,
       ovl=[(0.4, 3.6, "caption", "THE NEXT MORNING...")]),
     S("up12", 0.0, 8.8, z=(1.0, 1.06), grade="warm", gain=0.3, cue="flower", bloom=0.35, sfx=[(1.4, "chime", 0.6)]),
-    S("up13", 31.15, 41.0, z=(1.0, 1.04), grade="warm", gain=0.35, cue="climb", bloom=0.3),
-    S("up14", 1.8, 8.0, z=(1.0, 1.06), c=(0.5, 0.4), grade="warm", gain=0.35, vox=[(2.9, 7.4)], cue="tline", bloom=0.3),
+    S("up13", 32.75, 41.0, z=(1.0, 1.04), grade="warm", tin="fade", gain=0.35, cue="climb", bloom=0.3),
+    S("up14", 2.6, 8.0, z=(1.25, 1.32), c=(0.5, 0.35), grade="warm", gain=0.35, vox=[(2.9, 7.4)], cue="tline", bloom=0.3),
     S("up15", 2.2, 8.6, z=(1.0, 1.06), c=(0.5, 0.4), grade="warm", gain=0.35, vox=[(3.1, 7.8)], cue="dline", bloom=0.3),
     S("up16", 0.0, 8.2, z=(1.0, 1.05), grade="warm", gain=0.35, cue="pick", bloom=0.3),
     S("up17", 0.0, 9.6, z=(1.0, 1.08), c=(0.5, 0.42), grade="warm", gain=0.25, cue="tuck", bloom=0.35,
@@ -424,10 +424,10 @@ PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Dev,Bangers,80,&H0060CDFF,&H0060CDFF,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,6,3,2,60,60,360,1
-Style: Tara,Bangers,80,&H00FFE6B4,&H00FFE6B4,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,6,3,2,60,60,360,1
-Style: Cap,Bangers,78,&H00C8B4FF,&H00C8B4FF,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,6,3,2,60,60,360,1
-Style: Her,Bangers,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,6,3,2,60,60,360,1
+Style: Dev,Bangers,96,&H0060CDFF,&H0060CDFF,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,7,3,2,50,50,360,1
+Style: Tara,Bangers,96,&H00FFE6B4,&H00FFE6B4,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,7,3,2,50,50,360,1
+Style: Cap,Bangers,94,&H00C8B4FF,&H00C8B4FF,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,7,3,2,50,50,360,1
+Style: Her,Bangers,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA000000,0,0,0,0,100,100,2,0,1,7,3,2,50,50,360,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

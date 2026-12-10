@@ -32,3 +32,4 @@ Black stick figures on a clean white room, smooth physical comedy, sound effects
 | # | Title | Story |
 |---|-------|-------|
 | 1 | The Vending Machine | Scratch's snack gets stuck. Taps, a kick (hops holding his foot), a flying kick (bounces off, somersaults, dazed), a shake (the machine nearly falls on him). A kid taps once and gets a jackpot tower of snacks. Scratch taps gently; the machine falls flat on him and his stuck snack finally drops onto his twitching leg. |
+| 2 | The Automatic Door | Scratch walks face-first into a shop's glass door and slides down it. Waving and jumping at the sensor do nothing; a pigeon strolls up and the door opens for it. He runs for the closing door (smack #2), then copies the pigeon's walk and the door opens; he stands up proud and it drops on his head. He crawls in flat and the door chomps his back three times; the pigeon walks out over him carrying a bag of chips and the door slams on him again. |

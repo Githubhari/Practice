@@ -307,11 +307,38 @@ def c_tweet():  # dizzy birds
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * ((t % 0.25) < 0.12) * 0.1
 
 
+def c_smack():  # face slapping into glass
+    d = 0.35; t = tt(d); n = rng.standard_normal(len(t)); n = (n - lowpass(n, 2)) * np.exp(-t * 45) * 0.9
+    h = sfx_hit(); n[:len(h)] += h * 0.6
+    return n + np.sin(2 * np.pi * 2200 * t) * np.exp(-t * 30) * 0.15
+
+
+def c_squeak(d=0.9):  # skin sliding down glass
+    t = tt(d); f = 1250 - 350 * t / d + 140 * np.sin(2 * np.pi * 7 * t)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.55 + 0.45 * np.sin(2 * np.pi * 31 * t))
+    return s * np.minimum(1, t / .03) * np.minimum(1, (d - t) / .08) * 0.13
+
+
+def c_coo():  # pigeon: hoo-hroo
+    out = []
+    for f0, d in ((430, .22), (380, .42)):
+        t = tt(d); f = f0 * (1 - 0.12 * t / d); ph = 2 * np.pi * np.cumsum(f) / SR
+        s = (np.sin(ph) + 0.4 * np.sin(2 * ph)) * (0.7 + 0.3 * np.sin(2 * np.pi * 22 * t)) * np.sin(np.pi * t / d)
+        out += [s * 0.2, np.zeros(int(.04 * SR))]
+    return np.concatenate(out)
+
+
+def c_clang():  # metal door frame slamming
+    a = sfx_clang() * 1.3; b = sfx_hit(); out = a.copy(); out[:len(b)] += b * 0.8
+    return out
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
        'CLINK': c_clink, 'BEEP': c_beep, 'RATTLE': c_rattle, 'CREAK': c_creak, 'CRASH': c_crash,
-       'JACKPOT': c_jackpot, 'TWEET': c_tweet}
+       'JACKPOT': c_jackpot, 'TWEET': c_tweet,
+       'SMACK': c_smack, 'SQUEAK': c_squeak, 'COO': c_coo, 'CLANG': c_clang}
 
 
 # ---------- composition ----------

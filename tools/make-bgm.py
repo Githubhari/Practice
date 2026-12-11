@@ -349,13 +349,26 @@ def c_snore(d=1.0):
     return n * np.sin(np.pi * t / d) ** 2 * (1 + 0.7 * np.sin(2 * np.pi * 32 * t)) * 0.3
 
 
+def c_rustle(d=0.7):  # leaves shaking
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 3)
+    return n * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 9 * t))) * np.sin(np.pi * t / d) * 0.22
+
+
+def c_crack():  # a branch snapping
+    d = 0.4; t = tt(d); n = rng.standard_normal(len(t)); n = (n - lowpass(n, 2)) * np.exp(-t * 18) * 1.1
+    h = sfx_hit()[:len(t)]; n[:len(h)] += h * 0.5
+    for k in (0.03, 0.07): a = int(k * SR); n[a:a + 300] += rng.standard_normal(300) * np.exp(-np.arange(300) / 60) * 0.8
+    return n
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
        'CLINK': c_clink, 'BEEP': c_beep, 'RATTLE': c_rattle, 'CREAK': c_creak, 'CRASH': c_crash,
        'JACKPOT': c_jackpot, 'TWEET': c_tweet,
        'SMACK': c_smack, 'SQUEAK': c_squeak, 'COO': c_coo, 'CLANG': c_clang,
-       'RING': c_ring, 'PURR': c_purr, 'SNORE': c_snore}
+       'RING': c_ring, 'PURR': c_purr, 'SNORE': c_snore,
+       'RUSTLE': c_rustle, 'CRACK': c_crack}
 
 
 # ---------- composition ----------

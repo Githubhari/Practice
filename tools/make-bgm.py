@@ -333,12 +333,29 @@ def c_clang():  # metal door frame slamming
     return out
 
 
+def c_ring(d=1.0):  # alarm clock bells hammering
+    t = tt(d); gate = (np.sin(2 * np.pi * 17 * t) > 0).astype(float)
+    s = sum(a * np.sin(2 * np.pi * f * t) for f, a in ((2350, 1), (3100, .6), (5150, .3)))
+    return s * (0.35 + 0.65 * gate) * np.minimum(1, t / .01) * np.minimum(1, (d - t) / .05) * 0.16
+
+
+def c_purr(d=1.2):
+    t = tt(d); n = lowpass(rng.standard_normal(len(t)), 40) * 3
+    return n * (0.5 + 0.5 * np.sin(2 * np.pi * 24 * t)) * np.sin(np.pi * t / d) * 0.5
+
+
+def c_snore(d=1.0):
+    t = tt(d); n = lowpass(rng.standard_normal(len(t)), 18) * 2.5
+    return n * np.sin(np.pi * t / d) ** 2 * (1 + 0.7 * np.sin(2 * np.pi * 32 * t)) * 0.3
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
        'CLINK': c_clink, 'BEEP': c_beep, 'RATTLE': c_rattle, 'CREAK': c_creak, 'CRASH': c_crash,
        'JACKPOT': c_jackpot, 'TWEET': c_tweet,
-       'SMACK': c_smack, 'SQUEAK': c_squeak, 'COO': c_coo, 'CLANG': c_clang}
+       'SMACK': c_smack, 'SQUEAK': c_squeak, 'COO': c_coo, 'CLANG': c_clang,
+       'RING': c_ring, 'PURR': c_purr, 'SNORE': c_snore}
 
 
 # ---------- composition ----------

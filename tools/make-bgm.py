@@ -361,6 +361,29 @@ def c_crack():  # a branch snapping
     return n
 
 
+def c_rain(d=1.6):  # rain on pavement
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 6)
+    drops = np.zeros(len(t))
+    for _ in range(int(d * 40)):
+        a = int(rng.random() * (len(t) - 400)); drops[a:a + 400] += rng.standard_normal(400) * np.exp(-np.arange(400) / 50) * (0.3 + 0.4 * rng.random())
+    env = np.minimum(1, np.minimum(t / 0.08, (d - t) / 0.15))
+    return (n * 0.12 + drops * 0.35) * env
+
+
+def c_thunder():  # distant rumble
+    d = 1.3; t = tt(d); n = rng.standard_normal(len(t))
+    for _ in range(3): n = lowpass(n, 40)
+    n = n / (np.abs(n).max() + 1e-9)
+    return n * np.exp(-t * 2.2) * np.minimum(1, t / 0.1) * 0.9
+
+
+def c_zap():  # lightning strike
+    d = 0.9; t = tt(d); n = rng.standard_normal(len(t)); hi = (n - lowpass(n, 2)) * np.exp(-t * 14)
+    buzz = np.sign(np.sin(2 * np.pi * 120 * t)) * np.exp(-t * 6) * 0.25
+    lo = c_thunder()[:len(t)] * 0.8
+    return hi * 0.9 + buzz + lo
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
@@ -368,7 +391,8 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'JACKPOT': c_jackpot, 'TWEET': c_tweet,
        'SMACK': c_smack, 'SQUEAK': c_squeak, 'COO': c_coo, 'CLANG': c_clang,
        'RING': c_ring, 'PURR': c_purr, 'SNORE': c_snore,
-       'RUSTLE': c_rustle, 'CRACK': c_crack}
+       'RUSTLE': c_rustle, 'CRACK': c_crack,
+       'RAIN': c_rain, 'THUNDER': c_thunder, 'ZAP': c_zap}
 
 
 # ---------- composition ----------

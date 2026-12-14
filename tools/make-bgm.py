@@ -402,6 +402,25 @@ def c_stretch(d=1.0):  # rubbery cheese stretch: rising squeak
     return (np.sin(ph) * 0.5 + np.sin(ph * 2.01) * 0.2) * np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.05) * 0.35
 
 
+def c_shutter():  # phone camera shutter
+    d = 0.22; t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 3)
+    env = np.exp(-((t - 0.01) / 0.012) ** 2) + 0.8 * np.exp(-((t - 0.09) / 0.015) ** 2)
+    return n * env * 0.7
+
+
+def c_squawk():  # seagull
+    d = 0.5; t = tt(d); f = 900 - 500 * t / d + 120 * np.sin(2 * np.pi * 18 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR; v = np.sign(np.sin(ph)) * 0.4 + np.sin(ph * 2) * 0.3
+    v = lowpass(v, 3); env = np.sin(np.pi * t / d) ** 0.6 * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t))
+    return v * env * 0.5
+
+
+def c_splash():  # something drops into water
+    d = 0.8; t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 4)
+    plop = np.sin(2 * np.pi * (500 - 300 * t / d) * t) * np.exp(-t * 25) * 0.5
+    return n * np.exp(-t * 5) * np.minimum(1, t / 0.01) * 0.5 + plop
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
@@ -411,7 +430,8 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'RING': c_ring, 'PURR': c_purr, 'SNORE': c_snore,
        'RUSTLE': c_rustle, 'CRACK': c_crack,
        'RAIN': c_rain, 'THUNDER': c_thunder, 'ZAP': c_zap,
-       'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch}
+       'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
+       'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash}
 
 
 # ---------- composition ----------

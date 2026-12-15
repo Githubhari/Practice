@@ -37,6 +37,8 @@ C = {
              "a silver crescent mark on her forehead, deep blue and silver royal saree; soft blue light and glowing petals swirl from her palms.",
     "CAPTAIN": "The enemy captain: a tall invader in black iron armour with a red sash, an open iron helmet with a red plume, a hard "
                "bearded face with cold grey eyes, a curved black sword; dark purple flames rise from his palm.",
+    "MASK": "The raider leader: a tall lean man in tight black cloth armour, a black iron half-mask over the lower face, sharp cold eyes, "
+            "a black hood, a long curved black sword; dark purple flames rise along the blade and from his palm.",
     "HERALD": "The royal herald: an older Indian man with a white turban, a neat grey moustache, white and saffron palace clothes, "
               "holding a long curved brass horn.",
     "AMMA": "The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, "
@@ -50,7 +52,7 @@ C = {
 P = {
     "CITY": "Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of "
             "mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with "
-            "the symbol of an open glowing hand crossed out (magic is forbidden here).",
+            "the symbol of an open glowing hand crossed out (Shakti is forbidden here).",
     "BORDER": "Place: the eastern border of Rudrapura at dawn: a wide dusty plain below rocky hills, the army of Rudrapura in silver "
               "armour under saffron flags facing an invading army in black iron armour with iron face masks.",
     "COURT": "Place: King Suryavardhan's golden throne hall in ancient Hindu temple style: tall carved stone pillars, hundreds of brass "
@@ -61,6 +63,9 @@ P = {
               "champa flowers, golden sunbeams through soft mist, petals drifting, a small clear stream, green grass.",
     "GHAT": "Place: the stone steps of a riverside ghat at night under a bright full moon, the moon reflected in the calm river, small "
             "oil lamps on the steps.",
+    "DUSK": "Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing "
+            "with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.",
+    "BALCONY": "Place: a high carved stone balcony of the palace at dusk, looking down over the river ghat, maroon curtains moving in the wind.",
     "HOME": "Place: Devansh and Tara's small home at the edge of the village: a mud house with a thatched roof, a neem tree, a courtyard "
             "with a tulsi plant, a wooden swing, white rangoli at the door.",
     "HALL": "Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intricately carved stone pillars with gods and dancers, brass oil lamps, maroon curtains, a golden throne, sunlight through tall windows.",
@@ -236,10 +241,56 @@ PARTS = [
    "Night. 0–8 s: Tara sits by the oil lamp; Devansh sleeps peacefully with his head in her lap. She strokes his hair and **hums a soft tune**. **This tune is the music box and Nila's lullaby.**",
    None, "Tara humming, crickets.", "Her humming is the music.", "Tara, Devansh", ["TARA", "DEV"], "HOME",
    "Night inside the small home, lit by one oil lamp. Tara sits beside the lamp; Devansh sleeps peacefully with his head resting in her lap. She gently strokes his hair and hums a soft tune with her eyes half closed, smiling."),
+  # ---- TARA'S FIGHT: the princess alone against six masked raiders. She protects the old flower woman with WATER and LIGHT.
+  # Edit card before it: "WHILE THE COMMANDER WAS AWAY..."  It is the reason Dhurjaya fears her, and the old flower woman
+  # she saves here is the woman who later tells Devansh the truth (Part 2).
+  ("The river feels them", "WIDE, action", "Slow push-in from the river.",
+   "While Devansh is away at the border. Dusk at the ghat. 0–4 s: Tara fills a brass pot from the river; **the old flower woman** sits on the steps with her marigold basket. 4–8 s: The water around Tara's ankles suddenly **ripples in rings**. She stops, eyes narrowing: someone is coming.",
+   None, "River, a temple bell far away, then the water ripples and everything goes quiet.", "A low string drone begins.", "Tara, the old flower woman", ["TARA", "AMMA"], "DUSK",
+   "Dusk on the river ghat. Tara stands ankle-deep at the bottom step filling a brass pot with water; the old flower woman sits on the steps behind her with a basket of marigolds. Suddenly the calm water around Tara's ankles ripples outward in perfect rings. Tara slowly straightens up, her eyes narrowing, sensing danger."),
+  ("No commander tonight", "MEDIUM, dialogue", "Low angle on the raiders landing.",
+   "0–3 s: Six **masked raiders** in black leap down onto the steps and surround them; purple flames rise from their palms. 3–8 s: Their leader, smiling behind his mask:",
+   ("THE RAIDER LEADER", "No commander to save you tonight, princess.", "mocking, cold"),
+   "Feet landing on stone, flames crackling.", "Low drums.", "The raider leader", ["MASK"], "DUSK",
+   "Low angle on the ghat steps at dusk: six raiders in black cloth armour and iron half-masks leap down from the stone pillars and land in a circle, dark purple flames rising from their palms. Their leader steps forward with his curved black sword glowing purple and speaks."),
+  ("I don't need saving", "CLOSE-UP, dialogue", "Close on Tara, push-in.",
+   "0–3 s: Tara calmly sets the brass pot down and steps in front of the old woman. Behind her, **the whole river begins to glow blue**. 3–8 s:",
+   ("TARA", "I don't need saving.", "calm, quiet, unafraid"),
+   "A deep rising hum from the river.", "The music stops for her line.", "Tara", ["TARA"], "DUSK",
+   "Close-up of Tara on the ghat steps at dusk, calm and unafraid, standing protectively in front of someone behind her; behind her the whole river begins to glow soft blue and small drops of water rise into the air around her. She speaks quietly."),
+  ("The river rises", "WIDE, action", "Low angle, then tilt up.",
+   "0–8 s: Tara raises both hands. The **river rises behind her as a huge glowing wave**, taller than the shrine. She sweeps her arms forward and the wave crashes over the steps, **washing three raiders into the river**.",
+   None, "A massive roar of water, a crash.", "Big orchestral hit, war drums.", "Tara", ["TARA"], "DUSK",
+   "Low angle: Tara raises both hands and the river rises up behind her as an enormous glowing blue wave, taller than the riverside shrine. She sweeps her arms forward and the wave crashes over the ghat steps, sweeping three raiders off their feet and back into the river. Spray and blue light everywhere."),
+  ("The water shield", "MEDIUM, action", "Slow motion, frontal.",
+   "0–3 s: Three raiders hurl purple fireballs at her. 3–8 s: In slow motion she draws a circle in the air: **a curved wall of glowing water** rises; every fireball hits it and **vanishes in a puff of white steam**.",
+   None, "Fireballs whooshing, a hiss of steam.", "A braam.", "Tara", ["TARA"], "DUSK",
+   "Medium shot in slow motion: purple fireballs fly at Tara. She draws a circle in the air with one hand and a curved shield of glowing blue water rises in front of her; every fireball hits the water and disappears into a soft puff of white steam. She stands calm behind the shield."),
+  ("Ribbons of water", "MEDIUM, action", "Camera circles her.",
+   "0–8 s: She spins; **two long ribbons of glowing water** whip out from her palms like silk, wrap around two raiders' swords and pull them away; the swords fly into the river.",
+   None, "Water whipping, swords splashing.", "Fast strings and tabla.", "Tara", ["TARA"], "DUSK",
+   "Tara spins gracefully like a dancer; two long ribbons of glowing water flow from her palms like silk, wrap around the curved swords of two raiders and pull them out of their hands; the swords fly through the air and splash into the river. Her saree and hair swirl with the spin."),
+  ("Light", "CLOSE-UP, action", "Close on her face, then wide.",
+   "0–4 s: The leader charges with his flaming sword. Tara opens her palm: **a ball of pure white light** grows in it, her silver-grey eyes glowing. 4–8 s: The light **bursts in a ring**: the leader's purple flames go out and he is thrown back onto the steps.",
+   None, "A rising chime, then a soft explosion of light.", "Choir hit.", "Tara, the raider leader", ["TARA", "MASK"], "DUSK",
+   "Close on Tara as the raider leader charges at her with his purple flaming sword: she opens her palm and a glowing ball of pure white light grows in it, her silver-grey eyes glowing softly. The light bursts outward in a bright ring; the purple flames on his sword go out and he is thrown backward onto the stone steps."),
+  ("They run", "WIDE, action", "Static, wide.",
+   "0–4 s: The raiders climb out of the river, look at her, and **run into the dark**. 4–8 s: Tara lowers her hands; the river glow fades; the water falls back still. She turns to the old woman and helps her up.",
+   None, "Running feet, then only the calm river.", "The music falls away.", "Tara, the old flower woman", ["TARA", "AMMA"], "DUSK",
+   "Wide shot of the ghat at dusk: the soaked raiders climb out of the river and run away into the dark streets. Tara lowers her hands; the blue glow on the river fades and the water becomes calm again. She turns and gently helps the old flower woman to her feet."),
+  ("Your mother's light", "CLOSE-UP, dialogue", "Close on the old woman.",
+   "0–3 s: The old flower woman holds Tara's hands, tears of wonder in her eyes. 3–8 s:",
+   ("THE OLD FLOWER WOMAN", "You carry your mother's light.", "amazed, with love"),
+   "The river, a temple bell.", "The love theme on a soft flute.", "The old flower woman", ["AMMA"], "DUSK",
+   "Close-up of the old flower woman on the ghat steps at dusk, holding someone's hands in hers, tears of wonder in her kind old eyes, smiling as she speaks."),
+  ("Someone was watching", "MEDIUM, action", "Slow push-in from behind the curtain.",
+   "0–4 s: High on a palace balcony above the ghat, **KING DHURJAYA** watched everything. 4–8 s: The masked leader kneels behind him, soaking wet. **The king sent them.** He turns his gold ring slowly, not smiling anymore.",
+   None, "Wind, a dripping sound, a ring tapping on stone.", "A cold low drone.", "King Dhurjaya, the raider leader", ["KING", "MASK"], "BALCONY",
+   "On a high carved palace balcony at dusk, King Dhurjaya stands behind a moving maroon curtain looking down toward the river, his face cold and afraid. Behind him the masked raider leader kneels, soaking wet, head bowed. The king slowly turns a gold ring on his finger."),
   # ---- the shadow (ending hook into Part 2)
   ("The first decree", "WIDE, dialogue", "Low angle on the new king at the iron pillar.",
-   "After the wedding. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:",
-   ("KING DHURJAYA", "From today... magic is forbidden in Rudrapura.", "loud, looking straight at Tara"),
+   "The next morning. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:",
+   ("KING DHURJAYA", "From today... Shakti is forbidden in Rudrapura.", "loud, looking straight at Tara"),
    "Hammers on iron, the crowd murmuring.", "Low drums.", "King Dhurjaya", ["KING"], "CITY",
    "Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd."),
   ("The promise to the law", "MEDIUM, action", "Slow push-in.",
@@ -253,12 +304,12 @@ PARTS = [
    "Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket."),
   ("A promise is stronger", "CLOSE-UP, dialogue", "Close on Tara.",
    "0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.",
-   ("TARA", "Because a promise is stronger than magic.", "softly, with a small smile"),
+   ("TARA", "Because a promise is stronger than Shakti.", "softly, with a small smile"),
    "A breeze, a temple bell.", "The love theme begins (piano).", "Tara", ["TARA"], "CITY",
    "Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently."),
   ("Together they could take my throne", "CLOSE-UP, dialogue", "Slow push-in on the king.",
    "0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:",
-   ("KING DHURJAYA", "Her mother's magic... his sword... together they could take my throne.", "slow, poisonous"),
+   ("KING DHURJAYA", "Her Shakti... his storm... together they could take my throne.", "slow, poisonous"),
    "Silence, a ring tapping on gold.", "A low cello note.", "King Dhurjaya", ["KING"], "HALL",
    "Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen."),
  ]),
@@ -455,7 +506,8 @@ def main():
            "**PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment "
            "the old king's heart gave way; his last words were *\"keep her smiling\"*. The king's younger brother **DHURJAYA** took the crown. "
            "Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first "
-           "decree: *magic is forbidden*. Tara, who had her mother's magic, obeyed and never used it again. Dhurjaya saw the true king's heir "
+           "While Devansh was away, six masked raiders attacked Tara and the old flower woman at the ghat; Tara alone turned the river against them. "
+           "Dhurjaya, who had sent them, watched from his balcony and was afraid. His first decree: *Shakti is forbidden*. Tara obeyed and never used hers again. Dhurjaya saw the true king's heir "
            "and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.",
            "",
            "Then gods and demons went to war on the **sacred battleground**, the only place where powers are allowed. The arrogant storm god "
@@ -498,7 +550,7 @@ def main():
             "- **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. "
             "(Every prompt below was checked automatically.)",
             "- If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.",
-            "- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
+            "- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_26`, `o2_01 … o2_19`, `o3_01 … o3_16`.", ""]
     bad = []
     for pi, (ptitle, logline, shots) in enumerate(PARTS, 1):
         code = ptitle.split(":")[0].split()[1].lower()
@@ -537,7 +589,7 @@ def main():
             "- Part 3: the Episode 3 swagger groove and orchestra at full power, silence for \"Mercy\", the music box for the three names, "
             "and the cosmic choir for the stars.",
             "", "## Teaser Shorts", "- Part 1A: Short A = the Shakti fight (lightning dome, wind slash, tornado, sky lightning) + \"Commander Devansh has returned!\" (shots 1–13). Short B = the flower: \"Shakti is for war. For you... I climb.\" + the blush + the water magic (shots 15–24)."
-            , "- Part 1B: her father's promise + the king falls (shots 1–5).",
+            , "- Part 1B: Short A = Tara's fight: \"I don't need saving.\" → the river rises → the light burst (shots 12–18). Short B = the promise + the king falls (shots 1–5).",
             "- Part 2: \"I broke no promise\" → the ash → golden eyes (shots 12, 16, 19).",
             "- Part 3: \"You broke your own law. My family paid.\" → the spear breaks (shots 6–9)."]
     assert not bad, bad

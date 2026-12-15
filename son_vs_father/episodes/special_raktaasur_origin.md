@@ -8,7 +8,7 @@
 ## The story in one breath
 **The world rule: SHAKTI.** In Rudrapura everyone is born with a Shakti, an element power. Devansh: **wind and lightning** (blue-white). Tara: **water and light**, the most powerful Shakti ever born. **Dhurjaya was born with NO Shakti**: that is why he envies everyone, and why his first decree as king forbids Shakti (only soldiers who serve the crown may use it in war). Enemy invaders: dark purple flame. Raktaasur: Tara's ash fused with his storm into **crimson lightning**, which is why his power is red.
 
-Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. **PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment the old king's heart gave way; his last words were *"keep her smiling"*. The king's younger brother **DHURJAYA** took the crown. Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first decree: *magic is forbidden*. Tara, who had her mother's magic, obeyed and never used it again. Dhurjaya saw the true king's heir and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.
+Long ago, the good **KING SURYAVARDHAN** and **QUEEN MAYAVATI**, the greatest and kindest witch of her age, ruled **RUDRAPURA** in a golden age. **DEVANSH**, the strongest and kindest commander of the army, won the war on the eastern border and came home a hero. **PRINCESS TARA** smiled at him from behind her father's throne, and the king kept his promise: her hand was his. In that same moment the old king's heart gave way; his last words were *"keep her smiling"*. The king's younger brother **DHURJAYA** took the crown. Devansh and Tara married and lived their days of love in a small home with a swing under a neem tree. Then came the new king's first While Devansh was away, six masked raiders attacked Tara and the old flower woman at the ghat; Tara alone turned the river against them. Dhurjaya, who had sent them, watched from his balcony and was afraid. His first decree: *Shakti is forbidden*. Tara obeyed and never used hers again. Dhurjaya saw the true king's heir and the commander the army loved, together, and feared for his throne. Years later they had twins, **ISHAAN and DIYA**.
 
 Then gods and demons went to war on the **sacred battleground**, the only place where powers are allowed. The arrogant storm god **VAJRAKETU** broke that law: chasing a small imp, he threw his lightning into the village, right at Tara's door. On the battlefield, a god fell to a demon. The gods won and left without caring about the earth. The king saw his chance: he sent Devansh far away, then told the people *"Tara used magic and struck down a god."* Chained in iron that silenced her magic, Tara was locked inside her home and the house was set on fire. The twins ran in through the back door to find her. Nobody saw them.
 
@@ -68,7 +68,7 @@ Use the existing **Guru Vishwa** and **Queen Nila** images from Episodes 1–2.
 - Dialogue shots are close-ups of ONE speaker with ONE line. If lips are off, regenerate only that shot.
 - **Never type:** kill, blood, death, dead, die, murder, wound, gore, burn, or any word about children or age. (Every prompt below was checked automatically.)
 - If Part 2 shot 2 (the twins running to Appa) is blocked, use the backup prompt under it.
-- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_16`, `o2_01 … o2_19`, `o3_01 … o3_16`.
+- Save as `o1a_01.mp4 … o1a_24.mp4`, `o1b_01 … o1b_26`, `o2_01 … o2_19`, `o3_01 … o3_16`.
 
 ---
 
@@ -335,7 +335,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
 Devansh rides a white horse through a towering carved gopuram gateway at the head of his soldiers. Marigold petals rain down from the walls; crowds on both sides cheer and wave saffron cloth. Golden afternoon light. Camera: Tracking with the horse through the gopuram.
 No dialogue. Nobody speaks.
@@ -355,7 +355,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 The royal herald: an older Indian man with a white turban, a neat grey moustache, white and saffron palace clothes, holding a long curved brass horn.
 Low angle close-up of the royal herald on the palace steps lowering his long brass horn and announcing loudly to the crowd below. Camera: Low angle on the herald at the palace steps.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -614,11 +614,21 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 | 9 | I will always wait | *"Then I will always wait."* |
 | 10 | The swing | — |
 | 11 | The lullaby | — |
-| 12 | The first decree | *"From today... magic is forbidden in Rudrapura."* |
-| 13 | The promise to the law | — |
-| 14 | He saw everything | *"You stopped yourself. Why?"* |
-| 15 | A promise is stronger | *"Because a promise is stronger than magic."* |
-| 16 | Together they could take my throne | *"Her mother's magic... his sword... together they could take my throne."* |
+| 12 | The river feels them | — |
+| 13 | No commander tonight | *"No commander to save you tonight, princess."* |
+| 14 | I don't need saving | *"I don't need saving."* |
+| 15 | The river rises | — |
+| 16 | The water shield | — |
+| 17 | Ribbons of water | — |
+| 18 | Light | — |
+| 19 | They run | — |
+| 20 | Your mother's light | *"You carry your mother's light."* |
+| 21 | Someone was watching | — |
+| 22 | The first decree | *"From today... Shakti is forbidden in Rudrapura."* |
+| 23 | The promise to the law | — |
+| 24 | He saw everything | *"You stopped yourself. Why?"* |
+| 25 | A promise is stronger | *"Because a promise is stronger than Shakti."* |
+| 26 | Together they could take my throne | *"Her Shakti... his storm... together they could take my throne."* |
 
 ## PART 1B · SHOT 1: As I promised  (`o1b_01.mp4`)
 - **Type:** CLOSE-UP, dialogue
@@ -853,28 +863,235 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1B · SHOT 12: The first decree  (`o1b_12.mp4`)
+## PART 1B · SHOT 12: The river feels them  (`o1b_12.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Slow push-in from the river.
+- **Action:** While Devansh is away at the border. Dusk at the ghat. 0–4 s: Tara fills a brass pot from the river; **the old flower woman** sits on the steps with her marigold basket. 4–8 s: The water around Tara's ankles suddenly **ripples in rings**. She stops, eyes narrowing: someone is coming.
+- **Dialogue:** none
+- **Sound:** River, a temple bell far away, then the water ripples and everything goes quiet.
+- **Music cue:** A low string drone begins.
+- **Attach:** Tara, the old flower woman
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
+Dusk on the river ghat. Tara stands ankle-deep at the bottom step filling a brass pot with water; the old flower woman sits on the steps behind her with a basket of marigolds. Suddenly the calm water around Tara's ankles ripples outward in perfect rings. Tara slowly straightens up, her eyes narrowing, sensing danger. Camera: Slow push-in from the river.
+No dialogue. Nobody speaks.
+Audio: River, a temple bell far away, then the water ripples and everything goes quiet.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 13: No commander tonight  (`o1b_13.mp4`)
+- **Type:** MEDIUM, dialogue
+- **Camera:** Low angle on the raiders landing.
+- **Action:** 0–3 s: Six **masked raiders** in black leap down onto the steps and surround them; purple flames rise from their palms. 3–8 s: Their leader, smiling behind his mask:
+- **Dialogue:** **THE RAIDER LEADER** *(mocking, cold)*: "No commander to save you tonight, princess."
+- **Sound:** Feet landing on stone, flames crackling.
+- **Music cue:** Low drums.
+- **Attach:** The raider leader
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+The raider leader: a tall lean man in tight black cloth armour, a black iron half-mask over the lower face, sharp cold eyes, a black hood, a long curved black sword; dark purple flames rise along the blade and from his palm.
+Low angle on the ghat steps at dusk: six raiders in black cloth armour and iron half-masks leap down from the stone pillars and land in a circle, dark purple flames rising from their palms. Their leader steps forward with his curved black sword glowing purple and speaks. Camera: Low angle on the raiders landing.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+The Raider Leader, mocking, cold: "No commander to save you tonight, princess."
+Audio: Feet landing on stone, flames crackling.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 14: I don't need saving  (`o1b_14.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on Tara, push-in.
+- **Action:** 0–3 s: Tara calmly sets the brass pot down and steps in front of the old woman. Behind her, **the whole river begins to glow blue**. 3–8 s:
+- **Dialogue:** **TARA** *(calm, quiet, unafraid)*: "I don't need saving."
+- **Sound:** A deep rising hum from the river.
+- **Music cue:** The music stops for her line.
+- **Attach:** Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Close-up of Tara on the ghat steps at dusk, calm and unafraid, standing protectively in front of someone behind her; behind her the whole river begins to glow soft blue and small drops of water rise into the air around her. She speaks quietly. Camera: Close on Tara, push-in.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+Tara, calm, quiet, unafraid: "I don't need saving."
+Audio: A deep rising hum from the river.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 15: The river rises  (`o1b_15.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Low angle, then tilt up.
+- **Action:** 0–8 s: Tara raises both hands. The **river rises behind her as a huge glowing wave**, taller than the shrine. She sweeps her arms forward and the wave crashes over the steps, **washing three raiders into the river**.
+- **Dialogue:** none
+- **Sound:** A massive roar of water, a crash.
+- **Music cue:** Big orchestral hit, war drums.
+- **Attach:** Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Low angle: Tara raises both hands and the river rises up behind her as an enormous glowing blue wave, taller than the riverside shrine. She sweeps her arms forward and the wave crashes over the ghat steps, sweeping three raiders off their feet and back into the river. Spray and blue light everywhere. Camera: Low angle, then tilt up.
+No dialogue. Nobody speaks.
+Audio: A massive roar of water, a crash.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 16: The water shield  (`o1b_16.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Slow motion, frontal.
+- **Action:** 0–3 s: Three raiders hurl purple fireballs at her. 3–8 s: In slow motion she draws a circle in the air: **a curved wall of glowing water** rises; every fireball hits it and **vanishes in a puff of white steam**.
+- **Dialogue:** none
+- **Sound:** Fireballs whooshing, a hiss of steam.
+- **Music cue:** A braam.
+- **Attach:** Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Medium shot in slow motion: purple fireballs fly at Tara. She draws a circle in the air with one hand and a curved shield of glowing blue water rises in front of her; every fireball hits the water and disappears into a soft puff of white steam. She stands calm behind the shield. Camera: Slow motion, frontal.
+No dialogue. Nobody speaks.
+Audio: Fireballs whooshing, a hiss of steam.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 17: Ribbons of water  (`o1b_17.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Camera circles her.
+- **Action:** 0–8 s: She spins; **two long ribbons of glowing water** whip out from her palms like silk, wrap around two raiders' swords and pull them away; the swords fly into the river.
+- **Dialogue:** none
+- **Sound:** Water whipping, swords splashing.
+- **Music cue:** Fast strings and tabla.
+- **Attach:** Tara
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+Tara spins gracefully like a dancer; two long ribbons of glowing water flow from her palms like silk, wrap around the curved swords of two raiders and pull them out of their hands; the swords fly through the air and splash into the river. Her saree and hair swirl with the spin. Camera: Camera circles her.
+No dialogue. Nobody speaks.
+Audio: Water whipping, swords splashing.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 18: Light  (`o1b_18.mp4`)
+- **Type:** CLOSE-UP, action
+- **Camera:** Close on her face, then wide.
+- **Action:** 0–4 s: The leader charges with his flaming sword. Tara opens her palm: **a ball of pure white light** grows in it, her silver-grey eyes glowing. 4–8 s: The light **bursts in a ring**: the leader's purple flames go out and he is thrown back onto the steps.
+- **Dialogue:** none
+- **Sound:** A rising chime, then a soft explosion of light.
+- **Music cue:** Choir hit.
+- **Attach:** Tara, the raider leader
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+The raider leader: a tall lean man in tight black cloth armour, a black iron half-mask over the lower face, sharp cold eyes, a black hood, a long curved black sword; dark purple flames rise along the blade and from his palm.
+Close on Tara as the raider leader charges at her with his purple flaming sword: she opens her palm and a glowing ball of pure white light grows in it, her silver-grey eyes glowing softly. The light bursts outward in a bright ring; the purple flames on his sword go out and he is thrown backward onto the stone steps. Camera: Close on her face, then wide.
+No dialogue. Nobody speaks.
+Audio: A rising chime, then a soft explosion of light.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 19: They run  (`o1b_19.mp4`)
+- **Type:** WIDE, action
+- **Camera:** Static, wide.
+- **Action:** 0–4 s: The raiders climb out of the river, look at her, and **run into the dark**. 4–8 s: Tara lowers her hands; the river glow fades; the water falls back still. She turns to the old woman and helps her up.
+- **Dialogue:** none
+- **Sound:** Running feet, then only the calm river.
+- **Music cue:** The music falls away.
+- **Attach:** Tara, the old flower woman
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
+The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
+Wide shot of the ghat at dusk: the soaked raiders climb out of the river and run away into the dark streets. Tara lowers her hands; the blue glow on the river fades and the water becomes calm again. She turns and gently helps the old flower woman to her feet. Camera: Static, wide.
+No dialogue. Nobody speaks.
+Audio: Running feet, then only the calm river.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 20: Your mother's light  (`o1b_20.mp4`)
+- **Type:** CLOSE-UP, dialogue
+- **Camera:** Close on the old woman.
+- **Action:** 0–3 s: The old flower woman holds Tara's hands, tears of wonder in her eyes. 3–8 s:
+- **Dialogue:** **THE OLD FLOWER WOMAN** *(amazed, with love)*: "You carry your mother's light."
+- **Sound:** The river, a temple bell.
+- **Music cue:** The love theme on a soft flute.
+- **Attach:** The old flower woman
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: the stone steps of the riverside ghat of Rudrapura at dusk: an orange and violet sky, the wide calm river glowing with the last light, small brass oil lamps on the steps, carved stone pillars and a small riverside shrine, nobody else around.
+The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
+Close-up of the old flower woman on the ghat steps at dusk, holding someone's hands in hers, tears of wonder in her kind old eyes, smiling as she speaks. Camera: Close on the old woman.
+Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
+The Old Flower Woman, amazed, with love: "You carry your mother's light."
+Audio: The river, a temple bell.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 21: Someone was watching  (`o1b_21.mp4`)
+- **Type:** MEDIUM, action
+- **Camera:** Slow push-in from behind the curtain.
+- **Action:** 0–4 s: High on a palace balcony above the ghat, **KING DHURJAYA** watched everything. 4–8 s: The masked leader kneels behind him, soaking wet. **The king sent them.** He turns his gold ring slowly, not smiling anymore.
+- **Dialogue:** none
+- **Sound:** Wind, a dripping sound, a ring tapping on stone.
+- **Music cue:** A cold low drone.
+- **Attach:** King Dhurjaya, the raider leader
+
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
+Place: a high carved stone balcony of the palace at dusk, looking down over the river ghat, maroon curtains moving in the wind.
+King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
+The raider leader: a tall lean man in tight black cloth armour, a black iron half-mask over the lower face, sharp cold eyes, a black hood, a long curved black sword; dark purple flames rise along the blade and from his palm.
+On a high carved palace balcony at dusk, King Dhurjaya stands behind a moving maroon curtain looking down toward the river, his face cold and afraid. Behind him the masked raider leader kneels, soaking wet, head bowed. The king slowly turns a gold ring on his finger. Camera: Slow push-in from behind the curtain.
+No dialogue. Nobody speaks.
+Audio: Wind, a dripping sound, a ring tapping on stone.
+No background music.
+Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
+```
+
+## PART 1B · SHOT 22: The first decree  (`o1b_22.mp4`)
 - **Type:** WIDE, dialogue
 - **Camera:** Low angle on the new king at the iron pillar.
-- **Action:** After the wedding. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:
-- **Dialogue:** **KING DHURJAYA** *(loud, looking straight at Tara)*: "From today... magic is forbidden in Rudrapura."
+- **Action:** The next morning. 0–3 s: Soldiers raise a tall black iron pillar in the square, carved with a crossed-out glowing hand. 3–8 s: The new king, to the crowd:
+- **Dialogue:** **KING DHURJAYA** *(loud, looking straight at Tara)*: "From today... Shakti is forbidden in Rudrapura."
 - **Sound:** Hammers on iron, the crowd murmuring.
 - **Music cue:** Low drums.
 - **Attach:** King Dhurjaya
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Low angle in the main square: soldiers raise a tall black iron pillar carved with a crossed-out glowing hand. King Dhurjaya stands in front of it in his heavy gold crown, raising one ringed hand to the crowd, and speaks, staring coldly at someone in the crowd. Camera: Low angle on the new king at the iron pillar.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-King Dhurjaya, loud, looking straight at Tara: "From today... magic is forbidden in Rudrapura."
+King Dhurjaya, loud, looking straight at Tara: "From today... Shakti is forbidden in Rudrapura."
 Audio: Hammers on iron, the crowd murmuring.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1B · SHOT 13: The promise to the law  (`o1b_13.mp4`)
+## PART 1B · SHOT 23: The promise to the law  (`o1b_23.mp4`)
 - **Type:** MEDIUM, action
 - **Camera:** Slow push-in.
 - **Action:** 0–3 s: **THE OLD FLOWER WOMAN** cries over a basket of wilted marigolds. 3–5 s: Tara kneels; her right hand lifts and **blue light begins to glow in her palm**... 5–8 s: She sees the iron pillar behind her, and slowly **closes her fist**. The light goes out. Instead, she takes the fresh flowers from her own hair and puts them in the old woman's basket.
@@ -885,7 +1102,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
 The old flower woman sits crying softly over a basket of wilted marigolds. Tara kneels in front of her and lifts her right hand; soft blue light begins to glow in her palm. She glances at the black iron pillar behind her, and slowly closes her fist; the blue light fades away. Instead, she takes the fresh white jasmine flowers from her own hair and gently places them in the old woman's basket. The old woman smiles through her tears. Camera: Slow push-in.
@@ -895,7 +1112,7 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1B · SHOT 14: He saw everything  (`o1b_14.mp4`)
+## PART 1B · SHOT 24: He saw everything  (`o1b_24.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Devansh, then she turns.
 - **Action:** 0–3 s: Devansh saw it all. He comes beside his wife, soft, amazed. 3–8 s: He speaks.
@@ -906,7 +1123,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Devansh: very handsome Indian warrior commander, age 28, fair skin, the same face as the future demon king but warm and kind, warm brown eyes, long straight black hair tied back with a few loose strands, light stubble, polished silver-steel armour over a white kurta, a deep blue commander's sash across his chest; when he uses his Shakti, blue-white lightning crackles along his sword and around his hands.
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket. Camera: Close on Devansh, then she turns.
@@ -917,32 +1134,32 @@ No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1B · SHOT 15: A promise is stronger  (`o1b_15.mp4`)
+## PART 1B · SHOT 25: A promise is stronger  (`o1b_25.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara.
 - **Action:** 0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.
-- **Dialogue:** **TARA** *(softly, with a small smile)*: "Because a promise is stronger than magic."
+- **Dialogue:** **TARA** *(softly, with a small smile)*: "Because a promise is stronger than Shakti."
 - **Sound:** A breeze, a temple bell.
 - **Music cue:** The love theme begins (piano).
 - **Attach:** Tara
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently. Camera: Close on Tara.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-Tara, softly, with a small smile: "Because a promise is stronger than magic."
+Tara, softly, with a small smile: "Because a promise is stronger than Shakti."
 Audio: A breeze, a temple bell.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
-## PART 1B · SHOT 16: Together they could take my throne  (`o1b_16.mp4`)
+## PART 1B · SHOT 26: Together they could take my throne  (`o1b_26.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Slow push-in on the king.
 - **Action:** 0–3 s: In the throne hall, the king turns the wedding gift box in his fingers. He fears them: the true king's daughter with her mother's magic, and the commander the army loves. 3–8 s: To his minister:
-- **Dialogue:** **KING DHURJAYA** *(slow, poisonous)*: "Her mother's magic... his sword... together they could take my throne."
+- **Dialogue:** **KING DHURJAYA** *(slow, poisonous)*: "Her Shakti... his storm... together they could take my throne."
 - **Sound:** Silence, a ring tapping on gold.
 - **Music cue:** A low cello note.
 - **Attach:** King Dhurjaya
@@ -953,7 +1170,7 @@ Place: King Dhurjaya's throne hall in ancient Hindu temple style: rows of intric
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Close-up of King Dhurjaya on his golden throne, slowly turning a small golden box in his ringed fingers, eyes narrow and greedy, speaking to someone off screen. Camera: Slow push-in on the king.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
-King Dhurjaya, slow, poisonous: "Her mother's magic... his sword... together they could take my throne."
+King Dhurjaya, slow, poisonous: "Her Shakti... his storm... together they could take my throne."
 Audio: Silence, a ring tapping on gold.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
@@ -1194,7 +1411,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 King Dhurjaya: heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.
 Low angle close-up of King Dhurjaya on the palace steps holding up a golden god's helmet, shouting to a crowd, pointing his ringed finger down at someone below. Camera: Low angle on the king on the palace steps.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -1215,7 +1432,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 The old flower woman: a thin elderly Indian village woman, white cotton saree, silver hair in a bun, kind wrinkled face, a basket of orange marigolds.
 Slow pan across an angry crowd in the main square at dusk, raising torches and shouting. Several soldiers and fat ministers in rich robes laugh cruelly. At the end of the pan, the old flower woman stands still among them, crying and shaking her head. Camera: Slow pan across faces.
 No dialogue. Nobody speaks.
@@ -1235,7 +1452,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Tara: breathtakingly beautiful Indian princess, age 26, fair skin, heir of the old king and the witch queen, the most powerful magician alive, long wavy black hair with tiny silver stars woven in, bright silver-grey eyes, a small silver crescent mark on her forehead, flowing deep blue and silver saree, silver bangles, a calm gentle face; when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.
 Close-up of Tara standing in the square, wrists locked in dull grey iron chains, hair loose in the wind, torchlight on her face. She lifts her head, calm and dignified, one tear on her cheek, looking up at the king. Camera: Close on Tara.
 Lip-sync: the character speaks ONLY this one line, slowly and clearly, mouth moving exactly with the words; silent before and after the line.
@@ -1442,7 +1659,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Wide shot from behind Devansh as he walks calmly up the road toward the white palace. Under each step the green grass turns black. At the palace gates a thousand soldiers in armour raise their spears and shields. He does not slow down. Camera: Behind him, toward the palace.
 No dialogue. Nobody speaks.
@@ -1462,7 +1679,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Royal magicians in purple robes on the palace walls fire bright beams of orange and blue energy at Devansh. He calmly raises one open palm; the beams bend in the air and flow into his hand like water. He closes his fist and the glow in the magicians' hands goes dark. They step back, terrified. Camera: Slow push-in.
 No dialogue. Nobody speaks.
@@ -1482,7 +1699,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Devansh after the change: the same handsome face, long straight black hair now loose and flowing, glowing golden eyes, cracked silver-steel armour dusted with grey ash, the torn blue sash hanging from one shoulder, a faded red thread on his right wrist, a dark red and silver aura rising around him like smoke.
 Overhead shot: thousands of soldiers charge at Devansh from every side. As they reach him, glowing streams of light flow out of them and into his body; they fall to their knees and fade into drifting grey dust that blows away. He keeps walking forward without stopping. Camera: Overhead, then ground level.
 No dialogue. Nobody speaks.
@@ -1650,7 +1867,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds.
-Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (magic is forbidden here).
+Place: the ancient Indian kingdom of Rudrapura long ago: an ancient Hindu stone palace-temple on a hill with tall carved shikhara towers, a towering gopuram gateway, carved stone pillars and saffron flags (classic ancient Indian temple architecture, no domes), a busy market of mud houses with thatched roofs, a wide river with stone ghats, and in the main square a tall black iron pillar carved with the symbol of an open glowing hand crossed out (Shakti is forbidden here).
 Aerial shot at dusk: a huge swirling red storm sweeps over the whole kingdom of Rudrapura. In the streets far below, the dark silhouettes of villagers are wrapped in red mist and vanish from sight. Inside the red mist there is a very faint soft blue shimmer. Ominous and silent. Camera: Aerial over the whole kingdom.
 No dialogue. Nobody speaks.
 Audio: Wind like a scream, then nothing.
@@ -1759,6 +1976,6 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 
 ## Teaser Shorts
 - Part 1A: Short A = the Shakti fight (lightning dome, wind slash, tornado, sky lightning) + "Commander Devansh has returned!" (shots 1–13). Short B = the flower: "Shakti is for war. For you... I climb." + the blush + the water magic (shots 15–24).
-- Part 1B: her father's promise + the king falls (shots 1–5).
+- Part 1B: Short A = Tara's fight: "I don't need saving." → the river rises → the light burst (shots 12–18). Short B = the promise + the king falls (shots 1–5).
 - Part 2: "I broke no promise" → the ash → golden eyes (shots 12, 16, 19).
 - Part 3: "You broke your own law. My family paid." → the spear breaks (shots 6–9).

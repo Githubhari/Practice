@@ -1,6 +1,6 @@
 # SPECIAL SHORT: "THE FIRST MEETING" (40 s)
 
-**Upload: Tuesday 22 Dec, 6:30 PM IST**, the day before Part 1B: Tuesday shows their past, Wednesday their present. How the commander met the princess. Devansh is 12, Tara is 10, King Suryavardhan is about 40 (16 years before Part 1A).
+**Upload: TODAY, Tuesday 15 Dec, 6:30 PM IST**, the day before Part 1A: Tuesday shows their past, Wednesday their present. How the commander met the princess. Devansh is 12, Tara is 10, King Suryavardhan is about 40 (16 years before Part 1A).
 Vertical 9:16. 9 Gemini clips; Mitra uses the best 3–5 s of each, so it moves fast with no lag. Save as `fm_01.mp4 … fm_09.mp4`.
 
 ## Mitra's text cards in the edit (not in the prompts)
@@ -40,7 +40,7 @@ Semi-realistic 2D anime film style, full body character sheet, plain background.
 | 9 | 35–38 s | Friends | — |
 | end | 38–40 s | Match cut to grown-up Devansh and Tara (Mitra's edit) | — |
 
-38–40 s: **Mitra's edit, no new clip needed:** a match cut from the wooden sword to grown-up Devansh's lightning sword (Part 1A), then grown-up Tara's smile, and the text **"HE PROTECTED HER KINGDOM... AND HER SMILE."** → **"TOMORROW · PART 1B: THE KING'S PROMISE · 6:30 PM"**. It loops back to the four lamps.
+38–40 s: **Mitra's edit, no new clip needed:** a match cut from the wooden sword to grown-up Devansh's lightning sword (Part 1A), then grown-up Tara's smile, and the text **"HE PROTECTED HER KINGDOM... AND HER SMILE."** → **"TOMORROW · PART 1A: THE COMMANDER & THE PRINCESS · 6:30 PM"**. It loops back to the four lamps.
 
 ## SHOT 1: Alone  (`fm_01.mp4`)
 * **Time in the Short:** 0–5 s

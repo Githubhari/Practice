@@ -4,9 +4,9 @@
 Vertical 9:16. Only 5 Gemini clips; Mitra uses the best 6–8 s of each, so it moves fast with no lag. Save as `fm_01.mp4 … fm_05.mp4`.
 
 ## Mitra's text cards in the edit (not in the prompts)
-- 0 s: **"HE LOST HIS FATHER AND MOTHER IN THE GREAT WAR."**
-- 2 s: **"HIS BROTHER AND SISTER GAVE HIM THEIR LAST FOOD."**
-- 4 s: **"HE HAD NOTHING LEFT..."** → the festival drums hit.
+- 0 s (father and mother fade): **"HIS FATHER AND MOTHER LEFT THE WORLD IN THE GREAT WAR."**
+- 3 s (brother and sister fade): **"HIS BROTHER AND SISTER GAVE HIM THEIR LAST FOOD... AND LEFT TOO."**
+- 6 s (last lamp out): **"NOW HE WAS ALONE."** → the festival drums hit.
 
 ## Character images (make these first)
 **Little Devansh (12):**
@@ -29,8 +29,8 @@ Semi-realistic 2D anime film style, full body character sheet, plain background.
 ## Shot list
 | # | Time | Shot | Line |
 |---|---|---|---|
-| 1 | 0–6 s | Alone | — |
-| 2 | 6–14 s | Beggars don't belong here | *"Beggars don't belong at the king's festival."* |
+| 1 | 0–7 s | They left the world | — |
+| 2 | 7–14 s | Beggars don't belong here | *"Beggars don't belong at the king's festival."* |
 | 3 | 14–22 s | Three against one? | *"Three against one? How brave."* |
 | 4 | 22–31 s | I'm Tara | *"I'm Tara. You're coming with me."* |
 | 5 | 31–37 s | He stays | — |
@@ -38,26 +38,27 @@ Semi-realistic 2D anime film style, full body character sheet, plain background.
 
 37–40 s: **Mitra's edit, no new clip needed:** a match cut from the wooden sword to grown-up Devansh's lightning sword (Part 1A), then grown-up Tara's smile, and the text **"HE PROTECTED HER KINGDOM... AND HER SMILE."** → **"TOMORROW · PART 1A: THE COMMANDER & THE PRINCESS · 6:30 PM"**. It loops back to the four lamps.
 
-## SHOT 1: Alone  (`fm_01.mp4`)
-* **Time in the Short:** 0–6 s
-* **Camera:** Slow push-in from behind, then side profile.
-* **Action:** Grey dawn. Little Devansh sits alone on the ghat steps in front of **four small oil lamps** (father, mother, brother, sister). One by one they flicker out. He stands up with empty eyes and walks away.
+## SHOT 1: They left the world  (`fm_01.mp4`)
+* **Time in the Short:** 0–7 s
+* **Camera:** Slow push-in from behind, then close on the lamps.
+* **Action:** Grey dawn. Little Devansh sits on the ghat steps in front of **four small oil lamps**. In the light of each flame, a soft glowing memory appears: **his father, his mother, his brother and his sister**, smiling at him. One by one they fade into the light and the flames go out. He stands up with empty eyes and walks away, alone.
 * **Dialogue:** none
-* **Sound:** Wind, the river, one flame hissing out. Then silence.
+* **Sound:** Wind, the river, each flame going out with a soft hiss. Then silence.
 
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, cinematic lighting, smooth natural motion, vertical 9:16, 8 seconds, fast energetic pacing.
 Place: the empty stone steps of the river ghat of Rudrapura at grey dawn, mist on the water, four small oil lamps flickering in a row on the bottom step, a few fallen marigold petals.
 Little Devansh, age 12: a thin Indian lad with fair skin, warm brown eyes that look tired and sad, messy shoulder-length black hair, a faded torn white kurta and a frayed blue cloth tied around his waist, bare feet, a small wooden practice sword tied at his back; when he uses his Shakti, tiny blue-white sparks of lightning and a gust of wind flicker around his hand.
-Little Devansh sits alone on the stone steps in grey misty dawn, looking at four small oil lamps flickering in a row in front of him. One by one the small flames flicker out. He slowly stands up with sad empty eyes, turns and walks away up the steps. Camera: Slow push-in from behind, then side profile.
+His family as glowing golden memories: a strong kind father in a soldier's silver armour, a gentle mother in a simple cotton saree, an older brother of about 16 and an older sister of about 14 in simple village clothes, all with warm brown eyes like Devansh.
+Little Devansh sits alone on the stone steps in grey misty dawn in front of four small oil lamps. Above the lamps, four soft glowing see-through memories of his family appear in warm golden light: his father in a soldier's armour, his mother, his older brother and his older sister, all smiling gently at him. One by one each glowing figure fades away into the light and its lamp flickers out. Devansh slowly stands up with sad empty eyes and walks away up the steps. Gentle, sad, beautiful, not scary. Camera: Slow push-in from behind, then close on the lamps.
 No dialogue. Nobody speaks.
-Audio: Wind, the river, one flame hissing out. Then silence.
+Audio: Wind, the river, each flame going out with a soft hiss. Then silence.
 No background music.
 Avoid: red liquid, fire touching people, extra characters, changes of clothes or hair, distorted face, extra fingers, warped hands, morphing, flickering, on-screen text, subtitles, watermark.
 ```
 
 ## SHOT 2: Beggars don't belong here  (`fm_02.mp4`)
-* **Time in the Short:** 6–14 s
+* **Time in the Short:** 7–14 s
 * **Camera:** Tracking with him, then low angle on the nobles.
 * **Action:** 0–3 s: The royal festival; hungry Devansh picks up a mango that rolled to his feet. 3–8 s: Three spoiled noble lads knock it out of his hand; their leader, purple fire in his palm:
 * **Dialogue:** THE NOBLE LAD: *"Beggars don't belong at the king's festival."*

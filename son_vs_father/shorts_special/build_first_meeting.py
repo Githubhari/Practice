@@ -17,6 +17,8 @@ C = {
              "when she uses her Shakti, glowing ribbons of water and soft blue-white light flow from her palms.",
     "BRATS": "Three spoiled noble lads, about age 13, in rich maroon and gold silk with gold chains, proud sneering faces; small purple flames "
              "flicker in their palms.",
+    "FAM": "His family as glowing golden memories: a strong kind father in a soldier's silver armour, a gentle mother in a simple cotton saree, "
+           "an older brother of about 16 and an older sister of about 14 in simple village clothes, all with warm brown eyes like Devansh.",
     "MKING": "King Suryavardhan in his middle age, about 40: a kind noble Indian king, black beard with the first grey strands, warm smile, "
              "white and gold royal robes, a simple gold crown.",
 }
@@ -30,13 +32,16 @@ P = {
 
 # (title, seconds_in_edit, camera, action, dialogue (who, line, how) or None, sound, chars, place, prompt)
 SHOTS = [
-    ("Alone", "0–6 s", "Slow push-in from behind, then side profile.",
-     "Grey dawn. Little Devansh sits alone on the ghat steps in front of **four small oil lamps** (father, mother, brother, sister). "
-     "One by one they flicker out. He stands up with empty eyes and walks away.",
-     None, "Wind, the river, one flame hissing out. Then silence.", ["LDEV"], "STEPS",
-     "Little Devansh sits alone on the stone steps in grey misty dawn, looking at four small oil lamps flickering in a row in front of him. "
-     "One by one the small flames flicker out. He slowly stands up with sad empty eyes, turns and walks away up the steps."),
-    ("Beggars don't belong here", "6–14 s", "Tracking with him, then low angle on the nobles.",
+    ("They left the world", "0–7 s", "Slow push-in from behind, then close on the lamps.",
+     "Grey dawn. Little Devansh sits on the ghat steps in front of **four small oil lamps**. In the light of each flame, a soft glowing memory appears: "
+     "**his father, his mother, his brother and his sister**, smiling at him. One by one they fade into the light and the flames go out. "
+     "He stands up with empty eyes and walks away, alone.",
+     None, "Wind, the river, each flame going out with a soft hiss. Then silence.", ["LDEV", "FAM"], "STEPS",
+     "Little Devansh sits alone on the stone steps in grey misty dawn in front of four small oil lamps. Above the lamps, four soft glowing "
+     "see-through memories of his family appear in warm golden light: his father in a soldier's armour, his mother, his older brother and his "
+     "older sister, all smiling gently at him. One by one each glowing figure fades away into the light and its lamp flickers out. Devansh slowly "
+     "stands up with sad empty eyes and walks away up the steps. Gentle, sad, beautiful, not scary."),
+    ("Beggars don't belong here", "7–14 s", "Tracking with him, then low angle on the nobles.",
      "0–3 s: The royal festival; hungry Devansh picks up a mango that rolled to his feet. 3–8 s: Three spoiled noble lads knock it out of his hand; their leader, purple fire in his palm:",
      ("THE NOBLE LAD", "Beggars don't belong at the king's festival.", "sneering, arrogant"),
      "Festival drums, a mango hitting stone, mocking laughter.", ["LDEV", "BRATS"], "FEST",
@@ -86,9 +91,9 @@ def main():
          "Vertical 9:16. Only 5 Gemini clips; Mitra uses the best 6–8 s of each, so it moves fast with no lag. "
          "Save as `fm_01.mp4 … fm_05.mp4`.", "",
          "## Mitra's text cards in the edit (not in the prompts)",
-         "- 0 s: **\"HE LOST HIS FATHER AND MOTHER IN THE GREAT WAR.\"**",
-         "- 2 s: **\"HIS BROTHER AND SISTER GAVE HIM THEIR LAST FOOD.\"**",
-         "- 4 s: **\"HE HAD NOTHING LEFT...\"** → the festival drums hit.", "",
+         "- 0 s (father and mother fade): **\"HIS FATHER AND MOTHER LEFT THE WORLD IN THE GREAT WAR.\"**",
+         "- 3 s (brother and sister fade): **\"HIS BROTHER AND SISTER GAVE HIM THEIR LAST FOOD... AND LEFT TOO.\"**",
+         "- 6 s (last lamp out): **\"NOW HE WAS ALONE.\"** → the festival drums hit.", "",
          "## Character images (make these first)"]
     for name, k in [("Little Devansh (12)", "LDEV"), ("Little Tara (10)", "LTARA"),
                     ("The three noble lads", "BRATS"), ("King Suryavardhan, middle age", "MKING")]:

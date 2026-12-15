@@ -538,7 +538,7 @@ def main():
            "## Character images (make these first in Gemini, attach them to every shot they appear in)",
            ]
     imgs = [("Devansh (commander)", "DEV"), ("Devansh (changed)", "DEVR"), ("Tara", "TARA"), ("Tara (riding clothes, Part 1A forest)", "TARAW"), ("King Suryavardhan", "GOOD"),
-            ("The royal herald", "HERALD"), ("The enemy captain", "CAPTAIN"), ("King Dhurjaya", "KING"),
+            ("The royal herald", "HERALD"), ("The enemy captain", "CAPTAIN"), ("The raider leader (Part 1B)", "MASK"), ("King Dhurjaya", "KING"),
             ("Vajraketu", "VAJ"), ("The old flower woman", "AMMA")]
     for name, k in imgs:
         out += [f"**{name}:**", "```", "Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, "

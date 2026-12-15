@@ -49,6 +49,10 @@ Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation,
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. a tall invader in black iron armour with a red sash, an open iron helmet with a red plume, a hard bearded face with cold grey eyes, a curved black sword; dark purple flames rise from his palm.
 ```
+**The raider leader (Part 1B):**
+```
+Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. a tall lean man in tight black cloth armour, a black iron half-mask over the lower face, sharp cold eyes, a black hood, a long curved black sword; dark purple flames rise along the blade and from his palm.
+```
 **King Dhurjaya:**
 ```
 Semi-realistic 2D anime film style, like a high-budget Korean manhwa adaptation, full body character design, plain light background. heavy-set Indian king, about 50, thick black moustache, small cold eyes, a heavy gold crown, many gold rings, maroon and gold royal robes, a thin cruel smile.

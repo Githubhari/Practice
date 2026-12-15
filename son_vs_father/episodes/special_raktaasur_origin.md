@@ -1141,7 +1141,7 @@ Avoid: red liquid, fire touching people, extra characters, changes of clothes or
 ## PART 1B · SHOT 25: A promise is stronger  (`o1b_25.mp4`)
 - **Type:** CLOSE-UP, dialogue
 - **Camera:** Close on Tara.
-- **Action:** 0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.
+- **Action:** 0–3 s: She looks at him, her oldest friend, the only one who never feared her power. 3–8 s: She smiles.
 - **Dialogue:** **TARA** *(softly, with a small smile)*: "Because a promise is stronger than Shakti."
 - **Sound:** A breeze, a temple bell.
 - **Music cue:** The love theme begins (piano).

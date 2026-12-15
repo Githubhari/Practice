@@ -303,7 +303,7 @@ PARTS = [
    "Market sounds, softer.", "—", "Devansh, Tara", ["DEV", "TARA"], "CITY",
    "Close-up of Devansh in the market crowd, warm brown eyes full of wonder, looking at Tara beside him as she stands up from the flower basket."),
   ("A promise is stronger", "CLOSE-UP, dialogue", "Close on Tara.",
-   "0–3 s: She looks at him for the first time. Nobody has ever looked at her without fear. 3–8 s: She smiles.",
+   "0–3 s: She looks at him, her oldest friend, the only one who never feared her power. 3–8 s: She smiles.",
    ("TARA", "Because a promise is stronger than Shakti.", "softly, with a small smile"),
    "A breeze, a temple bell.", "The love theme begins (piano).", "Tara", ["TARA"], "CITY",
    "Close-up of Tara looking up at Devansh, surprised that he is not afraid of her. A soft breeze moves the stars in her hair. She smiles gently."),

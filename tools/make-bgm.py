@@ -439,6 +439,14 @@ def c_pfft():  # empty bottle wheeze
     return (n * 0.35 + np.sign(np.sin(ph)) * 0.15) * np.sin(np.pi * t / d) * 0.6
 
 
+def c_clank():  # weight plates knocking together
+    d = 0.4; t = tt(d); v = np.zeros(len(t))
+    for f, a in ((420, .5), (1130, .3), (2270, .15)):
+        v += a * np.sin(2 * np.pi * f * t) * np.exp(-t * 14)
+    n = rng.standard_normal(len(t)) * np.exp(-t * 60) * 0.4
+    return (v + n) * 0.8
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
@@ -450,7 +458,8 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'RAIN': c_rain, 'THUNDER': c_thunder, 'ZAP': c_zap,
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
-       'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft}
+       'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
+       'CLANK': c_clank}
 
 
 # ---------- composition ----------

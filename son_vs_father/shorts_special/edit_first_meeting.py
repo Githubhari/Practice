@@ -8,6 +8,7 @@ import os
 import sys
 
 import numpy as np
+from scipy.signal import fftconvolve
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "origin"))
@@ -31,7 +32,7 @@ E.SHOTS = [
       ovl=[(0.2, 3.3, "low", "HIS FATHER AND MOTHER|LEFT THE WORLD|IN THE GREAT WAR."),
            (3.5, 6.8, "low", "HIS BROTHER AND SISTER|GAVE HIM THEIR LAST FOOD...|AND LEFT TOO.")]),
     S("fm1", 7.0, 10.0, speed=0.7, z=(1.1, 1.18), c=(0.5, 0.45), grade="warm", gain=0.5, bloom=0.35, cue="souls",
-      sfx=[(0.3, "chime", 0.9), (1.2, "chime", 0.6)], fx=dict(dream=(-1, 1.8)),
+      sfx=[(0.0, "ascend", 1.0)], fx=dict(dream=(-1, 1.8)),
       ovl=[(2.1, 4.3, "low", "NOW HE WAS|ALONE.")]),
     # ---- the festival and the princes
     S("fm2", 0.6, 8.2, z=(1.0, 1.08), grade="warm", tin="flash", vox=[(1.5, 3.1), (3.9, 6.7)],
@@ -47,7 +48,7 @@ E.SHOTS = [
       sfx=[(0.6, "crack", 0.4)], fx=dict(glow=1, bars=(-1, 0.6))),
     # ---- the fireballs, the wave, Tara
     S("fm4", 1.6, 8.0, z=(1.0, 1.06), grade="warm", tin="whip", vox=[(2.55, 8.0)], cue="wave",
-      sfx=[(0.0, "whoosh", 0.8), (0.9, "boom", 0.9), (1.0, "chime", 0.8)],
+      sfx=[(0.0, "whoosh", 0.8), (0.9, "boom", 0.9), (0.95, "whoosh", 0.6)],
       fx=dict(hits=[(0.9, (0.33, 0.42), True)])),
     # ---- the fireball at her back: slow motion, his lightning, it vanishes
     S("fm6", 0.6, 1.6, speed=0.5, z=(1.04, 1.12), c=(0.45, 0.4), grade="warm", gain=0.0, cue="zap",
@@ -128,6 +129,38 @@ def overlay(img, kind, txt, lt, d, rng):
 
 
 E.overlay = overlay
+_sfx = E.sfx
+
+
+def sfx(name, rng):
+    """'ascend': the souls leaving - a soft breath of air rising, with a shimmering chord of light that swells slowly
+    and fades into a long reverb (no bells, no plucks)."""
+    if name != "ascend":
+        return _sfx(name, rng)
+    SR = E.SR
+    n = int(6.0 * SR)
+    t = np.arange(n) / SR
+    env = np.clip(t / 1.8, 0, 1) ** 2 * np.exp(-np.clip(t - 2.6, 0, None) * 0.9)
+    tone = np.zeros(n)
+    for f, g in [(293.7, 1.0), (440.0, 0.8), (587.3, 0.6), (740.0, 0.35), (880.0, 0.3), (1174.7, 0.15)]:
+        for det in (-1.2, 1.2):                                           # two slightly detuned voices: shimmer
+            vib = 1 + 0.003 * np.sin(2 * np.pi * 4.5 * t + f)
+            tone += np.sin(2 * np.pi * (f + det) * np.cumsum(vib) / SR) * g
+    tone *= env * 0.05
+    sweep = np.zeros(n)                                                   # the breath of air rising
+    noise = rng.normal(0, 1, n)
+    for k in range(0, n, SR // 10):
+        c = 500 + 3500 * min(1, k / (3.0 * SR))
+        seg = SH.sosfilt(SH.sos("bandpass", [c * 0.7, c * 1.4]), noise[k:k + SR // 10 + 2000])[:SR // 10]
+        sweep[k:k + len(seg)] += seg
+    sweep *= np.clip(t / 2.0, 0, 1) * np.exp(-np.clip(t - 3.0, 0, None) * 1.2) * 0.12
+    x = tone + sweep
+    ir = rng.normal(0, 1, int(2.5 * SR)) * np.exp(-np.arange(int(2.5 * SR)) / SR * 2.2)      # a long soft reverb
+    wet = fftconvolve(x, ir)[:n] * 0.02
+    return x * 0.7 + wet
+
+
+E.sfx = sfx
 
 if __name__ == "__main__":
     E.main()

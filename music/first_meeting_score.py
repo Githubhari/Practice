@@ -21,7 +21,7 @@ TPS = 960
 C = json.loads(os.environ["P1A_CUES"])
 DUR = C["DUR"]
 PROG = {"piano": 0, "strings": 48, "slowstr": 49, "trem": 44, "pizz": 45, "cello": 42, "flute": 73, "sitar": 104,
-        "harp": 46, "choir": 52, "brass": 61, "horn": 60, "timp": 47, "taiko": 116, "hit": 55, "pad": 89}
+        "harp": 46, "voice": 53, "spacepad": 91, "choir": 52, "brass": 61, "horn": 60, "timp": 47, "taiko": 116, "hit": 55, "pad": 89}
 ev = {}
 
 
@@ -46,12 +46,15 @@ mel = [(0.6, 69, 1.2), (1.8, 67, 0.6), (2.4, 65, 1.6), (4.2, 64, 0.8), (5.0, 62,
 for tt, n, d in mel:
     note("flute", o + tt, n, d, 78)
 
-# ---- the souls rise: a soft choir and a harp rising into the light, then one lonely flute note as he walks
+# ---- the souls rise: no plucks. A slow swell of "ooh" voices, a choir pad and high strings that lift into the light
+# and hang there, over a low D drone; one long lonely flute note as he walks away.
 sl = C["souls"]
-chord("choir", sl, [62, 65, 69], f - sl - 0.4, 62)
-for k, n in enumerate([62, 65, 69, 74, 77, 81, 86]):
-    note("harp", sl + 0.3 + k * 0.18, n, 1.6, 55)
-note("flute", sl + 3.0, 62, f - sl - 3.2, 60)
+note("cello", sl, 38, f - sl - 0.3, 58)
+chord("voice", sl + 0.2, [62, 66, 69], f - sl - 0.6, 70)            # D major: the light, not the grief
+chord("spacepad", sl, [50, 57, 62, 69], f - sl - 0.3, 66)
+for k, n in enumerate([74, 78, 81]):                                    # high strings enter one by one as they rise
+    note("slowstr", sl + 0.6 + k * 0.7, n, f - sl - 1.4 - k * 0.7, 52 + k * 6)
+note("flute", sl + 3.2, 69, f - sl - 3.6, 58)
 
 # ---- the festival (D major, bright) then tension
 B = 60 / 112
@@ -139,7 +142,7 @@ midp = os.path.join(HERE, "first_meeting_score.mid")
 mid.save(midp)
 raw = os.path.join(HERE, "_fm_raw.wav")
 subprocess.run(["fluidsynth", "-ni", "-g", "0.6", "-r", "48000", "-F", raw, SF2, midp], check=True, capture_output=True)
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"atrim=0:{DUR},afade=t=out:st={DUR - 1.0}:d=1.0",
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"aecho=0.8:0.75:70|140|230:0.32|0.22|0.14,lowpass=f=9000,atrim=0:{DUR},afade=t=out:st={DUR - 1.0}:d=1.0",
                 os.path.join(HERE, "first_meeting_score.wav")], check=True)
 os.remove(raw)
 print("wrote first_meeting_score.wav")

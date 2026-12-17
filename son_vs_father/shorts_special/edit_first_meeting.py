@@ -27,9 +27,9 @@ E.SHOTS = [
     # ---- the lamps: his family fades
     S("fm1", 0.4, 8.0, z=(1.06, 1.16), c=(0.5, 0.45), grade="warm", tin="fadein", vox=[(1.6, 4.6), (6.1, 7.5)],
       cue="open", bloom=0.3, sfx=[(0.0, "boom", 0.5)],
-      ovl=[(0.0, 2.7, "caption", "HIS FATHER AND MOTHER LEFT THE WORLD IN THE GREAT WAR."),
-           (2.8, 5.5, "caption", "HIS BROTHER AND SISTER GAVE HIM THEIR LAST FOOD... AND LEFT TOO."),
-           (5.6, 7.6, "caption", "NOW HE WAS ALONE.")]),
+      ovl=[(0.0, 2.7, "big", "HIS FATHER AND MOTHER|LEFT THE WORLD|IN THE GREAT WAR."),
+           (2.8, 5.5, "big", "HIS BROTHER AND SISTER|GAVE HIM THEIR LAST FOOD...|AND LEFT TOO."),
+           (5.6, 7.6, "big", "NOW HE WAS|ALONE.")]),
     # ---- the festival and the princes
     S("fm2", 0.6, 8.2, z=(1.0, 1.08), grade="warm", tin="flash", vox=[(1.6, 3.2), (3.8, 5.5), (5.5, 8.1)],
       cue="fest", sfx=[(0.0, "hit", 0.6), (7.1, "riser", 0.5)], fx=FEST),
@@ -58,9 +58,9 @@ E.SHOTS = [
     # ---- the match cut: grown up
     S("up2", 12.0, 13.4, z=(1.06, 1.1), c=(0.5, 0.42), tin="whitein", gain=0.0, cue="adult",
       sfx=[(0.0, "boom", 0.8), (0.1, "crack", 0.8)], fx=dict(war=1, glow=1),
-      ovl=[(0.1, 1.4, "caption", "HE PROTECTED HER KINGDOM...")]),
+      ovl=[(0.1, 1.4, "big", "HE PROTECTED|HER KINGDOM...")]),
     S("up10", 3.2, 4.8, z=(1.04, 1.08), grade="warm", tin="fade", gain=0.0, bloom=0.25, fx=dict(leaks=1),
-      ovl=[(0.0, 1.6, "caption", "...AND HER SMILE.")]),
+      ovl=[(0.0, 1.6, "big", "...AND HER|SMILE.")]),
     CARD("fmend", 3.6, cue="end"),
 ]
 
@@ -102,6 +102,25 @@ def card_frame(kind, t, dur, rng):
 
 
 E.card_frame = card_frame
+_ovl = E.overlay
+
+
+def overlay(img, kind, txt, lt, d, rng):
+    """'big': a 2-3 line caption at the top, large enough to read on a phone."""
+    if kind != "big":
+        return _ovl(img, kind, txt, lt, d, rng)
+    rows = txt.split("|")
+    L = E.cached("big:" + txt, lambda: E.text_layer(
+        [(r, 78 if i == len(rows) - 1 else 64, E.GOLD if i == len(rows) - 1 else E.CREAM, "Bold" if i == len(rows) - 1 else "Regular",
+          210 + i * 96) for i, r in enumerate(rows)], blur=12))
+    a = min(np.clip(lt / 0.4, 0, 1), np.clip((d - lt) / 0.4, 0, 1))
+    top = img.astype(np.float32)
+    shade = np.clip(1 - np.arange(E.H) / 620, 0, 1)[:, None, None] * 0.55 * a      # darken the top for the words
+    img = (top * (1 - shade)).astype(np.uint8)
+    return E.sweep(E.over(img, L, a), L, np.clip(lt / max(d, 0.1), 0, 1))
+
+
+E.overlay = overlay
 
 if __name__ == "__main__":
     E.main()

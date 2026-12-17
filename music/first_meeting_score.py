@@ -42,9 +42,16 @@ def chord(inst, t, ns, d, v):
 o, f = C["open"], C["fest"]
 chord("slowstr", o + 0.2, [50, 53, 57], f - o - 0.3, 55)
 note("cello", o + 0.2, 38, f - o - 0.3, 60)
-mel = [(0.6, 69, 1.2), (1.8, 67, 0.6), (2.4, 65, 1.6), (4.2, 64, 0.8), (5.0, 62, 2.2)]
+mel = [(0.6, 69, 1.2), (1.8, 67, 0.6), (2.4, 65, 1.6), (4.2, 64, 0.8), (5.0, 62, 1.6)]
 for tt, n, d in mel:
     note("flute", o + tt, n, d, 78)
+
+# ---- the souls rise: a soft choir and a harp rising into the light, then one lonely flute note as he walks
+sl = C["souls"]
+chord("choir", sl, [62, 65, 69], f - sl - 0.4, 62)
+for k, n in enumerate([62, 65, 69, 74, 77, 81, 86]):
+    note("harp", sl + 0.3 + k * 0.18, n, 1.6, 55)
+note("flute", sl + 3.0, 62, f - sl - 3.2, 60)
 
 # ---- the festival (D major, bright) then tension
 B = 60 / 112

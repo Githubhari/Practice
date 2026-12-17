@@ -24,12 +24,15 @@ FEST = dict(leaks=1)
 LOVE = dict(petals=1, leaks=1)
 
 E.SHOTS = [
-    # ---- the lamps: his family fades
-    S("fm1", 0.4, 8.0, z=(1.06, 1.16), c=(0.5, 0.45), grade="warm", tin="fadein", vox=[(1.7, 4.0), (4.5, 6.9)],
+    # ---- the lamps: his family speaks, then their souls dissolve into light, the lamps go out, he stands up alone.
+    # The captions sit low (over the steps) so the family's faces stay clear.
+    S("fm1", 0.2, 7.0, z=(1.04, 1.1), c=(0.5, 0.45), grade="warm", tin="fadein", vox=[(1.7, 4.0), (4.5, 6.9)],
       cue="open", bloom=0.3, sfx=[(0.0, "boom", 0.5)],
-      ovl=[(0.0, 2.7, "big", "HIS FATHER AND MOTHER|LEFT THE WORLD|IN THE GREAT WAR."),
-           (2.8, 5.5, "big", "HIS BROTHER AND SISTER|GAVE HIM THEIR LAST FOOD...|AND LEFT TOO."),
-           (5.6, 7.6, "big", "NOW HE WAS|ALONE.")]),
+      ovl=[(0.2, 3.3, "low", "HIS FATHER AND MOTHER|LEFT THE WORLD|IN THE GREAT WAR."),
+           (3.5, 6.8, "low", "HIS BROTHER AND SISTER|GAVE HIM THEIR LAST FOOD...|AND LEFT TOO.")]),
+    S("fm1", 7.0, 10.0, speed=0.7, z=(1.1, 1.18), c=(0.5, 0.45), grade="warm", gain=0.5, bloom=0.35, cue="souls",
+      sfx=[(0.3, "chime", 0.9), (1.2, "chime", 0.6)], fx=dict(dream=(-1, 1.8)),
+      ovl=[(2.1, 4.3, "low", "NOW HE WAS|ALONE.")]),
     # ---- the festival and the princes
     S("fm2", 0.6, 8.2, z=(1.0, 1.08), grade="warm", tin="flash", vox=[(1.5, 3.1), (3.9, 6.7)],
       cue="fest", sfx=[(0.0, "hit", 0.6), (7.1, "riser", 0.5)], fx=FEST),
@@ -108,15 +111,18 @@ _ovl = E.overlay
 
 def overlay(img, kind, txt, lt, d, rng):
     """'big': a 2-3 line caption at the top, large enough to read on a phone."""
-    if kind != "big":
+    if kind not in ("big", "low"):
         return _ovl(img, kind, txt, lt, d, rng)
     rows = txt.split("|")
-    L = E.cached("big:" + txt, lambda: E.text_layer(
+    y0 = 210 if kind == "big" else 1120
+    L = E.cached(kind + ":" + txt, lambda: E.text_layer(
         [(r, 78 if i == len(rows) - 1 else 64, E.GOLD if i == len(rows) - 1 else E.CREAM, "Bold" if i == len(rows) - 1 else "Regular",
-          210 + i * 96) for i, r in enumerate(rows)], blur=12))
+          y0 + i * 96) for i, r in enumerate(rows)], blur=12))
     a = min(np.clip(lt / 0.4, 0, 1), np.clip((d - lt) / 0.4, 0, 1))
     top = img.astype(np.float32)
-    shade = np.clip(1 - np.arange(E.H) / 620, 0, 1)[:, None, None] * 0.55 * a      # darken the top for the words
+    ys = np.arange(E.H)
+    band = np.clip(1 - ys / 620, 0, 1) if kind == "big" else np.clip(1 - np.abs(ys - (y0 + 150)) / 330, 0, 1)
+    shade = band[:, None, None] * 0.55 * a                                           # darken behind the words
     img = (top * (1 - shade)).astype(np.uint8)
     return E.sweep(E.over(img, L, a), L, np.clip(lt / max(d, 0.1), 0, 1))
 

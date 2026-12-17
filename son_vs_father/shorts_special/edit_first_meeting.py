@@ -1,0 +1,107 @@
+"""Special Short: THE FIRST MEETING (vertical 1080x1920, ~48 s).
+Uses the Part 1A editor's engine (edit_part1a.py: speed ramps, shockwaves, impact frames, bars, glow, light leaks,
+petals, subtitles, ducked score) with its own shots, lines, end card and score (music/first_meeting_score.py).
+Raw clips: shorts_special/raw/in1..in7.mp4 (in5 is a duplicate of in4, unused).
+Usage: python edit_first_meeting.py -> shorts_special/first_meeting_short.mp4
+"""
+import os
+import sys
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "origin"))
+import edit_part1a as E  # noqa: E402
+
+SH = E.SH
+RAW = os.path.join(HERE, "raw")
+SH.SRC.update({f"fm{i}": os.path.join(RAW, f"in{i}.mp4") for i in (1, 2, 3, 4, 6, 7)})
+E.OUT = os.path.join(HERE, "first_meeting_short.mp4")
+E.TMP = os.path.join(HERE, "_fm")
+E.SCORE = "first_meeting_score"
+S, CARD = E.S, E.CARD
+FEST = dict(leaks=1)
+LOVE = dict(petals=1, leaks=1)
+
+E.SHOTS = [
+    # ---- the lamps: his family fades
+    S("fm1", 0.4, 8.0, z=(1.06, 1.16), c=(0.5, 0.45), grade="warm", tin="fadein", vox=[(1.6, 4.6), (6.1, 7.5)],
+      cue="open", bloom=0.3, sfx=[(0.0, "boom", 0.5)],
+      ovl=[(0.0, 2.7, "caption", "HIS FATHER AND MOTHER LEFT THE WORLD IN THE GREAT WAR."),
+           (2.8, 5.5, "caption", "HIS BROTHER AND SISTER GAVE HIM THEIR LAST FOOD... AND LEFT TOO."),
+           (5.6, 7.6, "caption", "NOW HE WAS ALONE.")]),
+    # ---- the festival and the princes
+    S("fm2", 0.6, 8.2, z=(1.0, 1.08), grade="warm", tin="flash", vox=[(1.6, 3.2), (3.8, 5.5), (5.5, 8.1)],
+      cue="fest", sfx=[(0.0, "hit", 0.6), (7.1, "riser", 0.5)], fx=FEST),
+    # ---- the real fight: duck, block, (slow) sweep, stance
+    S("fm3", 0.2, 4.2, z=(1.04, 1.1), grade="warm", tin="punch", shake=2.5, vox=[(0.3, 1.2)], cue="fight",
+      sfx=[(0.3, "whoosh", 0.9), (1.8, "crack", 0.5), (1.9, "hit", 0.8), (3.2, "whoosh", 0.7)],
+      fx=dict(bars=(-1, 99), hits=[(0.45, (0.45, 0.5), False), (1.9, (0.5, 0.45), True)])),
+    S("fm3", 4.2, 5.2, speed=0.5, z=(1.1, 1.2), c=(0.45, 0.6), grade="warm", gain=0.0,
+      sfx=[(0.2, "whoosh", 0.9), (0.9, "hit", 1.0), (1.0, "boom", 0.6)],
+      fx=dict(bars=(-1, 99), speedlines=1, hits=[(0.9, (0.45, 0.62), True)])),
+    S("fm3", 5.4, 7.6, z=(1.0, 1.12), grade="warm", vox=[(6.5, 7.5)], cue="stance",
+      sfx=[(0.6, "crack", 0.4)], fx=dict(glow=1, bars=(-1, 0.6))),
+    # ---- the fireballs, the wave, Tara
+    S("fm4", 1.6, 6.6, z=(1.0, 1.06), grade="warm", tin="whip", vox=[(2.1, 4.0), (3.9, 5.7), (5.6, 6.6)], cue="wave",
+      sfx=[(0.0, "whoosh", 0.8), (0.9, "boom", 0.9), (1.0, "chime", 0.8)],
+      fx=dict(hits=[(0.9, (0.33, 0.42), True)])),
+    # ---- the fireball at her back: slow motion, his lightning, it vanishes
+    S("fm6", 0.6, 1.6, speed=0.5, z=(1.04, 1.12), c=(0.45, 0.4), grade="warm", gain=0.0, cue="zap",
+      sfx=[(0.0, "whoosh", 0.8), (1.0, "crack", 0.9), (1.15, "hit", 0.8), (1.2, "drop", 0.6)],
+      fx=dict(glow=1, speedlines=1, hits=[(1.15, (0.6, 0.28), True)])),
+    S("fm6", 2.6, 7.6, z=(1.06, 1.12), c=(0.5, 0.4), grade="warm", vox=[(2.8, 4.0), (4.3, 5.4), (5.4, 7.6)],
+      cue="mango", fx=LOVE),
+    # ---- the king: welcome home
+    S("fm7", 1.2, 7.4, z=(1.0, 1.08), grade="warm", tin="fade", vox=[(1.3, 3.3), (5.1, 7.3)], cue="king",
+      bloom=0.2, fx=LOVE),
+    # ---- the match cut: grown up
+    S("up2", 12.0, 13.4, z=(1.06, 1.1), c=(0.5, 0.42), tin="whitein", gain=0.0, cue="adult",
+      sfx=[(0.0, "boom", 0.8), (0.1, "crack", 0.8)], fx=dict(war=1, glow=1),
+      ovl=[(0.1, 1.4, "caption", "HE PROTECTED HER KINGDOM...")]),
+    S("up10", 3.2, 4.8, z=(1.04, 1.08), grade="warm", tin="fade", gain=0.0, bloom=0.25, fx=dict(leaks=1),
+      ovl=[(0.0, 1.6, "caption", "...AND HER SMILE.")]),
+    CARD("fmend", 3.6, cue="end"),
+]
+
+E.LINES = [
+    ("fm1", 1.7, 4.5, "Her", "Eat, kanna. We already ate."),
+    ("fm1", 6.2, 7.4, "Dev", "Amma... don't leave me."),
+    ("fm2", 1.7, 3.1, "Cap", "Beggars don't belong here."),
+    ("fm2", 3.9, 5.4, "Dev", "I only picked it up."),
+    ("fm2", 5.5, 8.0, "Cap", "Then let's teach you, beggar!"),
+    ("fm3", 0.3, 1.2, "Cap", "Get him!"),
+    ("fm3", 6.6, 7.4, "Dev", "Leave me alone."),
+    ("fm4", 2.2, 3.9, "Cap", "Who dares?!"),
+    ("fm4", 4.0, 5.6, "Tara", "Three against one? How brave."),
+    ("fm4", 5.7, 6.5, "Cap", "The princess...!"),
+    ("fm6", 2.9, 3.9, "Tara", "How did you do that?"),
+    ("fm6", 4.4, 5.3, "Dev", "You helped me first."),
+    ("fm6", 5.5, 7.5, "Tara", "I'm Tara. You're coming with me."),
+    ("fm7", 1.4, 3.2, "Tara", "Appa, he stays with us!"),
+    ("fm7", 5.2, 7.1, "Her", "Then welcome home... little warrior."),
+]
+
+_card = E.card_frame
+
+
+def card_frame(kind, t, dur, rng):
+    if kind != "fmend":
+        return _card(kind, t, dur, rng)
+    black = np.zeros((E.H, E.W, 3), np.uint8)
+    fin, fout = np.clip(t / 0.6, 0, 1), np.clip((dur - t) / 0.5, 0, 1)
+    L = E.cached("fmend", lambda: (E.text_layer([("THEIR LOVE STORY", 60, E.CREAM, "Regular", 720),
+                                                  ("THE COMMANDER", 100, E.GOLD, "Black", 820),
+                                                  ("& THE PRINCESS", 86, E.GOLD, "Bold", 950)]),
+                                   E.text_layer([("ORIGIN PART 1A  ·  ON THE CHANNEL", 46, E.CREAM, "Regular", 1120),
+                                                 ("PART 1B  ·  NEXT WEDNESDAY 6:30 PM", 40, E.GOLD, "Regular", 1210)],
+                                                blur=8)))
+    f = E.over(black, L[0], fin * fout)
+    f = E.over(f, L[1], np.clip((t - 0.9) / 0.6, 0, 1) * fout)
+    return E.sweep(f, L[0], np.clip((t - 0.5) / 2.6, 0, 1))
+
+
+E.card_frame = card_frame
+
+if __name__ == "__main__":
+    E.main()

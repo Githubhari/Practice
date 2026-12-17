@@ -24,6 +24,7 @@ OUT = os.path.join(HERE, "origin_part1a.mp4")
 FONTS = os.path.join(ROOT, "shared", "fonts")
 CINZEL = os.path.join(FONTS, "Cinzel.ttf")
 MUSIC = os.path.join(ROOT, "music")
+SCORE = "part1a_score"          # music/<SCORE>.py writes music/<SCORE>.wav (other editors can swap it)
 W, H, FPS, SR = 1080, 1920, 24, 48000
 GOLD, CREAM, RED = (255, 205, 96), (245, 238, 225), (235, 30, 40)
 SH.SRC.update({f"up{i}": os.path.join(RAW, f"up{i}.mp4") for i in range(1, 21)})
@@ -707,8 +708,8 @@ def main():
                        input=np.tanh(arr[:n] * 1.1).tobytes(), check=True)
     # ---- the score, lined up to the cut
     env = dict(os.environ, P1A_CUES=json.dumps(cues))
-    subprocess.run(["python3", "part1a_score.py"], cwd=MUSIC, env=env, check=True)
-    score = os.path.join(MUSIC, "part1a_score.wav")
+    subprocess.run(["python3", SCORE + ".py"], cwd=MUSIC, env=env, check=True)
+    score = os.path.join(MUSIC, SCORE + ".wav")
     # ---- subtitles
     ass = os.path.join(TMP, "p1a.ass")
     head = """[Script Info]

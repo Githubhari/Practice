@@ -124,25 +124,36 @@ chord("strings", ad, [38, 50], C["end"] - ad, 85)
 chord("slowstr", C["end"], [50, 54, 57, 62], DUR - C["end"], 70)
 note("harp", C["end"] + 0.3, 74, 2.0, 60)
 
-mid = mido.MidiFile(ticks_per_beat=TPS)
-tr0 = mido.MidiTrack()
-tr0.append(mido.MetaMessage("set_tempo", tempo=1_000_000, time=0))
-mid.tracks.append(tr0)
-for ch, inst in enumerate(sorted(ev)):
-    c = ch + (1 if ch >= 9 else 0)
-    tr = mido.MidiTrack()
-    tr.append(mido.Message("program_change", channel=c, program=PROG[inst], time=0))
-    tr.append(mido.Message("control_change", channel=c, control=91, value=85, time=0))
-    last = 0
-    for tk_, typ, n, v in sorted(ev[inst], key=lambda e: (e[0], e[1] == "note_on")):
-        tr.append(mido.Message(typ, channel=c, note=n, velocity=v, time=tk_ - last))
-        last = tk_
-    mid.tracks.append(tr)
-midp = os.path.join(HERE, "first_meeting_score.mid")
-mid.save(midp)
-raw = os.path.join(HERE, "_fm_raw.wav")
-subprocess.run(["fluidsynth", "-ni", "-g", "0.6", "-r", "48000", "-F", raw, SF2, midp], check=True, capture_output=True)
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"aecho=0.8:0.75:70|140|230:0.32|0.22|0.14,lowpass=f=9000,atrim=0:{DUR},afade=t=out:st={DUR - 1.0}:d=1.0",
-                os.path.join(HERE, "first_meeting_score.wav")], check=True)
-os.remove(raw)
+insts = sorted(ev)
+parts = []
+for gi, grp in enumerate([insts[:15], insts[15:]]):      # 15 melodic channels per MIDI file: split into two and mix
+    if not grp:
+        continue
+    mid = mido.MidiFile(ticks_per_beat=TPS)
+    tr0 = mido.MidiTrack()
+    tr0.append(mido.MetaMessage("set_tempo", tempo=1_000_000, time=0))
+    mid.tracks.append(tr0)
+    for ch, inst in enumerate(grp):
+        c = ch + (1 if ch >= 9 else 0)
+        tr = mido.MidiTrack()
+        tr.append(mido.Message("program_change", channel=c, program=PROG[inst], time=0))
+        tr.append(mido.Message("control_change", channel=c, control=91, value=85, time=0))
+        last = 0
+        for tk_, typ, n, v in sorted(ev[inst], key=lambda e: (e[0], e[1] == "note_on")):
+            tr.append(mido.Message(typ, channel=c, note=n, velocity=v, time=tk_ - last))
+            last = tk_
+        mid.tracks.append(tr)
+    midp = os.path.join(HERE, f"first_meeting_score_{gi}.mid")
+    mid.save(midp)
+    raw = os.path.join(HERE, f"_fm_raw{gi}.wav")
+    subprocess.run(["fluidsynth", "-ni", "-g", "0.6", "-r", "48000", "-F", raw, SF2, midp], check=True,
+                   capture_output=True)
+    parts.append(raw)
+ins = sum([["-i", p] for p in parts], [])
+subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex",
+                f"amix=inputs={len(parts)}:normalize=0,aecho=0.8:0.75:70|140|230:0.32|0.22|0.14,lowpass=f=9000,"
+                f"atrim=0:{DUR},afade=t=out:st={DUR - 1.0}:d=1.0", os.path.join(HERE, "first_meeting_score.wav")],
+               check=True)
+for p in parts:
+    os.remove(p)
 print("wrote first_meeting_score.wav")

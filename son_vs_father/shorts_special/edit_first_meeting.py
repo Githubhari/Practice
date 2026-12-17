@@ -25,35 +25,35 @@ LOVE = dict(petals=1, leaks=1)
 
 E.SHOTS = [
     # ---- the lamps: his family fades
-    S("fm1", 0.4, 8.0, z=(1.06, 1.16), c=(0.5, 0.45), grade="warm", tin="fadein", vox=[(1.6, 4.6), (6.1, 7.5)],
+    S("fm1", 0.4, 8.0, z=(1.06, 1.16), c=(0.5, 0.45), grade="warm", tin="fadein", vox=[(1.7, 4.0), (4.5, 6.9)],
       cue="open", bloom=0.3, sfx=[(0.0, "boom", 0.5)],
       ovl=[(0.0, 2.7, "big", "HIS FATHER AND MOTHER|LEFT THE WORLD|IN THE GREAT WAR."),
            (2.8, 5.5, "big", "HIS BROTHER AND SISTER|GAVE HIM THEIR LAST FOOD...|AND LEFT TOO."),
            (5.6, 7.6, "big", "NOW HE WAS|ALONE.")]),
     # ---- the festival and the princes
-    S("fm2", 0.6, 8.2, z=(1.0, 1.08), grade="warm", tin="flash", vox=[(1.6, 3.2), (3.8, 5.5), (5.5, 8.1)],
+    S("fm2", 0.6, 8.2, z=(1.0, 1.08), grade="warm", tin="flash", vox=[(1.5, 3.1), (3.9, 6.7)],
       cue="fest", sfx=[(0.0, "hit", 0.6), (7.1, "riser", 0.5)], fx=FEST),
     # ---- the real fight: duck, block, (slow) sweep, stance
-    S("fm3", 0.2, 4.2, z=(1.04, 1.1), grade="warm", tin="punch", shake=2.5, vox=[(0.3, 1.2)], cue="fight",
+    S("fm3", 0.2, 4.2, z=(1.04, 1.1), grade="warm", tin="punch", shake=2.5, vox=[(0.4, 1.4)], cue="fight",
       sfx=[(0.3, "whoosh", 0.9), (1.8, "crack", 0.5), (1.9, "hit", 0.8), (3.2, "whoosh", 0.7)],
       fx=dict(bars=(-1, 99), hits=[(0.45, (0.45, 0.5), False), (1.9, (0.5, 0.45), True)])),
     S("fm3", 4.2, 5.2, speed=0.5, z=(1.1, 1.2), c=(0.45, 0.6), grade="warm", gain=0.0,
       sfx=[(0.2, "whoosh", 0.9), (0.9, "hit", 1.0), (1.0, "boom", 0.6)],
       fx=dict(bars=(-1, 99), speedlines=1, hits=[(0.9, (0.45, 0.62), True)])),
-    S("fm3", 5.4, 7.6, z=(1.0, 1.12), grade="warm", vox=[(6.5, 7.5)], cue="stance",
+    S("fm3", 5.4, 7.6, z=(1.0, 1.12), grade="warm", vox=[(6.45, 7.5)], cue="stance",
       sfx=[(0.6, "crack", 0.4)], fx=dict(glow=1, bars=(-1, 0.6))),
     # ---- the fireballs, the wave, Tara
-    S("fm4", 1.6, 6.6, z=(1.0, 1.06), grade="warm", tin="whip", vox=[(2.1, 4.0), (3.9, 5.7), (5.6, 6.6)], cue="wave",
+    S("fm4", 1.6, 8.0, z=(1.0, 1.06), grade="warm", tin="whip", vox=[(2.55, 8.0)], cue="wave",
       sfx=[(0.0, "whoosh", 0.8), (0.9, "boom", 0.9), (1.0, "chime", 0.8)],
       fx=dict(hits=[(0.9, (0.33, 0.42), True)])),
     # ---- the fireball at her back: slow motion, his lightning, it vanishes
     S("fm6", 0.6, 1.6, speed=0.5, z=(1.04, 1.12), c=(0.45, 0.4), grade="warm", gain=0.0, cue="zap",
       sfx=[(0.0, "whoosh", 0.8), (1.0, "crack", 0.9), (1.15, "hit", 0.8), (1.2, "drop", 0.6)],
       fx=dict(glow=1, speedlines=1, hits=[(1.15, (0.6, 0.28), True)])),
-    S("fm6", 2.6, 7.6, z=(1.06, 1.12), c=(0.5, 0.4), grade="warm", vox=[(2.8, 4.0), (4.3, 5.4), (5.4, 7.6)],
+    S("fm6", 2.6, 7.6, z=(1.06, 1.12), c=(0.5, 0.4), grade="warm", vox=[(2.75, 7.6)],
       cue="mango", fx=LOVE),
     # ---- the king: welcome home
-    S("fm7", 1.2, 7.4, z=(1.0, 1.08), grade="warm", tin="fade", vox=[(1.3, 3.3), (5.1, 7.3)], cue="king",
+    S("fm7", 1.2, 7.4, z=(1.0, 1.08), grade="warm", tin="fade", vox=[(1.4, 3.3), (5.3, 7.3)], cue="king",
       bloom=0.2, fx=LOVE),
     # ---- the match cut: grown up
     S("up2", 12.0, 13.4, z=(1.06, 1.1), c=(0.5, 0.42), tin="whitein", gain=0.0, cue="adult",
@@ -64,22 +64,23 @@ E.SHOTS = [
     CARD("fmend", 3.6, cue="end"),
 ]
 
-E.LINES = [
-    ("fm1", 1.7, 4.5, "Her", "Eat, kanna. We already ate."),
-    ("fm1", 6.2, 7.4, "Dev", "Amma... don't leave me."),
-    ("fm2", 1.7, 3.1, "Cap", "Beggars don't belong here."),
-    ("fm2", 3.9, 5.4, "Dev", "I only picked it up."),
-    ("fm2", 5.5, 8.0, "Cap", "Then let's teach you, beggar!"),
-    ("fm3", 0.3, 1.2, "Cap", "Get him!"),
-    ("fm3", 6.6, 7.4, "Dev", "Leave me alone."),
-    ("fm4", 2.2, 3.9, "Cap", "Who dares?!"),
-    ("fm4", 4.0, 5.6, "Tara", "Three against one? How brave."),
-    ("fm4", 5.7, 6.5, "Cap", "The princess...!"),
-    ("fm6", 2.9, 3.9, "Tara", "How did you do that?"),
-    ("fm6", 4.4, 5.3, "Dev", "You helped me first."),
-    ("fm6", 5.5, 7.5, "Tara", "I'm Tara. You're coming with me."),
-    ("fm7", 1.4, 3.2, "Tara", "Appa, he stays with us!"),
-    ("fm7", 5.2, 7.1, "Her", "Then welcome home... little warrior."),
+E.LINES = [   # word times from offline speech alignment (pocketsphinx) of each clip's own audio
+    ("fm1", 1.8, 3.9, "Her", "Eat, kanna. We already ate."),
+    ("fm1", 4.6, 6.8, "Dev", "Amma... don't leave me."),
+    ("fm2", 1.55, 3.0, "Cap", "Beggars don't belong here."),
+    ("fm2", 4.0, 5.0, "Dev", "I only picked it up."),
+    ("fm2", 5.0, 6.6, "Cap", "Then let's teach you, beggar!"),
+    ("fm3", 0.5, 1.3, "Cap", "Get him!"),
+    ("fm3", 6.55, 7.4, "Dev", "Leave me alone."),
+    ("fm4", 2.65, 3.35, "Cap", "Who dares?!"),
+    ("fm4", 3.35, 5.2, "Tara", "Three against one?"),
+    ("fm4", 5.65, 7.05, "Tara", "How brave."),
+    ("fm4", 7.08, 7.95, "Cap", "The princess...!"),
+    ("fm6", 2.85, 4.0, "Tara", "How did you do that?"),
+    ("fm6", 4.45, 5.5, "Dev", "You helped me first."),
+    ("fm6", 5.75, 7.5, "Tara", "I'm Tara. You're coming with me."),
+    ("fm7", 1.5, 3.2, "Tara", "Appa, he stays with us!"),
+    ("fm7", 5.4, 7.1, "Her", "Then welcome home... little warrior."),
 ]
 
 _card = E.card_frame

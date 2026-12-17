@@ -447,6 +447,26 @@ def c_clank():  # weight plates knocking together
     return (v + n) * 0.8
 
 
+def c_honk():  # bus horn
+    d = 0.45; t = tt(d); v = np.zeros(len(t))
+    for f in (233, 294, 349):
+        ph = 2 * np.pi * f * t; v += np.sign(np.sin(ph)) * 0.2 + np.sin(ph * 2) * 0.1
+    v = lowpass(v, 4); env = np.minimum(1, t / 0.02) * np.minimum(1, (d - t) / 0.05)
+    return v * env * 0.7
+
+
+def c_ding():  # bus door bell
+    d = 0.6; t = tt(d); v = np.sin(2 * np.pi * 1320 * t) * 0.5 + np.sin(2 * np.pi * 2640 * t) * 0.15
+    v = v * np.exp(-t * 6); t2 = t - 0.18; v2 = np.where(t2 > 0, np.sin(2 * np.pi * 1047 * t2) * 0.5 * np.exp(-np.maximum(t2, 0) * 6), 0)
+    return (v * (t < 0.18) + v2) * 0.6
+
+
+def c_engine(d=1.2):  # bus pulling away
+    t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
+    v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
+    return v / (np.abs(v).max() + 1e-9) * np.minimum(1, t / 0.1) * np.minimum(1, (d - t) / 0.3) * 0.55
+
+
 SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_slowmo, 'THUD': sfx_hit,
        'SCREECH': c_screech, 'SQUISH': c_squish, 'CRICKET': c_cricket, 'WHISTLE': c_whistle, 'DING': c_ding,
        'BOING': c_boing, 'WAH': c_wah, 'SPLAT': c_splat, 'POP': sfx_pop, 'TICK': c_tick,
@@ -459,7 +479,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine}
 
 
 # ---------- composition ----------

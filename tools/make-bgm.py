@@ -461,6 +461,21 @@ def c_ding():  # bus door bell
     return (v * (t < 0.18) + v2) * 0.6
 
 
+def c_plop():  # soft wet scoop landing
+    d = 0.3; t = tt(d); f = 420 * np.exp(-t * 18) + 90
+    v = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14) * 0.6
+    return v + lowpass(rng.standard_normal(len(t)), 6) * np.exp(-t * 30) * 0.5
+
+
+def c_crunch():  # waffle cone crumbling
+    d = 0.45; t = tt(d); n = rng.standard_normal(len(t))
+    env = np.zeros(len(t))
+    for k in range(9):
+        s0 = int((0.02 + k * 0.045 + rng.random() * 0.02) * SR); e = np.exp(-tt(0.05) * 80)
+        env[s0:s0 + len(e)] += e[:max(0, len(t) - s0)] * (1 - k / 12)
+    return n * env * 0.5
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -479,7 +494,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch}
 
 
 # ---------- composition ----------

@@ -89,7 +89,8 @@ for k in range(int((fi - la) / (4 * B)) + 1):
         chord("choir", tt + 2 * B, [50, 57], B * 0.4, 110)
 # the shehnai cry over the spin
 for tt, n, d in [(0.0, 74, 0.3), (0.3, 77, 0.3), (0.6, 79, 0.5), (1.1, 77, 0.25), (1.35, 74, 0.6)]:
-    note("shehnai", sp + tt, n, d, 100)
+    if sp + tt < fi - 0.1:
+        note("shehnai", sp + tt, n, min(d, fi - sp - tt), 100)
 
 # ---- fist: everything drops, heartbeat + rising choir (slow motion)
 for k in range(6):

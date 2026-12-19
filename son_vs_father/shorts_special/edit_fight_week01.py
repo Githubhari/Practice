@@ -44,11 +44,13 @@ E.SHOTS = [
     S("b", 2.2, 3.8, speed=1.3, z=(1.06, 1.14), c=(0.45, 0.45), tin="whip", gain=0.5,
       sfx=[(0.0, "whoosh", 1.0), (0.7, "whoosh", 0.7)], fx=dict(war=1, glow=1, speedlines=1)),
     # ---- the spin over the stone arm (slow), the slash
-    S("b", 3.9, 5.5, speed=0.85, z=(1.04, 1.1), c=(0.5, 0.45), shake=2, gain=0.5, cue="spin",
-      sfx=[(0.3, "whoosh", 0.9), (0.82, "crack", 0.9), (0.85, "hit", 0.9), (1.1, "rocks", 0.6)],
-      fx=dict(war=1, glow=1, speedlines=1, hits=[(0.82, (0.6, 0.35), False)], chroma=[(0.82, 0.6)])),
+    S("b", 3.9, 4.55, speed=0.85, z=(1.04, 1.1), c=(0.5, 0.45), shake=2, gain=0.5, cue="spin",
+      sfx=[(0.15, "whoosh", 0.9), (0.6, "crack", 0.9), (0.62, "hit", 0.9)],
+      fx=dict(war=1, glow=1, speedlines=1, hits=[(0.6, (0.6, 0.4), True)], chroma=[(0.6, 0.8)], whiteout=1)),
+    # (the flip over the arm, b 4.55-5.5, is cut: the body morphs there - the slash flashes white straight
+    #  into the fist charge beside the beast)
     # ---- the fist charges (slow motion, bars)
-    S("b", 7.2, 8.4, speed=0.75, z=(1.08, 1.2), c=(0.4, 0.45), shake=1.5, gain=0.4, cue="fist",
+    S("b", 7.0, 8.4, speed=0.75, z=(1.08, 1.2), c=(0.4, 0.45), tin="flash", shake=1.5, gain=0.4, cue="fist",
       sfx=[(0.0, "crack", 0.8), (0.2, "riser", 1.0)],
       fx=dict(war=1, glow=1, flicker=1, bars=(0.0, 99))),
     # ---- the punch travels (slow)

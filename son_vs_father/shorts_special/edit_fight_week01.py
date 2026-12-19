@@ -19,7 +19,7 @@ import edit_part1a as E  # noqa: E402
 
 SH = E.SH
 RAW = os.path.join(HERE, "raw_fw1")
-SH.SRC.update({k: os.path.join(RAW, f"{k}.mp4") for k in "abc"})
+SH.SRC.update({k: os.path.join(RAW, f"{k}.mp4") for k in "abcd"})
 E.OUT = os.path.join(HERE, "fight_week01.mp4")
 E.TMP = os.path.join(HERE, "_fw1")
 E.SCORE = "fight_week01_score"
@@ -31,22 +31,25 @@ SW = (0.6, 0.4)
 
 # The full three clips in order (about 30 s), only polished - nothing cut except the hit-stop freeze added on the punch.
 E.SHOTS = [
-    # ---- clip a: the cliff, the lightning launch, the flight, the wind around the beast, the fist charge
-    S("a", 0.0, 2.0, z=(1.0, 1.06), c=(0.45, 0.5), gain=0.6, cue="open",
-      sfx=[(0.0, "thunder", 0.8), (0.0, "boom", 0.9), (0.9, "crack", 1.0), (0.95, "boom", 0.9)],
-      fx=dict(war=1, glow=1, chroma=[(0.0, 0.8), (0.95, 0.9)], glitchin=0.18, hits=[(0.95, (0.45, 0.7), True)],
-              zoomblur=[(0.95, (0.45, 0.7))]),
-      ovl=[(0.0, 1.9, "big", "HE PUNCHED|A MOUNTAIN.")]),
-    S("a", 2.0, 6.0, z=(1.0, 1.06), c=(0.5, 0.5), shake=1.5, gain=0.6,
-      sfx=[(0.0, "whoosh", 0.8), (2.0, "whoosh", 1.0), (2.5, "whoosh", 0.7)], fx=dict(war=1, glow=1, speedlines=1)),
-    S("a", 6.0, 10.0, z=(1.04, 1.12), c=(0.5, 0.45), gain=0.6,
-      sfx=[(0.1, "crack", 0.9), (1.5, "crack", 0.6)], fx=dict(war=1, glow=1, flicker=1, whiteout=1)),
+    # ---- clip d (the opening): the cliff, his line, the mountain beast rises and roars. Clip a (he flies the
+    #      wrong way round the beast) is no longer used.
+    S("d", 0.0, 1.5, z=(1.0, 1.06), c=(0.45, 0.5), gain=0.6, cue="open",
+      sfx=[(0.0, "thunder", 0.8), (0.0, "boom", 0.9), (0.3, "crack", 0.6)],
+      fx=dict(war=1, glow=1, chroma=[(0.0, 0.8)], glitchin=0.18),
+      ovl=[(0.0, 1.5, "big", "HE PUNCHED|A MOUNTAIN.")]),
+    S("d", 1.5, 4.0, z=(1.02, 1.08), c=(0.5, 0.4), tin="punch", gain=0.6, vox=[(2.0, 3.3)],
+      sfx=[(0.0, "crack", 0.7)], fx=dict(war=1, glow=1)),
+    S("d", 4.0, 10.0, z=(1.0, 1.06), c=(0.5, 0.45), gain=0.8,
+      sfx=[(0.0, "thunder", 0.9), (0.4, "rocks", 0.8), (1.0, "boom", 0.8), (2.7, "boom", 1.0), (2.75, "rocks", 0.7)],
+      fx=dict(war=1, hits=[(2.95, (0.5, 0.28), False)])),
     # ---- clip b (flip corrected): the cliff, the launch, the flight, the slash, the fast spin, the fist charge
-    S("bf", 0.0, 4.45, z=(1.0, 1.06), c=(0.42, 0.5), tin="flash", gain=0.6,
-      sfx=[(1.05, "crack", 1.0), (1.1, "boom", 1.0), (1.2, "rocks", 0.7), (2.2, "whoosh", 0.9), (4.38, "crack", 0.9),
-           (4.42, "hit", 0.9)],
-      fx=dict(war=1, glow=1, hits=[(1.1, (0.35, 0.72), True), (4.42, SW, False)], chroma=[(1.1, 0.9), (4.42, 0.7)],
-              zoomblur=[(1.1, (0.35, 0.72))])),
+    S("bf", 0.0, 1.0, z=(1.0, 1.04), c=(0.42, 0.5), tin="flash", gain=0.6, cue="charge",
+      sfx=[(0.2, "riser", 0.8)], fx=dict(war=1, glow=1)),
+    S("bf", 1.0, 4.45, z=(1.04, 1.08), c=(0.42, 0.5), gain=0.6, cue="launch",
+      sfx=[(0.05, "crack", 1.0), (0.1, "boom", 1.0), (0.2, "rocks", 0.7), (1.2, "whoosh", 0.9), (3.38, "crack", 0.9),
+           (3.42, "hit", 0.9)],
+      fx=dict(war=1, glow=1, hits=[(0.1, (0.35, 0.72), True), (3.42, SW, False)], chroma=[(0.1, 0.9), (3.42, 0.7)],
+              zoomblur=[(0.1, (0.35, 0.72))])),
     S("bf", 4.45, 4.95, z=(1.06, 1.1), c=(0.5, 0.45), shake=2, gain=0.6, cue="spin",
       sfx=[(0.0, "whoosh", 1.0), (0.3, "rocks", 0.6)], fx=dict(war=1, glow=1, speedlines=1, chroma=[(0.0, 0.6)])),
     S("bf", 4.95, 6.9, z=(1.0, 1.05), c=(0.5, 0.45), gain=0.6, sfx=[(0.4, "whoosh", 0.6)], fx=dict(war=1, glow=1)),
@@ -68,7 +71,7 @@ E.SHOTS = [
       ovl=[(2.6, 5.5, "low", "DEVANSH|THE STORM OF RUDRAPURA")]),
     CARD("fw1end", 1.2, cue="end"),
 ]
-E.LINES = []      # no dialogue in these clips
+E.LINES = [("d", 2.05, 3.24, "Dev", "You picked the wrong kingdom.")]   # pocketsphinx-aligned
 
 
 # ------------------------------------------------------------------ extra VFX for the fight

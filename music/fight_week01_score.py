@@ -50,7 +50,7 @@ ch = C.get("charge", o + 0.35)            # the first lightning strike
 # ---- open: drone + taiko heartbeat, a brass stab on the title
 note("cello", o, 26, ch - o, 70)
 chord("pad", o, [38, 45], ch - o, 60)
-for k in range(8):
+for k in range(40):
     tt = o + k * 0.55
     if tt < ch:
         note("taiko", tt, 45, 0.3, 100)

@@ -154,10 +154,8 @@ def card_frame(kind, t, dur, rng):
         return _card(kind, t, dur, rng)
     black = np.zeros((E.H, E.W, 3), np.uint8)
     fin = np.clip(t / 0.25, 0, 1)
-    L = E.cached("fw1end", lambda: (E.text_layer([("WEEKLY FIGHT #1", 58, E.CREAM, "Regular", 760),
-                                                   ("DEVANSH", 150, E.GOLD, "Black", 880),
-                                                   ("vs THE MOUNTAIN BEAST", 64, E.CREAM, "Bold", 1040)]),
-                                    E.text_layer([("NEXT WEEK  ·  FIGHT #2", 48, E.GOLD, "Regular", 1200)], blur=8)))
+    L = E.cached("fw1end", lambda: (E.text_layer([("DEVANSH", 150, E.GOLD, "Black", 860)]),
+                                    E.text_layer([("vs THE MOUNTAIN MONSTERS", 62, E.CREAM, "Bold", 1020)], blur=8)))
     f = E.over(black, L[0], fin)
     f = E.over(f, L[1], np.clip((t - 0.4) / 0.3, 0, 1))
     if t < 0.15:

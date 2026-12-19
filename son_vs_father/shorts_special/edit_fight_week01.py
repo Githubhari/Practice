@@ -26,52 +26,46 @@ E.SCORE = "fight_week01_score"
 S, CARD = E.S, E.CARD
 PUNCH = (0.63, 0.48)
 
+SH.SRC["bf"] = os.path.join(RAW, "bf.mp4")   # clip b with the flip (b 4.45-5.45) played 2x with motion blur (tmix)
+SW = (0.6, 0.4)
+
+# The full three clips in order (about 30 s), only polished - nothing cut except the hit-stop freeze added on the punch.
 E.SHOTS = [
-    # ---- hook: the standoff (Devansh left facing right, the beasts far right)
-    S("b", 0.0, 1.05, speed=0.85, z=(1.0, 1.12), c=(0.4, 0.5), gain=0.5, cue="open",
-      sfx=[(0.0, "thunder", 0.8), (0.0, "boom", 0.9)],
-      fx=dict(war=1, chroma=[(0.0, 0.8)], glitchin=0.18),
-      ovl=[(0.0, 1.24, "big", "HE PUNCHED|A MOUNTAIN.")]),
-    # ---- the lightning gathers in his hand
-    S("a", 0.25, 0.95, z=(1.15, 1.25), c=(0.45, 0.55), tin="punch", gain=0.5, cue="charge",
-      sfx=[(0.0, "crack", 0.9), (0.3, "riser", 0.6)], fx=dict(war=1, glow=1, flicker=1)),
-    # ---- launch: lightning cracks the cliff
-    S("b", 1.05, 2.2, z=(1.04, 1.14), c=(0.4, 0.55), shake=4, gain=0.6, cue="launch",
-      sfx=[(0.0, "crack", 1.0), (0.05, "boom", 1.0), (0.1, "rocks", 0.7)],
-      fx=dict(war=1, glow=1, flicker=1, hits=[(0.05, (0.35, 0.72), True)], chroma=[(0.05, 1.0)],
-              zoomblur=[(0.05, (0.35, 0.72))])),
-    # ---- the flight to the right
-    S("b", 2.2, 3.8, speed=1.3, z=(1.06, 1.14), c=(0.45, 0.45), tin="whip", gain=0.5,
-      sfx=[(0.0, "whoosh", 1.0), (0.7, "whoosh", 0.7)], fx=dict(war=1, glow=1, speedlines=1)),
-    # ---- the spin over the stone arm (slow), the slash
-    S("b", 3.9, 4.55, speed=0.85, z=(1.04, 1.1), c=(0.5, 0.45), shake=2, gain=0.5, cue="spin",
-      sfx=[(0.15, "whoosh", 0.9), (0.6, "crack", 0.9), (0.62, "hit", 0.9)],
-      fx=dict(war=1, glow=1, speedlines=1, hits=[(0.6, (0.6, 0.4), True)], chroma=[(0.6, 0.8)], whiteout=1)),
-    # (the flip over the arm, b 4.55-5.5, is cut: the body morphs there - the slash flashes white straight
-    #  into the fist charge beside the beast)
-    # ---- the fist charges (slow motion, bars)
-    S("b", 7.0, 8.4, speed=0.75, z=(1.08, 1.2), c=(0.4, 0.45), tin="flash", shake=1.5, gain=0.4, cue="fist",
-      sfx=[(0.0, "crack", 0.8), (0.2, "riser", 1.0)],
-      fx=dict(war=1, glow=1, flicker=1, bars=(0.0, 99))),
-    # ---- the punch travels (slow)
-    S("c", 0.55, 1.15, speed=0.6, z=(1.06, 1.14), c=PUNCH, gain=0.4,
-      sfx=[(0.3, "rwhoosh", 1.0)], fx=dict(war=1, glow=1, speedlines=1, bars=(-1, 99))),
-    # ---- HIT-STOP: one frozen frame of the contact, impact frames, colour split, zoom blur, silence
+    # ---- clip a: the cliff, the lightning launch, the flight, the wind around the beast, the fist charge
+    S("a", 0.0, 2.0, z=(1.0, 1.06), c=(0.45, 0.5), gain=0.6, cue="open",
+      sfx=[(0.0, "thunder", 0.8), (0.0, "boom", 0.9), (0.9, "crack", 1.0), (0.95, "boom", 0.9)],
+      fx=dict(war=1, glow=1, chroma=[(0.0, 0.8), (0.95, 0.9)], glitchin=0.18, hits=[(0.95, (0.45, 0.7), True)],
+              zoomblur=[(0.95, (0.45, 0.7))]),
+      ovl=[(0.0, 1.9, "big", "HE PUNCHED|A MOUNTAIN.")]),
+    S("a", 2.0, 6.0, z=(1.0, 1.06), c=(0.5, 0.5), shake=1.5, gain=0.6,
+      sfx=[(0.0, "whoosh", 0.8), (2.0, "whoosh", 1.0), (2.5, "whoosh", 0.7)], fx=dict(war=1, glow=1, speedlines=1)),
+    S("a", 6.0, 10.0, z=(1.04, 1.12), c=(0.5, 0.45), gain=0.6,
+      sfx=[(0.1, "crack", 0.9), (1.5, "crack", 0.6)], fx=dict(war=1, glow=1, flicker=1, whiteout=1)),
+    # ---- clip b (flip corrected): the cliff, the launch, the flight, the slash, the fast spin, the fist charge
+    S("bf", 0.0, 4.45, z=(1.0, 1.06), c=(0.42, 0.5), tin="flash", gain=0.6,
+      sfx=[(1.05, "crack", 1.0), (1.1, "boom", 1.0), (1.2, "rocks", 0.7), (2.2, "whoosh", 0.9), (4.38, "crack", 0.9),
+           (4.42, "hit", 0.9)],
+      fx=dict(war=1, glow=1, hits=[(1.1, (0.35, 0.72), True), (4.42, SW, False)], chroma=[(1.1, 0.9), (4.42, 0.7)],
+              zoomblur=[(1.1, (0.35, 0.72))])),
+    S("bf", 4.45, 4.95, z=(1.06, 1.1), c=(0.5, 0.45), shake=2, gain=0.6, cue="spin",
+      sfx=[(0.0, "whoosh", 1.0), (0.3, "rocks", 0.6)], fx=dict(war=1, glow=1, speedlines=1, chroma=[(0.0, 0.6)])),
+    S("bf", 4.95, 6.9, z=(1.0, 1.05), c=(0.5, 0.45), gain=0.6, sfx=[(0.4, "whoosh", 0.6)], fx=dict(war=1, glow=1)),
+    S("bf", 6.9, 9.5, z=(1.06, 1.16), c=(0.4, 0.45), shake=1.2, gain=0.5, cue="fist",
+      sfx=[(0.0, "crack", 0.8), (0.6, "riser", 1.0)], fx=dict(war=1, glow=1, flicker=1, bars=(0.0, 99))),
+    # ---- clip c: the punch, the hit-stop, the shockwave, the beast blasted back, the hover
+    S("c", 0.0, 1.18, z=(1.04, 1.14), c=PUNCH, gain=0.4, tin="flash",
+      sfx=[(0.6, "rwhoosh", 1.0)], fx=dict(war=1, glow=1, speedlines=1, bars=(-1, 99))),
     S("c", 1.18, 1.48, freeze=1.18, z=(1.18, 1.22), c=PUNCH, gain=0.0, cue="punch",
       sfx=[(0.0, "hit", 1.0), (0.0, "drop", 1.0)],
       fx=dict(glow=1, hits=[(0.0, PUNCH, True)], chroma=[(0.0, 1.4)], zoomblur=[(0.0, PUNCH)], bars=(-1, 99))),
-    # ---- the shockwave
-    S("c", 1.18, 2.0, speed=0.7, z=(1.12, 1.04), c=PUNCH, shake=9, gain=0.7, cue="blast",
-      sfx=[(0.0, "boom", 1.0), (0.0, "thunder", 1.0), (0.05, "crack", 0.9)],
+    S("c", 1.18, 4.5, z=(1.12, 1.0), c=(0.55, 0.5), shake=6, gain=0.8, cue="blast",
+      sfx=[(0.0, "boom", 1.0), (0.0, "thunder", 1.0), (0.05, "crack", 0.9), (0.9, "rocks", 1.0), (1.6, "boom", 0.8),
+           (2.0, "rocks", 0.8)],
       fx=dict(war=1, glow=1, hits=[(0.0, PUNCH, False)], chroma=[(0.0, 1.0)], zoomblur=[(0.0, PUNCH)],
               bars=(-1, 0.9))),
-    # ---- the beast blasted back, rocks flying
-    S("c", 2.0, 4.2, speed=1.3, z=(1.0, 1.06), c=(0.55, 0.5), shake=4, gain=0.7,
-      sfx=[(0.0, "rocks", 1.0), (0.6, "boom", 0.8), (0.8, "rocks", 0.8)], fx=dict(war=1)),
-    # ---- he hovers above the destruction
-    S("c", 5.6, 7.6, z=(1.0, 1.08), c=(0.3, 0.45), gain=0.5, cue="hover",
-      sfx=[(0.1, "crack", 0.4)], fx=dict(war=1, glow=1),
-      ovl=[(0.2, 2.0, "low", "DEVANSH|THE STORM OF RUDRAPURA")]),
+    S("c", 4.5, 10.0, z=(1.0, 1.08), c=(0.3, 0.45), gain=0.6, cue="hover",
+      sfx=[(0.3, "crack", 0.4)], fx=dict(war=1, glow=1),
+      ovl=[(2.6, 5.5, "low", "DEVANSH|THE STORM OF RUDRAPURA")]),
     CARD("fw1end", 1.2, cue="end"),
 ]
 E.LINES = []      # no dialogue in these clips

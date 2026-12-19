@@ -43,8 +43,9 @@ def drum(name, t, v):
     note("drum", t, DR[name], 0.1, v)
 
 
-o, ch, la, sp, fi, pu, bl, hv, en = (C[k] for k in
-                                     ("open", "charge", "launch", "spin", "fist", "punch", "blast", "hover", "end"))
+o, sp, fi, pu, bl, hv, en = (C[k] for k in ("open", "spin", "fist", "punch", "blast", "hover", "end"))
+la = C.get("launch", o + 0.95)            # the long cut has no separate launch/charge shots: the beat starts on
+ch = C.get("charge", o + 0.35)            # the first lightning strike
 
 # ---- open: drone + taiko heartbeat, a brass stab on the title
 note("cello", o, 26, ch - o, 70)

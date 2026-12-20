@@ -486,6 +486,18 @@ def c_tin():  # paper ball off a metal bin rim
     return v * np.exp(-t * 14) * 0.5
 
 
+def c_spray(d=1.0):  # hose jet hiss
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 3)
+    env = np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.15)
+    return n * env * (0.8 + 0.2 * np.sin(2 * np.pi * 9 * t)) * 0.3
+
+
+def c_squelch():  # wet mud slap
+    d = 0.4; t = tt(d); n = lowpass(rng.standard_normal(len(t)), 14) * 3
+    f = 260 * np.exp(-t * 9) + 70
+    return (n * np.exp(-t * 12) + np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 10) * 0.5) * 0.7
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -504,7 +516,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch}
 
 
 # ---------- composition ----------

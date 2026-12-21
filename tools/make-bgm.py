@@ -498,6 +498,19 @@ def c_squelch():  # wet mud slap
     return (n * np.exp(-t * 12) + np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 10) * 0.5) * 0.7
 
 
+def c_spark():  # small electric crackle
+    d = 0.35; t = tt(d); n = rng.standard_normal(len(t)); hi = n - lowpass(n, 2)
+    gate = (rng.random(len(t)) < 0.02).astype(float); gate = lowpass(gate, 30) * 30
+    return hi * np.clip(gate, 0, 1) * np.exp(-t * 6) * 0.7 + np.sign(np.sin(2 * np.pi * 100 * t)) * np.exp(-t * 12) * 0.12
+
+
+def c_powerdown():  # everything switches off
+    d = 0.9; t = tt(d); f = 220 * np.exp(-t * 3) + 30
+    hum = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * np.exp(-t * 3) * 0.25
+    clk = np.sin(2 * np.pi * 900 * t) * np.exp(-t * 60) * 0.5
+    return hum + clk
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -516,7 +529,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown}
 
 
 # ---------- composition ----------

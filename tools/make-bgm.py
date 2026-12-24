@@ -533,6 +533,16 @@ def c_poof():  # snow collapsing
     return n * np.exp(-t * 7) * 0.7 + glide(120, 50, d) * np.exp(-t * 8) * 0.4
 
 
+def c_bang():  # christmas cracker snap
+    d = 0.6; t = tt(d); n = rng.standard_normal(len(t))
+    return n * np.exp(-t * 25) * 1.0 + lowpass(n, 10) * np.exp(-t * 6) * 0.8 + glide(180, 40, d) * np.exp(-t * 7) * 0.5
+
+
+def c_saw(d=0.9):  # knife sawing back and forth
+    t = tt(d); n = rng.standard_normal(len(t)); n = n - lowpass(n, 3)
+    return n * np.abs(np.sin(2 * np.pi * 3.5 * t)) * 0.4
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -551,7 +561,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw}
 
 
 # ---------- composition ----------

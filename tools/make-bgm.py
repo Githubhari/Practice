@@ -543,6 +543,17 @@ def c_saw(d=0.9):  # knife sawing back and forth
     return n * np.abs(np.sin(2 * np.pi * 3.5 * t)) * 0.4
 
 
+def c_crinkle(d=0.8):  # stiff plastic packaging bending
+    t = tt(d); n = rng.standard_normal(len(t)); hi = n - lowpass(n, 2)
+    gate = lowpass((rng.random(len(t)) < 0.01).astype(float), 40) * 40
+    return hi * np.clip(gate, 0, 1) * 0.5 * np.minimum(1, (d - t) / 0.1)
+
+
+def c_servo():  # toy robot whirr
+    d = 0.7; t = tt(d); f = 500 + 300 * np.sin(2 * np.pi * 2 * t)
+    return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.12 * np.sin(np.pi * t / d)
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -561,7 +572,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw, 'CRINKLE': c_crinkle, 'SERVO': c_servo}
 
 
 # ---------- composition ----------

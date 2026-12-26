@@ -6,7 +6,7 @@ These pictures set the look; the 3D anime models (three-vrm, from the "Cinematic
 ## 1. VEER, the hero
 ```
 Anime character design sheet, clean modern anime style, cel shading, full body, front view, side view and back view standing side by side in a relaxed A-pose, plain white background, no text, no logos.
-Veer: an 20-year-old Indian young man, lean athletic build, warm brown skin, messy black hair with one short white streak at the front, determined amber eyes, a small scar on his left eyebrow. He wears a burnt-orange hoodie with the sleeves pushed up, a dark grey t-shirt underneath, black cargo pants, worn white sneakers, black tape wrapped on both wrists, and a small dark backpack. Calm, focused, quietly confident expression.
+Veer: a 20-year-old Indian young man, lean athletic build, warm brown skin, messy black hair with one short white streak at the front, determined amber eyes, a small scar on his left eyebrow. He wears a burnt-orange hoodie with the sleeves pushed up, a dark grey t-shirt underneath, black cargo pants, worn white sneakers, black tape wrapped on both wrists, and a small dark backpack. Calm, focused, quietly confident expression.
 Bright warm colours on him only. Even, soft lighting. Sharp clean lines.
 ```
 

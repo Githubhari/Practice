@@ -554,6 +554,19 @@ def c_servo():  # toy robot whirr
     return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.12 * np.sin(np.pi * t / d)
 
 
+def c_fizz(d=1.2):  # firework fuse hissing
+    t = tt(d); n = rng.standard_normal(len(t)); hi = n - lowpass(n, 2)
+    pops = (rng.random(len(t)) < 0.004) * rng.standard_normal(len(t)) * 4
+    return (hi * 0.25 + lowpass(pops, 2)) * (0.7 + 0.3 * np.sin(2 * np.pi * 9 * t)) * np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.1)
+
+
+def c_boom():  # firework burst: deep thump then crackle
+    d = 1.6; t = tt(d); n = rng.standard_normal(len(t))
+    thump = lowpass(n, 6) * np.exp(-t * 5) * 1.4 + glide(90, 35, d) * np.exp(-t * 4) * 0.6
+    cr = (rng.random(len(t)) < 0.006) * n * 3 * np.clip((t - 0.25) * 4, 0, 1) * np.exp(-t * 1.8)
+    return thump + (cr - lowpass(cr, 2))
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -572,7 +585,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw, 'CRINKLE': c_crinkle, 'SERVO': c_servo}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw, 'CRINKLE': c_crinkle, 'SERVO': c_servo, 'FIZZ': c_fizz, 'BOOM': c_boom}
 
 
 # ---------- composition ----------

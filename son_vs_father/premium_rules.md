@@ -11,3 +11,15 @@ The monthly credits are limited. Every premium clip must count.
 7. **Plan the month on day 1:** about 12 ⭐ shots (120 s) for the two episodes and about 60 s kept back for retakes.
 8. **Send Mitra every premium clip in full.** One 10 s clip can give 2–3 moments in the edit and one Short.
 9. **When Claude generates through the connector:** it shows the prompt and the credit cost and waits for an OK before each generation.
+
+## Cheapest good models (prices checked on 1 Jan 2027, Basic plan, 120 credits a month)
+| Model | 10 s vertical shot | Shots a month | Notes |
+|---|---|---|---|
+| **Kling 3.0 Omni, std, sound off** | **10** | **12** | Up to 7 character reference images: same faces. ⭐ Main choice |
+| **Seedance 2.0 Mini, 720p** | **10** | **12** | Up to 9 reference images, native sound, "epic" genre |
+| Kling 3.0 Omni, pro, sound off | 15 | 8 | Higher quality for the single biggest shot |
+| Seedance 2.0 Mini, 480p | 5 | 24 | Cheap test take |
+| Seedance 2.6, 720p / 1080p | 70 / 160 | 1 / 0 | ❌ Too expensive for this plan |
+
+- **Sound off** on premium shots: Mitra adds all the music and sound effects in the edit, and dialogue shots stay in Gemini.
+- The plan has **no unlimited generations**. Every clip costs credits.

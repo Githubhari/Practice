@@ -581,6 +581,17 @@ def c_growl(d=0.9):  # low rumbling growl
     return (np.sign(np.sin(2 * np.pi * 95 * t)) * 0.3 + n) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t)) * np.minimum(1, t / 0.1) * np.minimum(1, (d - t) / 0.15) * 0.5
 
 
+def c_chunk():  # toaster lever clicking down
+    d = 0.25; t = tt(d); n = rng.standard_normal(len(t))
+    return (n - lowpass(n, 2)) * np.exp(-t * 60) * 0.8 + np.sin(2 * np.pi * 180 * t) * np.exp(-t * 30) * 0.5 + np.sin(2 * np.pi * 1400 * t) * np.exp(-((t - 0.08) * 90) ** 2) * 0.3
+
+
+def c_sproing():  # toaster spring popping up
+    d = 0.5; t = tt(d); f = 300 + 500 * np.exp(-t * 8) * (1 + 0.3 * np.sin(2 * np.pi * 28 * t))
+    out = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7) * 0.5; ch = c_chunk(); out[:len(ch)] += ch * 0.6
+    return out
+
+
 def c_engine(d=1.2):  # bus pulling away
     t = tt(d); f = 45 + 35 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
     v = np.sign(np.sin(ph)) * 0.3 + rng.standard_normal(len(t)) * 0.15; v = lowpass(v, 8)
@@ -599,7 +610,7 @@ SFX = {'HEAVEN': c_heaven, 'DUNDUN': c_dundun, 'WHOOSH': c_whoosh, 'SLOWMO': c_s
        'BURP': c_burp, 'CHOMP': c_chomp, 'STRETCH': c_stretch,
        'SHUTTER': c_shutter, 'SQUAWK': c_squawk, 'SPLASH': c_splash,
        'SQUIRT': c_squirt, 'SLURP': c_slurp, 'PFFT': c_pfft,
-       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw, 'CRINKLE': c_crinkle, 'SERVO': c_servo, 'FIZZ': c_fizz, 'BOOM': c_boom, 'BARK': c_bark, 'GROWL': c_growl}
+       'CLANK': c_clank, 'HONK': c_honk, 'DING': c_ding, 'ENGINE': c_engine, 'PLOP': c_plop, 'CRUNCH': c_crunch, 'SWISH': c_swish, 'TIN': c_tin, 'SPRAY': c_spray, 'SQUELCH': c_squelch, 'SPARK': c_spark, 'POWERDOWN': c_powerdown, 'RIP': c_rip, 'TAPE': c_tape, 'ROLL': c_roll, 'POOF': c_poof, 'BANG': c_bang, 'SAW': c_saw, 'CRINKLE': c_crinkle, 'SERVO': c_servo, 'FIZZ': c_fizz, 'BOOM': c_boom, 'BARK': c_bark, 'GROWL': c_growl, 'CHUNK': c_chunk, 'SPROING': c_sproing}
 
 
 # ---------- composition ----------

@@ -23,3 +23,22 @@ The monthly credits are limited. Every premium clip must count.
 
 - **Sound off** on premium shots: Mitra adds all the music and sound effects in the edit, and dialogue shots stay in Gemini.
 - The plan has **no unlimited generations**. Every clip costs credits.
+
+## All video generators compared (checked 2 Jan 2027, 10 s vertical shot)
+| Model | Settings | Credits / 10 s | Max length | Keeps faces? |
+|---|---|---|---|---|
+| Seedance 2.0 Mini | 480p | **5** | 15 s | ✅ 9 reference images |
+| Kling 3.0 Omni | std, sound off | **10** | 15 s | ✅ 7 reference images, multi-shot |
+| Seedance 2.0 Mini | 720p | 10 | 15 s | ✅ 9 reference images |
+| Anime Studio | 480p / 1080p | 10 / 25 | **45 s** | Reference sheet |
+| Muse Video 2.0 | default | 10 | 30 s | — |
+| Grok Imagine 1.5 Lite | 480p | 10 | 15 s | — |
+| Veo 3.1 Lite | 8 s | 12 (8 s) | 8 s | — |
+| Kling 3.0 / Turbo / 4.0 Flash, Wan 3.0, Wan 2.7 | 720p | 15 | 15–30 s | — |
+| Seedance 2.5 Flash, Happy Wan | 480p / 720p | 20 | 30–45 s | ✅ |
+| Gemini Omni Flash 1.2 | 720p | 22.5 | 15 s | ✅ |
+| Kling 4.5, MAGI-2, MAGI-2.5, Happy Horse, MiniMax H3 Max | 1080p / 768p | 25 | 15–45 s | — |
+| Cinema Studio 4.0 | 480p | 30 | 30 s | ✅ |
+| Seedance 2.6 | 720p / 1080p | 70 / 160 | 30 s | ✅ |
+
+**Our choice:** a Seedance 2.0 Mini 480p test (5) → the final on Kling 3.0 Omni std (10 per 10 s).
